@@ -1,0 +1,1540 @@
+{
+ "run": "2026-11-27_baseline_testset",
+ "paper_reported": {
+  "thr0.9": {
+   "recall": 0.915,
+   "precision": 0.912,
+   "f1": 0.913
+  },
+  "thr0.99": {
+   "recall": 0.794,
+   "precision": 0.982,
+   "f1": 0.878
+  },
+  "per_site_quoted_in_text": {
+   "GeorgeVI-7-1": {
+    "thr0.9": 0.88,
+    "thr0.99": 0.95
+   },
+   "LarsenC-1-2": {
+    "thr0.9": 0.45,
+    "thr0.99": 0.7
+   },
+   "Hull-1-2": "all classifiers between 0.4 and 0.66"
+  },
+  "note": "Per-site values: Supplementary Table S3 (data/paper/table_s3.json). The text's GeorgeVI-7-1 99% value (0.95) disagrees with Table S3 (0.846)."
+ },
+ "sites_scored": [
+  "Enderby-1-1",
+  "Enderby-1-2",
+  "Enderby-1-3",
+  "GeorgeVI-7-1",
+  "Hull-1-1",
+  "Hull-1-2",
+  "LarsenC-1-1",
+  "LarsenC-1-2",
+  "LarsenC-2-1",
+  "Moscow-1-1",
+  "Moscow-1-2",
+  "Nivlisen-1-1",
+  "Nivlisen-1-2",
+  "Roi-1-1",
+  "Roi-1-2",
+  "Roi-1-3",
+  "Abbott-1-1"
+ ],
+ "sites_failed": {},
+ "subsets": {
+  "paper_16_sites_available": {
+   "n_sites": 16,
+   "sites": [
+    "Enderby-1-1",
+    "Enderby-1-2",
+    "Enderby-1-3",
+    "GeorgeVI-7-1",
+    "Hull-1-1",
+    "Hull-1-2",
+    "LarsenC-1-1",
+    "LarsenC-1-2",
+    "Moscow-1-1",
+    "Moscow-1-2",
+    "Nivlisen-1-1",
+    "Nivlisen-1-2",
+    "Roi-1-1",
+    "Roi-1-2",
+    "Roi-1-3",
+    "Abbott-1-1"
+   ],
+   "variants": {
+    "thr0.9_oceanFalse": {
+     "pooled_counts": {
+      "tp": 457500,
+      "fp": 71269,
+      "fn": 50469,
+      "tn": 29583858
+     },
+     "precision": 0.8652,
+     "recall": 0.9006,
+     "f1": 0.8826,
+     "iou": 0.7898,
+     "site_bootstrap95_f1": [
+      0.7813,
+      0.929
+     ],
+     "mean_of_site_f1": 0.7354,
+     "per_site": {
+      "Enderby-1-1": {
+       "precision": 0.681,
+       "recall": 0.7934,
+       "f1": 0.7329,
+       "iou": 0.5784
+      },
+      "Enderby-1-2": {
+       "precision": 0.5805,
+       "recall": 0.7351,
+       "f1": 0.6487,
+       "iou": 0.4801
+      },
+      "Enderby-1-3": {
+       "precision": 0.6889,
+       "recall": 0.7405,
+       "f1": 0.7138,
+       "iou": 0.5549
+      },
+      "GeorgeVI-7-1": {
+       "precision": 0.8809,
+       "recall": 0.887,
+       "f1": 0.8839,
+       "iou": 0.792
+      },
+      "Hull-1-1": {
+       "precision": 0.4564,
+       "recall": 0.6011,
+       "f1": 0.5188,
+       "iou": 0.3503
+      },
+      "Hull-1-2": {
+       "precision": 0.5482,
+       "recall": 0.6945,
+       "f1": 0.6128,
+       "iou": 0.4417
+      },
+      "LarsenC-1-1": {
+       "precision": 0.4477,
+       "recall": 0.6322,
+       "f1": 0.5242,
+       "iou": 0.3552
+      },
+      "LarsenC-1-2": {
+       "precision": 0.1512,
+       "recall": 0.775,
+       "f1": 0.253,
+       "iou": 0.1448
+      },
+      "Moscow-1-1": {
+       "precision": 0.9196,
+       "recall": 0.8445,
+       "f1": 0.8805,
+       "iou": 0.7865
+      },
+      "Moscow-1-2": {
+       "precision": 0.7897,
+       "recall": 0.8427,
+       "f1": 0.8153,
+       "iou": 0.6882
+      },
+      "Nivlisen-1-1": {
+       "precision": 0.9788,
+       "recall": 0.9438,
+       "f1": 0.961,
+       "iou": 0.9249
+      },
+      "Nivlisen-1-2": {
+       "precision": 0.9448,
+       "recall": 0.8641,
+       "f1": 0.9027,
+       "iou": 0.8226
+      },
+      "Roi-1-1": {
+       "precision": 0.8399,
+       "recall": 0.7295,
+       "f1": 0.7808,
+       "iou": 0.6404
+      },
+      "Roi-1-2": {
+       "precision": 0.7729,
+       "recall": 0.9328,
+       "f1": 0.8454,
+       "iou": 0.7322
+      },
+      "Roi-1-3": {
+       "precision": 0.9845,
+       "recall": 0.9669,
+       "f1": 0.9756,
+       "iou": 0.9524
+      },
+      "Abbott-1-1": {
+       "precision": 0.7933,
+       "recall": 0.6534,
+       "f1": 0.7166,
+       "iou": 0.5583
+      }
+     }
+    },
+    "thr0.9_oceanTrue": {
+     "pooled_counts": {
+      "tp": 455824,
+      "fp": 70887,
+      "fn": 52145,
+      "tn": 29584240
+     },
+     "precision": 0.8654,
+     "recall": 0.8973,
+     "f1": 0.8811,
+     "iou": 0.7875,
+     "site_bootstrap95_f1": [
+      0.7767,
+      0.9284
+     ],
+     "mean_of_site_f1": 0.717,
+     "per_site": {
+      "Enderby-1-1": {
+       "precision": 0.681,
+       "recall": 0.7934,
+       "f1": 0.7329,
+       "iou": 0.5784
+      },
+      "Enderby-1-2": {
+       "precision": 0.5805,
+       "recall": 0.7351,
+       "f1": 0.6487,
+       "iou": 0.4801
+      },
+      "Enderby-1-3": {
+       "precision": 0.6889,
+       "recall": 0.7405,
+       "f1": 0.7138,
+       "iou": 0.5549
+      },
+      "GeorgeVI-7-1": {
+       "precision": 0.8809,
+       "recall": 0.887,
+       "f1": 0.8839,
+       "iou": 0.792
+      },
+      "Hull-1-1": {
+       "precision": 0.4464,
+       "recall": 0.5059,
+       "f1": 0.4743,
+       "iou": 0.3109
+      },
+      "Hull-1-2": {
+       "precision": 0.3884,
+       "recall": 0.3403,
+       "f1": 0.3628,
+       "iou": 0.2216
+      },
+      "LarsenC-1-1": {
+       "precision": 0.4477,
+       "recall": 0.6322,
+       "f1": 0.5242,
+       "iou": 0.3552
+      },
+      "LarsenC-1-2": {
+       "precision": 0.1512,
+       "recall": 0.775,
+       "f1": 0.253,
+       "iou": 0.1448
+      },
+      "Moscow-1-1": {
+       "precision": 0.9196,
+       "recall": 0.8445,
+       "f1": 0.8805,
+       "iou": 0.7865
+      },
+      "Moscow-1-2": {
+       "precision": 0.7897,
+       "recall": 0.8427,
+       "f1": 0.8153,
+       "iou": 0.6882
+      },
+      "Nivlisen-1-1": {
+       "precision": 0.9788,
+       "recall": 0.9438,
+       "f1": 0.961,
+       "iou": 0.9249
+      },
+      "Nivlisen-1-2": {
+       "precision": 0.9448,
+       "recall": 0.8641,
+       "f1": 0.9027,
+       "iou": 0.8226
+      },
+      "Roi-1-1": {
+       "precision": 0.8399,
+       "recall": 0.7295,
+       "f1": 0.7808,
+       "iou": 0.6404
+      },
+      "Roi-1-2": {
+       "precision": 0.7729,
+       "recall": 0.9328,
+       "f1": 0.8454,
+       "iou": 0.7322
+      },
+      "Roi-1-3": {
+       "precision": 0.9845,
+       "recall": 0.9669,
+       "f1": 0.9756,
+       "iou": 0.9524
+      },
+      "Abbott-1-1": {
+       "precision": 0.7933,
+       "recall": 0.6534,
+       "f1": 0.7166,
+       "iou": 0.5583
+      }
+     }
+    },
+    "thr0.99_oceanFalse": {
+     "pooled_counts": {
+      "tp": 337564,
+      "fp": 5932,
+      "fn": 170405,
+      "tn": 29649195
+     },
+     "precision": 0.9827,
+     "recall": 0.6645,
+     "f1": 0.7929,
+     "iou": 0.6569,
+     "site_bootstrap95_f1": [
+      0.6005,
+      0.8569
+     ],
+     "mean_of_site_f1": 0.6125,
+     "per_site": {
+      "Enderby-1-1": {
+       "precision": 0.8208,
+       "recall": 0.3993,
+       "f1": 0.5373,
+       "iou": 0.3673
+      },
+      "Enderby-1-2": {
+       "precision": 0.7832,
+       "recall": 0.3226,
+       "f1": 0.457,
+       "iou": 0.2962
+      },
+      "Enderby-1-3": {
+       "precision": 0.8439,
+       "recall": 0.3864,
+       "f1": 0.5301,
+       "iou": 0.3606
+      },
+      "GeorgeVI-7-1": {
+       "precision": 0.9997,
+       "recall": 0.4384,
+       "f1": 0.6095,
+       "iou": 0.4383
+      },
+      "Hull-1-1": {
+       "precision": 0.7581,
+       "recall": 0.2216,
+       "f1": 0.3429,
+       "iou": 0.2069
+      },
+      "Hull-1-2": {
+       "precision": 0.8827,
+       "recall": 0.3127,
+       "f1": 0.4618,
+       "iou": 0.3002
+      },
+      "LarsenC-1-1": {
+       "precision": 0.8545,
+       "recall": 0.3817,
+       "f1": 0.5277,
+       "iou": 0.3584
+      },
+      "LarsenC-1-2": {
+       "precision": 0.8896,
+       "recall": 0.475,
+       "f1": 0.6193,
+       "iou": 0.4486
+      },
+      "Moscow-1-1": {
+       "precision": 0.9936,
+       "recall": 0.5636,
+       "f1": 0.7192,
+       "iou": 0.5615
+      },
+      "Moscow-1-2": {
+       "precision": 0.9454,
+       "recall": 0.469,
+       "f1": 0.627,
+       "iou": 0.4566
+      },
+      "Nivlisen-1-1": {
+       "precision": 0.9992,
+       "recall": 0.7575,
+       "f1": 0.8617,
+       "iou": 0.757
+      },
+      "Nivlisen-1-2": {
+       "precision": 0.9992,
+       "recall": 0.5976,
+       "f1": 0.7479,
+       "iou": 0.5973
+      },
+      "Roi-1-1": {
+       "precision": 0.9593,
+       "recall": 0.3338,
+       "f1": 0.4953,
+       "iou": 0.3292
+      },
+      "Roi-1-2": {
+       "precision": 0.9916,
+       "recall": 0.6613,
+       "f1": 0.7935,
+       "iou": 0.6577
+      },
+      "Roi-1-3": {
+       "precision": 0.9994,
+       "recall": 0.8845,
+       "f1": 0.9384,
+       "iou": 0.884
+      },
+      "Abbott-1-1": {
+       "precision": 0.9767,
+       "recall": 0.3652,
+       "f1": 0.5316,
+       "iou": 0.362
+      }
+     }
+    },
+    "thr0.99_oceanTrue": {
+     "pooled_counts": {
+      "tp": 336947,
+      "fp": 5908,
+      "fn": 171022,
+      "tn": 29649219
+     },
+     "precision": 0.9828,
+     "recall": 0.6633,
+     "f1": 0.792,
+     "iou": 0.6557,
+     "site_bootstrap95_f1": [
+      0.5979,
+      0.8562
+     ],
+     "mean_of_site_f1": 0.5995,
+     "per_site": {
+      "Enderby-1-1": {
+       "precision": 0.8208,
+       "recall": 0.3993,
+       "f1": 0.5373,
+       "iou": 0.3673
+      },
+      "Enderby-1-2": {
+       "precision": 0.7832,
+       "recall": 0.3226,
+       "f1": 0.457,
+       "iou": 0.2962
+      },
+      "Enderby-1-3": {
+       "precision": 0.8439,
+       "recall": 0.3864,
+       "f1": 0.5301,
+       "iou": 0.3606
+      },
+      "GeorgeVI-7-1": {
+       "precision": 0.9997,
+       "recall": 0.4384,
+       "f1": 0.6095,
+       "iou": 0.4383
+      },
+      "Hull-1-1": {
+       "precision": 0.7496,
+       "recall": 0.1856,
+       "f1": 0.2976,
+       "iou": 0.1748
+      },
+      "Hull-1-2": {
+       "precision": 0.8158,
+       "recall": 0.1828,
+       "f1": 0.2987,
+       "iou": 0.1756
+      },
+      "LarsenC-1-1": {
+       "precision": 0.8545,
+       "recall": 0.3817,
+       "f1": 0.5277,
+       "iou": 0.3584
+      },
+      "LarsenC-1-2": {
+       "precision": 0.8896,
+       "recall": 0.475,
+       "f1": 0.6193,
+       "iou": 0.4486
+      },
+      "Moscow-1-1": {
+       "precision": 0.9936,
+       "recall": 0.5636,
+       "f1": 0.7192,
+       "iou": 0.5615
+      },
+      "Moscow-1-2": {
+       "precision": 0.9454,
+       "recall": 0.469,
+       "f1": 0.627,
+       "iou": 0.4566
+      },
+      "Nivlisen-1-1": {
+       "precision": 0.9992,
+       "recall": 0.7575,
+       "f1": 0.8617,
+       "iou": 0.757
+      },
+      "Nivlisen-1-2": {
+       "precision": 0.9992,
+       "recall": 0.5976,
+       "f1": 0.7479,
+       "iou": 0.5973
+      },
+      "Roi-1-1": {
+       "precision": 0.9593,
+       "recall": 0.3338,
+       "f1": 0.4953,
+       "iou": 0.3292
+      },
+      "Roi-1-2": {
+       "precision": 0.9916,
+       "recall": 0.6613,
+       "f1": 0.7935,
+       "iou": 0.6577
+      },
+      "Roi-1-3": {
+       "precision": 0.9994,
+       "recall": 0.8845,
+       "f1": 0.9384,
+       "iou": 0.884
+      },
+      "Abbott-1-1": {
+       "precision": 0.9767,
+       "recall": 0.3652,
+       "f1": 0.5316,
+       "iou": 0.362
+      }
+     }
+    }
+   },
+   "paper_equivalent_pooled_on_this_subset": {
+    "thr0.9": {
+     "precision": 0.9116,
+     "recall": 0.9148,
+     "f1": 0.9132,
+     "iou": 0.8402
+    },
+    "thr0.99": {
+     "precision": 0.9816,
+     "recall": 0.7944,
+     "f1": 0.8781,
+     "iou": 0.7827
+    }
+   },
+   "paper_per_site_f1": {
+    "Enderby-1-1": {
+     "thr0.9": 0.8705,
+     "thr0.99": 0.7475,
+     "RF": 0.6904
+    },
+    "Enderby-1-2": {
+     "thr0.9": 0.7266,
+     "thr0.99": 0.5746,
+     "RF": 0.6642
+    },
+    "Enderby-1-3": {
+     "thr0.9": 0.8015,
+     "thr0.99": 0.6637,
+     "RF": 0.6578
+    },
+    "GeorgeVI-7-1": {
+     "thr0.9": 0.8782,
+     "thr0.99": 0.8457,
+     "RF": 0.0419
+    },
+    "Hull-1-1": {
+     "thr0.9": 0.6251,
+     "thr0.99": 0.4123,
+     "RF": 0.587
+    },
+    "Hull-1-2": {
+     "thr0.9": 0.5388,
+     "thr0.99": 0.3948,
+     "RF": 0.6612
+    },
+    "LarsenC-1-1": {
+     "thr0.9": 0.6242,
+     "thr0.99": 0.6173,
+     "RF": 0.6995
+    },
+    "LarsenC-1-2": {
+     "thr0.9": 0.4519,
+     "thr0.99": 0.6992,
+     "RF": 0.7819
+    },
+    "Moscow-1-1": {
+     "thr0.9": 0.893,
+     "thr0.99": 0.7967,
+     "RF": 0.8537
+    },
+    "Moscow-1-2": {
+     "thr0.9": 0.8405,
+     "thr0.99": 0.7704,
+     "RF": 0.7564
+    },
+    "Nivlisen-1-1": {
+     "thr0.9": 0.9558,
+     "thr0.99": 0.9436,
+     "RF": 0.9358
+    },
+    "Nivlisen-1-2": {
+     "thr0.9": 0.9152,
+     "thr0.99": 0.8606,
+     "RF": 0.8751
+    },
+    "Roi-1-1": {
+     "thr0.9": 0.7828,
+     "thr0.99": 0.6213,
+     "RF": 0.7117
+    },
+    "Roi-1-2": {
+     "thr0.9": 0.902,
+     "thr0.99": 0.8721,
+     "RF": 0.8042
+    },
+    "Roi-1-3": {
+     "thr0.9": 0.9781,
+     "thr0.99": 0.9611,
+     "RF": 0.9609
+    },
+    "Abbott-1-1": {
+     "thr0.9": 0.8225,
+     "thr0.99": 0.6653,
+     "RF": 0.742
+    }
+   }
+  },
+  "all_spreadsheet_test_sites_available": {
+   "n_sites": 17,
+   "sites": [
+    "Enderby-1-1",
+    "Enderby-1-2",
+    "Enderby-1-3",
+    "GeorgeVI-7-1",
+    "Hull-1-1",
+    "Hull-1-2",
+    "LarsenC-1-1",
+    "LarsenC-1-2",
+    "LarsenC-2-1",
+    "Moscow-1-1",
+    "Moscow-1-2",
+    "Nivlisen-1-1",
+    "Nivlisen-1-2",
+    "Roi-1-1",
+    "Roi-1-2",
+    "Roi-1-3",
+    "Abbott-1-1"
+   ],
+   "variants": {
+    "thr0.9_oceanFalse": {
+     "pooled_counts": {
+      "tp": 513158,
+      "fp": 170443,
+      "fn": 52462,
+      "tn": 29857869
+     },
+     "precision": 0.7507,
+     "recall": 0.9072,
+     "f1": 0.8216,
+     "iou": 0.6972,
+     "site_bootstrap95_f1": [
+      0.6724,
+      0.92
+     ],
+     "mean_of_site_f1": 0.7229,
+     "per_site": {
+      "Enderby-1-1": {
+       "precision": 0.681,
+       "recall": 0.7934,
+       "f1": 0.7329,
+       "iou": 0.5784
+      },
+      "Enderby-1-2": {
+       "precision": 0.5805,
+       "recall": 0.7351,
+       "f1": 0.6487,
+       "iou": 0.4801
+      },
+      "Enderby-1-3": {
+       "precision": 0.6889,
+       "recall": 0.7405,
+       "f1": 0.7138,
+       "iou": 0.5549
+      },
+      "GeorgeVI-7-1": {
+       "precision": 0.8809,
+       "recall": 0.887,
+       "f1": 0.8839,
+       "iou": 0.792
+      },
+      "Hull-1-1": {
+       "precision": 0.4564,
+       "recall": 0.6011,
+       "f1": 0.5188,
+       "iou": 0.3503
+      },
+      "Hull-1-2": {
+       "precision": 0.5482,
+       "recall": 0.6945,
+       "f1": 0.6128,
+       "iou": 0.4417
+      },
+      "LarsenC-1-1": {
+       "precision": 0.4477,
+       "recall": 0.6322,
+       "f1": 0.5242,
+       "iou": 0.3552
+      },
+      "LarsenC-1-2": {
+       "precision": 0.1512,
+       "recall": 0.775,
+       "f1": 0.253,
+       "iou": 0.1448
+      },
+      "LarsenC-2-1": {
+       "precision": 0.3595,
+       "recall": 0.9654,
+       "f1": 0.5239,
+       "iou": 0.3549
+      },
+      "Moscow-1-1": {
+       "precision": 0.9196,
+       "recall": 0.8445,
+       "f1": 0.8805,
+       "iou": 0.7865
+      },
+      "Moscow-1-2": {
+       "precision": 0.7897,
+       "recall": 0.8427,
+       "f1": 0.8153,
+       "iou": 0.6882
+      },
+      "Nivlisen-1-1": {
+       "precision": 0.9788,
+       "recall": 0.9438,
+       "f1": 0.961,
+       "iou": 0.9249
+      },
+      "Nivlisen-1-2": {
+       "precision": 0.9448,
+       "recall": 0.8641,
+       "f1": 0.9027,
+       "iou": 0.8226
+      },
+      "Roi-1-1": {
+       "precision": 0.8399,
+       "recall": 0.7295,
+       "f1": 0.7808,
+       "iou": 0.6404
+      },
+      "Roi-1-2": {
+       "precision": 0.7729,
+       "recall": 0.9328,
+       "f1": 0.8454,
+       "iou": 0.7322
+      },
+      "Roi-1-3": {
+       "precision": 0.9845,
+       "recall": 0.9669,
+       "f1": 0.9756,
+       "iou": 0.9524
+      },
+      "Abbott-1-1": {
+       "precision": 0.7933,
+       "recall": 0.6534,
+       "f1": 0.7166,
+       "iou": 0.5583
+      }
+     }
+    },
+    "thr0.9_oceanTrue": {
+     "pooled_counts": {
+      "tp": 511482,
+      "fp": 170061,
+      "fn": 54138,
+      "tn": 29858251
+     },
+     "precision": 0.7505,
+     "recall": 0.9043,
+     "f1": 0.8202,
+     "iou": 0.6952,
+     "site_bootstrap95_f1": [
+      0.6713,
+      0.9192
+     ],
+     "mean_of_site_f1": 0.7056,
+     "per_site": {
+      "Enderby-1-1": {
+       "precision": 0.681,
+       "recall": 0.7934,
+       "f1": 0.7329,
+       "iou": 0.5784
+      },
+      "Enderby-1-2": {
+       "precision": 0.5805,
+       "recall": 0.7351,
+       "f1": 0.6487,
+       "iou": 0.4801
+      },
+      "Enderby-1-3": {
+       "precision": 0.6889,
+       "recall": 0.7405,
+       "f1": 0.7138,
+       "iou": 0.5549
+      },
+      "GeorgeVI-7-1": {
+       "precision": 0.8809,
+       "recall": 0.887,
+       "f1": 0.8839,
+       "iou": 0.792
+      },
+      "Hull-1-1": {
+       "precision": 0.4464,
+       "recall": 0.5059,
+       "f1": 0.4743,
+       "iou": 0.3109
+      },
+      "Hull-1-2": {
+       "precision": 0.3884,
+       "recall": 0.3403,
+       "f1": 0.3628,
+       "iou": 0.2216
+      },
+      "LarsenC-1-1": {
+       "precision": 0.4477,
+       "recall": 0.6322,
+       "f1": 0.5242,
+       "iou": 0.3552
+      },
+      "LarsenC-1-2": {
+       "precision": 0.1512,
+       "recall": 0.775,
+       "f1": 0.253,
+       "iou": 0.1448
+      },
+      "LarsenC-2-1": {
+       "precision": 0.3595,
+       "recall": 0.9654,
+       "f1": 0.5239,
+       "iou": 0.3549
+      },
+      "Moscow-1-1": {
+       "precision": 0.9196,
+       "recall": 0.8445,
+       "f1": 0.8805,
+       "iou": 0.7865
+      },
+      "Moscow-1-2": {
+       "precision": 0.7897,
+       "recall": 0.8427,
+       "f1": 0.8153,
+       "iou": 0.6882
+      },
+      "Nivlisen-1-1": {
+       "precision": 0.9788,
+       "recall": 0.9438,
+       "f1": 0.961,
+       "iou": 0.9249
+      },
+      "Nivlisen-1-2": {
+       "precision": 0.9448,
+       "recall": 0.8641,
+       "f1": 0.9027,
+       "iou": 0.8226
+      },
+      "Roi-1-1": {
+       "precision": 0.8399,
+       "recall": 0.7295,
+       "f1": 0.7808,
+       "iou": 0.6404
+      },
+      "Roi-1-2": {
+       "precision": 0.7729,
+       "recall": 0.9328,
+       "f1": 0.8454,
+       "iou": 0.7322
+      },
+      "Roi-1-3": {
+       "precision": 0.9845,
+       "recall": 0.9669,
+       "f1": 0.9756,
+       "iou": 0.9524
+      },
+      "Abbott-1-1": {
+       "precision": 0.7933,
+       "recall": 0.6534,
+       "f1": 0.7166,
+       "iou": 0.5583
+      }
+     }
+    },
+    "thr0.99_oceanFalse": {
+     "pooled_counts": {
+      "tp": 382850,
+      "fp": 24451,
+      "fn": 182770,
+      "tn": 30003861
+     },
+     "precision": 0.94,
+     "recall": 0.6769,
+     "f1": 0.787,
+     "iou": 0.6488,
+     "site_bootstrap95_f1": [
+      0.6449,
+      0.8503
+     ],
+     "mean_of_site_f1": 0.6203,
+     "per_site": {
+      "Enderby-1-1": {
+       "precision": 0.8208,
+       "recall": 0.3993,
+       "f1": 0.5373,
+       "iou": 0.3673
+      },
+      "Enderby-1-2": {
+       "precision": 0.7832,
+       "recall": 0.3226,
+       "f1": 0.457,
+       "iou": 0.2962
+      },
+      "Enderby-1-3": {
+       "precision": 0.8439,
+       "recall": 0.3864,
+       "f1": 0.5301,
+       "iou": 0.3606
+      },
+      "GeorgeVI-7-1": {
+       "precision": 0.9997,
+       "recall": 0.4384,
+       "f1": 0.6095,
+       "iou": 0.4383
+      },
+      "Hull-1-1": {
+       "precision": 0.7581,
+       "recall": 0.2216,
+       "f1": 0.3429,
+       "iou": 0.2069
+      },
+      "Hull-1-2": {
+       "precision": 0.8827,
+       "recall": 0.3127,
+       "f1": 0.4618,
+       "iou": 0.3002
+      },
+      "LarsenC-1-1": {
+       "precision": 0.8545,
+       "recall": 0.3817,
+       "f1": 0.5277,
+       "iou": 0.3584
+      },
+      "LarsenC-1-2": {
+       "precision": 0.8896,
+       "recall": 0.475,
+       "f1": 0.6193,
+       "iou": 0.4486
+      },
+      "LarsenC-2-1": {
+       "precision": 0.7098,
+       "recall": 0.7855,
+       "f1": 0.7457,
+       "iou": 0.5945
+      },
+      "Moscow-1-1": {
+       "precision": 0.9936,
+       "recall": 0.5636,
+       "f1": 0.7192,
+       "iou": 0.5615
+      },
+      "Moscow-1-2": {
+       "precision": 0.9454,
+       "recall": 0.469,
+       "f1": 0.627,
+       "iou": 0.4566
+      },
+      "Nivlisen-1-1": {
+       "precision": 0.9992,
+       "recall": 0.7575,
+       "f1": 0.8617,
+       "iou": 0.757
+      },
+      "Nivlisen-1-2": {
+       "precision": 0.9992,
+       "recall": 0.5976,
+       "f1": 0.7479,
+       "iou": 0.5973
+      },
+      "Roi-1-1": {
+       "precision": 0.9593,
+       "recall": 0.3338,
+       "f1": 0.4953,
+       "iou": 0.3292
+      },
+      "Roi-1-2": {
+       "precision": 0.9916,
+       "recall": 0.6613,
+       "f1": 0.7935,
+       "iou": 0.6577
+      },
+      "Roi-1-3": {
+       "precision": 0.9994,
+       "recall": 0.8845,
+       "f1": 0.9384,
+       "iou": 0.884
+      },
+      "Abbott-1-1": {
+       "precision": 0.9767,
+       "recall": 0.3652,
+       "f1": 0.5316,
+       "iou": 0.362
+      }
+     }
+    },
+    "thr0.99_oceanTrue": {
+     "pooled_counts": {
+      "tp": 382233,
+      "fp": 24427,
+      "fn": 183387,
+      "tn": 30003885
+     },
+     "precision": 0.9399,
+     "recall": 0.6758,
+     "f1": 0.7863,
+     "iou": 0.6478,
+     "site_bootstrap95_f1": [
+      0.6439,
+      0.8497
+     ],
+     "mean_of_site_f1": 0.6081,
+     "per_site": {
+      "Enderby-1-1": {
+       "precision": 0.8208,
+       "recall": 0.3993,
+       "f1": 0.5373,
+       "iou": 0.3673
+      },
+      "Enderby-1-2": {
+       "precision": 0.7832,
+       "recall": 0.3226,
+       "f1": 0.457,
+       "iou": 0.2962
+      },
+      "Enderby-1-3": {
+       "precision": 0.8439,
+       "recall": 0.3864,
+       "f1": 0.5301,
+       "iou": 0.3606
+      },
+      "GeorgeVI-7-1": {
+       "precision": 0.9997,
+       "recall": 0.4384,
+       "f1": 0.6095,
+       "iou": 0.4383
+      },
+      "Hull-1-1": {
+       "precision": 0.7496,
+       "recall": 0.1856,
+       "f1": 0.2976,
+       "iou": 0.1748
+      },
+      "Hull-1-2": {
+       "precision": 0.8158,
+       "recall": 0.1828,
+       "f1": 0.2987,
+       "iou": 0.1756
+      },
+      "LarsenC-1-1": {
+       "precision": 0.8545,
+       "recall": 0.3817,
+       "f1": 0.5277,
+       "iou": 0.3584
+      },
+      "LarsenC-1-2": {
+       "precision": 0.8896,
+       "recall": 0.475,
+       "f1": 0.6193,
+       "iou": 0.4486
+      },
+      "LarsenC-2-1": {
+       "precision": 0.7098,
+       "recall": 0.7855,
+       "f1": 0.7457,
+       "iou": 0.5945
+      },
+      "Moscow-1-1": {
+       "precision": 0.9936,
+       "recall": 0.5636,
+       "f1": 0.7192,
+       "iou": 0.5615
+      },
+      "Moscow-1-2": {
+       "precision": 0.9454,
+       "recall": 0.469,
+       "f1": 0.627,
+       "iou": 0.4566
+      },
+      "Nivlisen-1-1": {
+       "precision": 0.9992,
+       "recall": 0.7575,
+       "f1": 0.8617,
+       "iou": 0.757
+      },
+      "Nivlisen-1-2": {
+       "precision": 0.9992,
+       "recall": 0.5976,
+       "f1": 0.7479,
+       "iou": 0.5973
+      },
+      "Roi-1-1": {
+       "precision": 0.9593,
+       "recall": 0.3338,
+       "f1": 0.4953,
+       "iou": 0.3292
+      },
+      "Roi-1-2": {
+       "precision": 0.9916,
+       "recall": 0.6613,
+       "f1": 0.7935,
+       "iou": 0.6577
+      },
+      "Roi-1-3": {
+       "precision": 0.9994,
+       "recall": 0.8845,
+       "f1": 0.9384,
+       "iou": 0.884
+      },
+      "Abbott-1-1": {
+       "precision": 0.9767,
+       "recall": 0.3652,
+       "f1": 0.5316,
+       "iou": 0.362
+      }
+     }
+    }
+   },
+   "paper_equivalent_pooled_on_this_subset": {
+    "thr0.9": {
+     "precision": 0.9116,
+     "recall": 0.9148,
+     "f1": 0.9132,
+     "iou": 0.8402
+    },
+    "thr0.99": {
+     "precision": 0.9816,
+     "recall": 0.7944,
+     "f1": 0.8781,
+     "iou": 0.7827
+    }
+   },
+   "paper_per_site_f1": {
+    "Enderby-1-1": {
+     "thr0.9": 0.8705,
+     "thr0.99": 0.7475,
+     "RF": 0.6904
+    },
+    "Enderby-1-2": {
+     "thr0.9": 0.7266,
+     "thr0.99": 0.5746,
+     "RF": 0.6642
+    },
+    "Enderby-1-3": {
+     "thr0.9": 0.8015,
+     "thr0.99": 0.6637,
+     "RF": 0.6578
+    },
+    "GeorgeVI-7-1": {
+     "thr0.9": 0.8782,
+     "thr0.99": 0.8457,
+     "RF": 0.0419
+    },
+    "Hull-1-1": {
+     "thr0.9": 0.6251,
+     "thr0.99": 0.4123,
+     "RF": 0.587
+    },
+    "Hull-1-2": {
+     "thr0.9": 0.5388,
+     "thr0.99": 0.3948,
+     "RF": 0.6612
+    },
+    "LarsenC-1-1": {
+     "thr0.9": 0.6242,
+     "thr0.99": 0.6173,
+     "RF": 0.6995
+    },
+    "LarsenC-1-2": {
+     "thr0.9": 0.4519,
+     "thr0.99": 0.6992,
+     "RF": 0.7819
+    },
+    "Moscow-1-1": {
+     "thr0.9": 0.893,
+     "thr0.99": 0.7967,
+     "RF": 0.8537
+    },
+    "Moscow-1-2": {
+     "thr0.9": 0.8405,
+     "thr0.99": 0.7704,
+     "RF": 0.7564
+    },
+    "Nivlisen-1-1": {
+     "thr0.9": 0.9558,
+     "thr0.99": 0.9436,
+     "RF": 0.9358
+    },
+    "Nivlisen-1-2": {
+     "thr0.9": 0.9152,
+     "thr0.99": 0.8606,
+     "RF": 0.8751
+    },
+    "Roi-1-1": {
+     "thr0.9": 0.7828,
+     "thr0.99": 0.6213,
+     "RF": 0.7117
+    },
+    "Roi-1-2": {
+     "thr0.9": 0.902,
+     "thr0.99": 0.8721,
+     "RF": 0.8042
+    },
+    "Roi-1-3": {
+     "thr0.9": 0.9781,
+     "thr0.99": 0.9611,
+     "RF": 0.9609
+    },
+    "Abbott-1-1": {
+     "thr0.9": 0.8225,
+     "thr0.99": 0.6653,
+     "RF": 0.742
+    }
+   }
+  }
+ },
+ "per_site_inputs": {
+  "Enderby-1-1": {
+   "date": "2017-01-04",
+   "scene_id": "S2A_MSIL2A_20170104T054712_N9999_R019_T39DVF_20191202T162724",
+   "item_id": "S2A_MSIL2A_20170104T054712_N9999_R019_T39DVF_20261128T063536.SAFE",
+   "item_source": "local Sen2Cor",
+   "item_baseline": "99.99",
+   "product_uri": "S2A_MSIL2A_20170104T054712_N9999_R019_T39DVF_20261128T063536.SAFE",
+   "offset": 0.0,
+   "offset_reason": "baseline 99.99; 93.4% of B11 DN<1000 -> offset already removed (flag=True)",
+   "window_px": [
+    2325,
+    2311
+   ],
+   "tiles": 36,
+   "ocean_frac_in_window": 0.0,
+   "in_paper_test_set": true,
+   "sec": 17.3
+  },
+  "Enderby-1-2": {
+   "date": "2017-01-04",
+   "scene_id": "S2A_MSIL2A_20170104T054712_N9999_R019_T39DVF_20191202T162724",
+   "item_id": "S2A_MSIL2A_20170104T054712_N9999_R019_T39DVF_20261128T063536.SAFE",
+   "item_source": "local Sen2Cor",
+   "item_baseline": "99.99",
+   "product_uri": "S2A_MSIL2A_20170104T054712_N9999_R019_T39DVF_20261128T063536.SAFE",
+   "offset": 0.0,
+   "offset_reason": "baseline 99.99; 98.5% of B11 DN<1000 -> offset already removed (flag=True)",
+   "window_px": [
+    3187,
+    3647
+   ],
+   "tiles": 90,
+   "ocean_frac_in_window": 0.0,
+   "in_paper_test_set": true,
+   "sec": 36.0
+  },
+  "Enderby-1-3": {
+   "date": "2017-01-04",
+   "scene_id": "S2A_MSIL2A_20170104T054712_N9999_R019_T39DVF_20191202T162724",
+   "item_id": "S2A_MSIL2A_20170104T054712_N9999_R019_T39DVF_20261128T063536.SAFE",
+   "item_source": "local Sen2Cor",
+   "item_baseline": "99.99",
+   "product_uri": "S2A_MSIL2A_20170104T054712_N9999_R019_T39DVF_20261128T063536.SAFE",
+   "offset": 0.0,
+   "offset_reason": "baseline 99.99; 98.8% of B11 DN<1000 -> offset already removed (flag=True)",
+   "window_px": [
+    3849,
+    3856
+   ],
+   "tiles": 100,
+   "ocean_frac_in_window": 0.022099693944323526,
+   "in_paper_test_set": true,
+   "sec": 22.1
+  },
+  "GeorgeVI-7-1": {
+   "date": "2024-02-01",
+   "scene_id": "S2B_MSIL1C_20240201T125859_N0510_R009_T19DEA_20240201T174011",
+   "item_id": "S2B_19DEA_20240201_0_L2A",
+   "item_source": "earth-search/sentinel-2-l2a",
+   "item_baseline": "05.10",
+   "product_uri": "S2B_MSIL2A_20240201T125859_N0510_R009_T19DEA_20240201T175508.SAFE",
+   "offset": 0.0,
+   "offset_reason": "baseline 5.10; 85.6% of B11 DN<1000 -> offset already removed (flag=True)",
+   "window_px": [
+    1628,
+    1591
+   ],
+   "tiles": 20,
+   "ocean_frac_in_window": 0.0,
+   "in_paper_test_set": true,
+   "sec": 12.8
+  },
+  "Hull-1-1": {
+   "date": "2020-01-08",
+   "scene_id": "S2B_MSIL2A_20200108T171359_N0213_R083_T08CMB_20200108T204833",
+   "item_id": "S2B_MSIL2A_20200108T171359_R083_T08CMB_20201029T153846",
+   "item_source": "planetary-computer/sentinel-2-l2a",
+   "item_baseline": "02.12",
+   "product_uri": "S2B_MSIL2A_20200108T171359_N0212_R083_T08CMB_20201029T153846.SAFE",
+   "offset": 0.0,
+   "offset_reason": "baseline 2.12 < 4.00: no BOA offset",
+   "window_px": [
+    2169,
+    2169
+   ],
+   "tiles": 36,
+   "ocean_frac_in_window": 0.32280844057500796,
+   "in_paper_test_set": true,
+   "sec": 124.1
+  },
+  "Hull-1-2": {
+   "date": "2020-01-08",
+   "scene_id": "S2B_MSIL2A_20200108T171359_N0213_R083_T08CMB_20200108T204833",
+   "item_id": "S2B_MSIL2A_20200108T171359_R083_T08CMB_20201029T153846",
+   "item_source": "planetary-computer/sentinel-2-l2a",
+   "item_baseline": "02.12",
+   "product_uri": "S2B_MSIL2A_20200108T171359_N0212_R083_T08CMB_20201029T153846.SAFE",
+   "offset": 0.0,
+   "offset_reason": "baseline 2.12 < 4.00: no BOA offset",
+   "window_px": [
+    2116,
+    2115
+   ],
+   "tiles": 36,
+   "ocean_frac_in_window": 0.2579745896401167,
+   "in_paper_test_set": true,
+   "sec": 21.4
+  },
+  "LarsenC-1-1": {
+   "date": "2020-01-19",
+   "scene_id": "S2B_MSIL2A_20200119T131859_N0213_R095_T20DML_20200119T145349",
+   "item_id": "S2B_20DML_20200119_0_L2A",
+   "item_source": "earth-search/sentinel-2-l2a",
+   "item_baseline": "02.13",
+   "product_uri": "S2B_MSIL2A_20200119T131859_N0213_R095_T20DML_20200119T145349.SAFE",
+   "offset": 0.0,
+   "offset_reason": "baseline 2.13 < 4.00: no BOA offset",
+   "window_px": [
+    1900,
+    1929
+   ],
+   "tiles": 25,
+   "ocean_frac_in_window": 0.0,
+   "in_paper_test_set": true,
+   "sec": 8.7
+  },
+  "LarsenC-1-2": {
+   "date": "2020-01-19",
+   "scene_id": "S2B_MSIL2A_20200119T131859_N0213_R095_T20DML_20200119T145349",
+   "item_id": "S2B_20DML_20200119_0_L2A",
+   "item_source": "earth-search/sentinel-2-l2a",
+   "item_baseline": "02.13",
+   "product_uri": "S2B_MSIL2A_20200119T131859_N0213_R095_T20DML_20200119T145349.SAFE",
+   "offset": 0.0,
+   "offset_reason": "baseline 2.13 < 4.00: no BOA offset",
+   "window_px": [
+    2463,
+    2322
+   ],
+   "tiles": 42,
+   "ocean_frac_in_window": 0.0,
+   "in_paper_test_set": true,
+   "sec": 11.0
+  },
+  "LarsenC-2-1": {
+   "date": "2023-01-13",
+   "scene_id": "S2B_MSIL1C_20230113T131909_N0509_R095_T20DMM_20230113T143904",
+   "item_id": "S2B_20DMM_20230113_0_L2A",
+   "item_source": "earth-search/sentinel-2-l2a",
+   "item_baseline": "05.09",
+   "product_uri": "S2B_MSIL2A_20230113T131909_N0509_R095_T20DMM_20230113T150305.SAFE",
+   "offset": 0.0,
+   "offset_reason": "baseline 5.09; 100.0% of B11 DN<1000 -> offset already removed (flag=True)",
+   "window_px": [
+    1849,
+    1838
+   ],
+   "tiles": 25,
+   "ocean_frac_in_window": 0.17287408245259178,
+   "in_paper_test_set": false,
+   "sec": 10.2
+  },
+  "Moscow-1-1": {
+   "date": "2019-12-28",
+   "scene_id": "S2B_MSIL2A_20191228T005509_N0213_R059_T51DVF_20191228T022325",
+   "item_id": "S2B_51DVF_20191228_0_L2A",
+   "item_source": "earth-search/sentinel-2-l2a",
+   "item_baseline": "02.13",
+   "product_uri": "S2B_MSIL2A_20191228T005509_N0213_R059_T51DVF_20191228T022325.SAFE",
+   "offset": 0.0,
+   "offset_reason": "baseline 2.13 < 4.00: no BOA offset",
+   "window_px": [
+    1925,
+    1904
+   ],
+   "tiles": 25,
+   "ocean_frac_in_window": 0.14071974244243152,
+   "in_paper_test_set": true,
+   "sec": 9.2
+  },
+  "Moscow-1-2": {
+   "date": "2019-12-28",
+   "scene_id": "S2B_MSIL2A_20191228T005509_N0213_R059_T51DVF_20191228T022325",
+   "item_id": "S2B_51DVF_20191228_0_L2A",
+   "item_source": "earth-search/sentinel-2-l2a",
+   "item_baseline": "02.13",
+   "product_uri": "S2B_MSIL2A_20191228T005509_N0213_R059_T51DVF_20191228T022325.SAFE",
+   "offset": 0.0,
+   "offset_reason": "baseline 2.13 < 4.00: no BOA offset",
+   "window_px": [
+    2224,
+    2249
+   ],
+   "tiles": 36,
+   "ocean_frac_in_window": 0.0,
+   "in_paper_test_set": true,
+   "sec": 9.9
+  },
+  "Nivlisen-1-1": {
+   "date": "2018-01-11",
+   "scene_id": "S2A_MSIL2A_20180111T080921_N9999_R049_T32DPG_20200429T083754",
+   "item_id": "S2A_32DPG_20180111_0_L2A",
+   "item_source": "earth-search/sentinel-2-l2a",
+   "item_baseline": "05.00",
+   "product_uri": "S2A_MSIL2A_20180111T080921_N0500_R049_T32DPG_20230802T025639.SAFE",
+   "offset": 0.0,
+   "offset_reason": "baseline 5.00; 100.0% of B11 DN<1000 -> offset already removed (flag=True)",
+   "window_px": [
+    2565,
+    2677
+   ],
+   "tiles": 49,
+   "ocean_frac_in_window": 0.0,
+   "in_paper_test_set": true,
+   "sec": 14.8
+  },
+  "Nivlisen-1-2": {
+   "date": "2018-01-11",
+   "scene_id": "S2A_MSIL2A_20180111T080921_N9999_R049_T32DPG_20200429T083754",
+   "item_id": "S2A_32DPG_20180111_0_L2A",
+   "item_source": "earth-search/sentinel-2-l2a",
+   "item_baseline": "05.00",
+   "product_uri": "S2A_MSIL2A_20180111T080921_N0500_R049_T32DPG_20230802T025639.SAFE",
+   "offset": 0.0,
+   "offset_reason": "baseline 5.00; 98.8% of B11 DN<1000 -> offset already removed (flag=True)",
+   "window_px": [
+    2603,
+    2675
+   ],
+   "tiles": 49,
+   "ocean_frac_in_window": 0.0,
+   "in_paper_test_set": true,
+   "sec": 11.4
+  },
+  "Roi-1-1": {
+   "date": "2020-01-09",
+   "scene_id": "S2B_MSIL2A_20200109T063819_N0213_R091_T35DNB_20200109T081602",
+   "item_id": "S2B_35DNB_20200109_0_L2A",
+   "item_source": "earth-search/sentinel-2-l2a",
+   "item_baseline": "02.13",
+   "product_uri": "S2B_MSIL2A_20200109T063819_N0213_R091_T35DNB_20200109T081602.SAFE",
+   "offset": 0.0,
+   "offset_reason": "baseline 2.13 < 4.00: no BOA offset",
+   "window_px": [
+    3210,
+    3244
+   ],
+   "tiles": 81,
+   "ocean_frac_in_window": 0.0,
+   "in_paper_test_set": true,
+   "sec": 23.5
+  },
+  "Roi-1-2": {
+   "date": "2020-01-09",
+   "scene_id": "S2B_MSIL2A_20200109T063819_N0213_R091_T35DNB_20200109T081602",
+   "item_id": "S2B_35DNB_20200109_0_L2A",
+   "item_source": "earth-search/sentinel-2-l2a",
+   "item_baseline": "02.13",
+   "product_uri": "S2B_MSIL2A_20200109T063819_N0213_R091_T35DNB_20200109T081602.SAFE",
+   "offset": 0.0,
+   "offset_reason": "baseline 2.13 < 4.00: no BOA offset",
+   "window_px": [
+    3266,
+    3296
+   ],
+   "tiles": 81,
+   "ocean_frac_in_window": 0.0,
+   "in_paper_test_set": true,
+   "sec": 22.9
+  },
+  "Roi-1-3": {
+   "date": "2020-01-09",
+   "scene_id": "S2B_MSIL2A_20200109T063819_N0213_R091_T35DNB_20200109T081602",
+   "item_id": "S2B_35DNB_20200109_0_L2A",
+   "item_source": "earth-search/sentinel-2-l2a",
+   "item_baseline": "02.13",
+   "product_uri": "S2B_MSIL2A_20200109T063819_N0213_R091_T35DNB_20200109T081602.SAFE",
+   "offset": 0.0,
+   "offset_reason": "baseline 2.13 < 4.00: no BOA offset",
+   "window_px": [
+    2402,
+    2434
+   ],
+   "tiles": 49,
+   "ocean_frac_in_window": 0.0,
+   "in_paper_test_set": true,
+   "sec": 11.4
+  },
+  "Abbott-1-1": {
+   "date": "2017-01-12",
+   "scene_id": "S2A_MSIL2A_20170112T151251_N9999_R139_T14CME_20191202T162734",
+   "item_id": "S2A_MSIL2A_20170112T151251_R139_T14CME_20210530T064212",
+   "item_source": "planetary-computer/sentinel-2-l2a",
+   "item_baseline": "03.00",
+   "product_uri": "S2A_MSIL2A_20170112T151251_N0300_R139_T14CME_20210530T064212.SAFE",
+   "offset": 0.0,
+   "offset_reason": "baseline 3.00 < 4.00: no BOA offset",
+   "window_px": [
+    3102,
+    3107
+   ],
+   "tiles": 64,
+   "ocean_frac_in_window": 0.0,
+   "in_paper_test_set": true,
+   "sec": 50.5
+  }
+ }
+}

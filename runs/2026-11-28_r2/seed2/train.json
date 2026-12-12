@@ -1,0 +1,155 @@
+{
+ "args": {
+  "out": "runs/2026-11-28_r2/seed2",
+  "seed": 2,
+  "epochs": 10,
+  "patience": 3,
+  "lr": 1e-05,
+  "enc_lr_mult": 0.1,
+  "teacher_w": 0.1,
+  "dense_w": 0.3,
+  "slush_w": 0.5,
+  "max_steps_per_epoch": 0
+ },
+ "bridge_layers": [
+  41,
+  54
+ ],
+ "trainable_params_decoder": 11875233,
+ "trainable_params_bridge": 11013120,
+ "total_params": 27776065,
+ "n_train_points": 335,
+ "train_counts": {
+  "L": 92,
+  "N": 236,
+  "S": 7
+ },
+ "n_val_points": 64,
+ "val_lake": 11,
+ "n_replay_crops": 108,
+ "labels": "labels/labelset_v3.csv",
+ "history": [
+  {
+   "val_bce": 0.23052,
+   "val_f1_090": 1.0,
+   "tp": 11,
+   "fp": 0,
+   "fn": 0,
+   "epoch": 0
+  },
+  {
+   "val_bce": 0.1415,
+   "val_f1_090": 1.0,
+   "tp": 11,
+   "fp": 0,
+   "fn": 0,
+   "epoch": 1,
+   "train_loss": [
+    0.31396,
+    0.20309,
+    0.01182,
+    0.60805,
+    0.04653
+   ],
+   "sec": 343
+  },
+  {
+   "val_bce": 0.16152,
+   "val_f1_090": 1.0,
+   "tp": 11,
+   "fp": 0,
+   "fn": 0,
+   "epoch": 2,
+   "train_loss": [
+    0.24249,
+    0.13509,
+    0.01094,
+    0.60566,
+    0.04355
+   ],
+   "sec": 347
+  },
+  {
+   "val_bce": 0.13429,
+   "val_f1_090": 0.9,
+   "tp": 9,
+   "fp": 0,
+   "fn": 2,
+   "epoch": 3,
+   "train_loss": [
+    0.22234,
+    0.11621,
+    0.01029,
+    0.62684,
+    0.04036
+   ],
+   "sec": 412
+  },
+  {
+   "val_bce": 0.10621,
+   "val_f1_090": 0.9,
+   "tp": 9,
+   "fp": 0,
+   "fn": 2,
+   "epoch": 4,
+   "train_loss": [
+    0.20168,
+    0.10086,
+    0.00963,
+    0.6181,
+    0.03611
+   ],
+   "sec": 337
+  },
+  {
+   "val_bce": 0.10932,
+   "val_f1_090": 0.9,
+   "tp": 9,
+   "fp": 0,
+   "fn": 2,
+   "epoch": 5,
+   "train_loss": [
+    0.19979,
+    0.09904,
+    0.01003,
+    0.6082,
+    0.03692
+   ],
+   "sec": 328
+  },
+  {
+   "val_bce": 0.10671,
+   "val_f1_090": 0.9,
+   "tp": 9,
+   "fp": 0,
+   "fn": 2,
+   "epoch": 6,
+   "train_loss": [
+    0.19687,
+    0.09731,
+    0.0106,
+    0.60102,
+    0.03628
+   ],
+   "sec": 336
+  },
+  {
+   "val_bce": 0.10873,
+   "val_f1_090": 0.9,
+   "tp": 9,
+   "fp": 0,
+   "fn": 2,
+   "epoch": 7,
+   "train_loss": [
+    0.18261,
+    0.08687,
+    0.009,
+    0.60038,
+    0.033
+   ],
+   "sec": 371
+  }
+ ],
+ "best_epoch": 4,
+ "total_sec": 2476
+}

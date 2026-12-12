@@ -1,0 +1,2 @@
+2026-12-09 21:32:33 MST  git 44cee4a03ecc57bb86795e0254914cb9aad355df (dirty)
+python -m l4a.harness eval --name DLR_tta4 --out runs/2026-12-09_DLR_tta4/ --tta --tta-mode image

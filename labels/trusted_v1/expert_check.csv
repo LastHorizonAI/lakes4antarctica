@@ -1,0 +1,51 @@
+pid,aoi,season,date,block,ai_label,phys,multi,s1_contrast_db,pl,trusted,reason,hard_disagree,pl_counts
+P182,Nivlisen,2024-25,2025-01-16,Nivlisen-core:20,L,WATER,"DRY,WATER",0.9,NA,,sources_disagree_or_mixed,1,
+P085,Nivlisen,2025-26,2026-01-31,Nivlisen-core:7,L,WATER,DRY,2.71,NA,,sources_disagree_or_mixed,1,
+P215,Nivlisen,2023-24,2024-01-12,Nivlisen-core:18,L,WATER,"DRY,WATER",1.02,LAKE,,sources_disagree_or_mixed,1,"[0, 9, 9]"
+P268,Nivlisen,2024-25,2025-01-16,Nivlisen-core:20,L,WATER,"DRY,MIXED",0.6,NA,,sources_disagree_or_mixed,1,
+NV092,Nivlisen,2023-24,2024-01-12,Nivlisen-core:7,U,MIXED,"DRY,WATER",0.53,LAKE,,phys_mixed,1,"[0, 9, 9]"
+NV176,Nivlisen,2023-24,2024-01-12,Nivlisen-core:25,U,MIXED,"DRY,MIXED",0.01,LAKE,,phys_mixed,1,"[0, 6, 6]"
+P000,Nivlisen,2025-26,2026-01-31,Nivlisen-core:35,L,WATER,DRY,-2.0,NA,,sources_disagree_or_mixed,1,
+NV097,Nivlisen,2024-25,2025-02-05,Nivlisen-core:4,N,DRY,"DRY,WATER",0.19,NA,,sources_disagree_or_mixed,1,
+NV118,Nivlisen,2025-26,2026-02-20,Nivlisen-core:29,N,DRY,WATER,-2.54,NA,,sources_disagree_or_mixed,1,
+P038,Nivlisen,2023-24,2024-02-11,Nivlisen-core:20,L,WATER,"DRY,MIXED",,MIXED,,sources_disagree_or_mixed,1,"[0, 9, 3]"
+NV123,Nivlisen,2023-24,2024-01-12,Nivlisen-core:26,L,MIXED,"DRY,MIXED",0.97,LAKE,,phys_mixed,1,"[0, 8, 8]"
+NV110,Nivlisen,2025-26,2025-12-28,Nivlisen-core:6,L,WATER,"DRY,MIXED",-1.06,NA,,sources_disagree_or_mixed,1,
+P021,Nivlisen,2025-26,2026-01-31,Nivlisen-core:18,L,WATER,"WATER,DRY",-1.43,NA,,sources_disagree_or_mixed,1,
+P218,Nivlisen,2023-24,2024-01-22,Nivlisen-core:24,L,WATER,DRY,1.68,NOT,,sources_disagree_or_mixed,1,"[0, 0, 0]"
+P273,Nivlisen,2025-26,2026-01-31,Nivlisen-core:20,L,WATER,"WATER,DRY",-0.51,NA,,sources_disagree_or_mixed,1,
+P100,Nivlisen,2023-24,2024-01-12,Nivlisen-core:25,U,MIXED,"DRY,MIXED",-0.05,LAKE,,phys_mixed,1,"[0, 6, 8]"
+P005,Nivlisen,2023-24,2024-01-22,Nivlisen-core:29,L,WATER,DRY,-1.19,MIXED,,sources_disagree_or_mixed,1,"[0, 9, 0]"
+P261,Nivlisen,2023-24,2024-01-12,Nivlisen-core:24,L,WATER,"DRY,MIXED",-0.82,MIXED,,sources_disagree_or_mixed,1,"[2, 2, 2]"
+P113,Nivlisen,2025-26,2026-02-20,Nivlisen-core:29,N,DRY,WATER,-1.89,NA,,sources_disagree_or_mixed,1,
+NV162,Nivlisen,2024-25,2024-12-27,Nivlisen-core:20,N,DRY,WATER,1.87,NA,,sources_disagree_or_mixed,1,
+P132,Nivlisen,2023-24,2024-01-12,Nivlisen-core:24,U,MIXED,"DRY,MIXED",-0.97,LAKE,,phys_mixed,1,"[0, 5, 9]"
+P238,Nivlisen,2025-26,2026-01-31,Nivlisen-core:7,L,WATER,DRY,-3.81,NA,,sources_disagree_or_mixed,1,
+NV011,Nivlisen,2025-26,2026-01-17,Nivlisen-core:20,N,DRY,"WATER,DRY,WATER",0.11,NA,,sources_disagree_or_mixed,1,
+P145,Nivlisen,2023-24,2024-01-22,Nivlisen-core:23,L,MIXED,DRY,-2.73,LAKE,,phys_mixed,1,"[0, 9, 9]"
+NV066,Nivlisen,2023-24,2024-01-22,Nivlisen:-2:3,U,WATER,DRY,1.29,LAKE,,sources_disagree_or_mixed,1,"[0, 9, 9]"
+NV157,Nivlisen,2023-24,2024-01-22,Nivlisen:-2:3,L,WATER,DRY,2.46,LAKE,,sources_disagree_or_mixed,1,"[0, 9, 9]"
+NV146,Nivlisen,2023-24,2024-01-12,Nivlisen-core:25,U,MIXED,"DRY,MIXED",-0.78,LAKE,,phys_mixed,1,"[0, 9, 9]"
+P264,Nivlisen,2024-25,2024-12-27,Nivlisen-core:24,L,WATER,DRY,-2.27,NA,,sources_disagree_or_mixed,1,
+P248,Nivlisen,2025-26,2026-01-31,Nivlisen-core:7,L,WATER,"DRY,DRY",-5.75,NA,,sources_disagree_or_mixed,1,
+P062,Nivlisen,2023-24,2024-02-11,Nivlisen-core:20,L,WATER,"DRY,WATER",,LAKE,,sources_disagree_or_mixed,1,"[9, 9, 9]"
+RI165,Riiser,2023-24,2023-12-30,Riiser:2:10,N,DRY,,0.18,NOT,,no_other_valid_scene,0,"[0, 0, 0]"
+RI140,Riiser,2024-25,2025-01-26,Riiser:0:9,N,DRY,,0.24,NA,,no_other_valid_scene,0,
+RI172,Riiser,2025-26,2026-01-25,Riiser:3:5,N,DRY,,-1.67,NA,,no_other_valid_scene,0,
+RI114,Riiser,2024-25,2025-02-22,Riiser:4:4,N,DRY,,-0.14,NA,,no_other_valid_scene,0,
+RI017,Riiser,2025-26,2026-01-25,Riiser:3:8,N,DRY,,-0.27,NA,,no_other_valid_scene,0,
+RI030,Riiser,2023-24,2023-12-30,Riiser:0:14,N,DRY,,-0.36,NOT,,no_other_valid_scene,0,"[0, 0, 0]"
+RI115,Riiser,2025-26,2025-12-29,Riiser:3:5,N,DRY,,0.88,NA,,no_other_valid_scene,0,
+RI069,Riiser,2023-24,2023-12-30,Riiser:2:10,N,DRY,,-0.38,NOT,,no_other_valid_scene,0,"[0, 0, 0]"
+RI049,Riiser,2024-25,2025-01-26,Riiser:2:6,N,DRY,,-1.19,NA,,no_other_valid_scene,0,
+BW071,Baudouin-W,2025-26,2026-01-23,Baudouin-W:5:4,L,WATER,,0.05,NA,,no_other_valid_scene,0,
+BW013,Baudouin-W,2024-25,2025-02-07,Baudouin-W:4:4,U,DRY,,1.11,NA,,no_other_valid_scene,0,
+BW068,Baudouin-W,2024-25,2025-01-08,Baudouin-W:9:1,N,DRY,,-0.1,NA,,no_other_valid_scene,0,
+BW015,Baudouin-W,2024-25,2025-02-07,Baudouin-W:5:4,L,WATER,,2.7,NA,,no_other_valid_scene,0,
+BE116,Baudouin-E,2023-24,2024-01-28,Baudouin-E:9:6,U,WATER,,-1.21,NOT,,no_other_valid_scene,1,"[0, 0, 0]"
+BE127,Baudouin-E,2024-25,2025-01-12,Baudouin-E:8:5,U,DRY,,1.16,NA,,no_other_valid_scene,0,
+BE046,Baudouin-E,2024-25,2025-01-12,Baudouin-E:11:2,L,MIXED,,0.15,NA,,no_other_valid_scene,0,
+BE133,Baudouin-E,2024-25,2025-02-07,Baudouin-E:5:2,N,DRY,,1.91,NA,,no_other_valid_scene,0,
+BE066,Baudouin-E,2023-24,2024-01-28,Baudouin-E:9:6,U,MIXED,,-1.33,MIXED,,no_other_valid_scene,0,"[0, 2, 0]"
+BE077,Baudouin-E,2025-26,2026-01-03,Baudouin-E:7:0,U,DRY,,0.07,NA,,no_other_valid_scene,0,
+BE071,Baudouin-E,2023-24,2024-01-28,Baudouin-E:11:2,N,INVALID,,0.96,NOT,,no_other_valid_scene,0,"[0, 0, 0]"

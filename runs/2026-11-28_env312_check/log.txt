@@ -1,0 +1,18 @@
+2026-11-28 01:23:02.079114: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1795854182.220207  985204 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1795854182.269220  985204 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1795854182.583335  985204 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1795854182.583378  985204 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1795854182.583379  985204 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1795854182.583381  985204 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2026-11-28 01:23:06.485305: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+{"region": "George VI ice shelf", "scene": "GeorgeVI-7", "site": "GeorgeVI-7-1", "date": "2024-02-01", "description": "oval lakes, shallow lakes, lakes under clouds", "scene_id": "S2B_MSIL1C_20240201T125859_N0510_R009_T19DEA_20240201T174011", "in_paper_test_set": true, "item_id": "S2B_19DEA_20240201_0_L2A", "item_source": "earth-search/sentinel-2-l2a", "item_baseline": "05.10", "product_uri": "S2B_MSIL2A_20240201T125859_N0510_R009_T19DEA_20240201T175508.SAFE", "offset": 0.0, "offset_reason": "baseline 5.10; 85.6% of B11 DN<1000 -> offset already removed (flag=True)", "window_px": [1628, 1591], "tiles": 20, "ocean_frac_in_window": 0.0, "f1_090_noocean": 0.8839, "sec": 19.5}
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+{"region": "Nivlisen ice shelf", "scene": "Nivlisen-1", "site": "Nivlisen-1-2", "date": "2018-01-11", "description": "oval lakes, floating ice, slush, narrow streams", "scene_id": "S2A_MSIL2A_20180111T080921_N9999_R049_T32DPG_20200429T083754", "in_paper_test_set": true, "item_id": "S2A_32DPG_20180111_0_L2A", "item_source": "earth-search/sentinel-2-l2a", "item_baseline": "05.00", "product_uri": "S2A_MSIL2A_20180111T080921_N0500_R049_T32DPG_20230802T025639.SAFE", "offset": 0.0, "offset_reason": "baseline 5.00; 98.8% of B11 DN<1000 -> offset already removed (flag=True)", "window_px": [2603, 2675], "tiles": 49, "ocean_frac_in_window": 0.0, "f1_090_noocean": 0.9027, "sec": 13.5}

@@ -1,0 +1,50 @@
+{
+ "2023-12-29": {
+  "polarlakes_file": "bw_2023-12-16.tif",
+  "ours_km2": 1.02,
+  "polarlakes_km2_in_our_valid": 0.522,
+  "polarlakes_km2_whole_raster": 0.528,
+  "polarlakes_stats_csv_max_area_km2": 0.5808,
+  "polarlakes_s2_scene_count": 16.0,
+  "intersection_km2": 0.332,
+  "iou": 0.275,
+  "frac_of_ours_in_polarlakes": 0.326,
+  "frac_of_polarlakes_in_ours": 0.636
+ },
+ "2024-01-12": {
+  "polarlakes_file": "bw_2024-01-01.tif",
+  "ours_km2": 6.58,
+  "polarlakes_km2_in_our_valid": 6.961,
+  "polarlakes_km2_whole_raster": 6.961,
+  "polarlakes_stats_csv_max_area_km2": 9.9878,
+  "polarlakes_s2_scene_count": 49.0,
+  "intersection_km2": 4.959,
+  "iou": 0.578,
+  "frac_of_ours_in_polarlakes": 0.754,
+  "frac_of_polarlakes_in_ours": 0.712
+ },
+ "2024-01-22": {
+  "polarlakes_file": "bw_2024-01-16.tif",
+  "ours_km2": 18.93,
+  "polarlakes_km2_in_our_valid": 27.343,
+  "polarlakes_km2_whole_raster": 27.343,
+  "polarlakes_stats_csv_max_area_km2": null,
+  "polarlakes_s2_scene_count": null,
+  "intersection_km2": 13.856,
+  "iou": 0.427,
+  "frac_of_ours_in_polarlakes": 0.732,
+  "frac_of_polarlakes_in_ours": 0.507
+ },
+ "2024-02-27": {
+  "polarlakes_file": "bw_2024-02-16.tif",
+  "ours_km2": 19.144,
+  "polarlakes_km2_in_our_valid": 17.804,
+  "polarlakes_km2_whole_raster": 17.898,
+  "polarlakes_stats_csv_max_area_km2": 17.066899999999997,
+  "polarlakes_s2_scene_count": 16.0,
+  "intersection_km2": 15.106,
+  "iou": 0.692,
+  "frac_of_ours_in_polarlakes": 0.789,
+  "frac_of_polarlakes_in_ours": 0.848
+ }
+}

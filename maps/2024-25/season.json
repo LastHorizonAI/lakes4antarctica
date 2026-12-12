@@ -1,0 +1,33 @@
+{
+ "season": "2024-25",
+ "dates": [
+  "2024-12-27",
+  "2025-01-16",
+  "2025-02-05",
+  "2025-02-25"
+ ],
+ "per_date_lake_km2": {
+  "2024-12-27": 22.153,
+  "2025-01-16": 119.7,
+  "2025-02-05": 117.264,
+  "2025-02-25": 89.24
+ },
+ "per_date_valid_frac": {
+  "2024-12-27": 1.0,
+  "2025-01-16": 1.0,
+  "2025-02-05": 1.0,
+  "2025-02-25": 1.0
+ },
+ "per_date_scl_cloud_frac": {
+  "2024-12-27": 0.0009,
+  "2025-01-16": 0.019,
+  "2025-02-05": 0.0273,
+  "2025-02-25": 0.0376
+ },
+ "max_single_date_lake_km2": 119.7,
+ "max_single_date": "2025-01-16",
+ "union_max_extent_lake_km2": 191.852,
+ "union_valid_frac_of_aoi": 1.0,
+ "aoi": "PolarLakes AOI_Nivlisen.shp (DLR), 2643.6 km2 polygon",
+ "sha256_season_max": "bea2b1a3a6c4212ebe8dc977e37a95fd3a11a8f901ba41a9d6a2d8f5cf1b4c2b"
+}

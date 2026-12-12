@@ -1,0 +1,30 @@
+281 planned
+0 281 {'pid': 'T2_Nivlisen_000', 'date': None, 'phys': None, 'pl': None, 'error': 'RuntimeError: nan crop'}
+10 281 {'pid': 'T2_Nivlisen_010', 'date': '2019-02-10', 'phys': 'INVALID', 'pl': [9, 0, 9], 'error': None}
+20 281 {'pid': 'T2_Nivlisen_021', 'date': '2021-03-01', 'phys': 'DRY', 'pl': [0, 0, 0], 'error': None}
+30 281 {'pid': 'T2_Nivlisen_032', 'date': '2023-02-26', 'phys': 'DRY', 'pl': [0, 0, 0], 'error': None}
+40 281 {'pid': 'T2_Nivlisen_043', 'date': None, 'phys': None, 'pl': None, 'error': 'RuntimeError: no usable item'}
+50 281 {'pid': 'T2_Nivlisen_053', 'date': None, 'phys': None, 'pl': None, 'error': 'RuntimeError: nan crop'}
+60 281 {'pid': 'T2_Nivlisen_063', 'date': '2024-02-11', 'phys': 'DRY', 'pl': [0, 0, 0], 'error': None}
+70 281 {'pid': 'T2_Nivlisen_073', 'date': '2023-01-27', 'phys': 'DRY', 'pl': [0, 0, 0], 'error': None}
+80 281 {'pid': 'T2_Nivlisen_083', 'date': '2021-12-26', 'phys': 'INVALID', 'pl': [0, 0, 0], 'error': None}
+90 281 {'pid': 'T2_Nivlisen_094', 'date': '2018-12-06', 'phys': 'DRY', 'pl': [0, 0, 0], 'error': None}
+100 281 {'pid': 'T2_Nivlisen_104', 'date': '2024-01-02', 'phys': 'DRY', 'pl': [0, 0, 0], 'error': None}
+110 281 {'pid': 'T2_Riiser_004', 'date': '2023-02-13', 'phys': 'DRY', 'pl': [0, 0, 0], 'error': None}
+120 281 {'pid': 'T2_Riiser_018', 'date': '2019-02-04', 'phys': 'MIXED', 'pl': [9, 9, 7], 'error': None}
+130 281 {'pid': 'T2_Riiser_029', 'date': '2022-02-18', 'phys': 'DRY', 'pl': [0, 0, 0], 'error': None}
+140 281 {'pid': 'T2_Riiser_041', 'date': '2022-12-15', 'phys': 'DRY', 'pl': [0, 0, 0], 'error': None}
+150 281 {'pid': 'T2_Riiser_053', 'date': '2021-01-08', 'phys': 'DRY', 'pl': [0, 0, 0], 'error': None}
+160 281 {'pid': 'T2_Riiser_064', 'date': '2022-01-03', 'phys': 'INVALID', 'pl': [0, 8, 8], 'error': None}
+170 281 {'pid': 'T2_Riiser_074', 'date': '2024-02-18', 'phys': 'DRY', 'pl': [0, 0, 0], 'error': None}
+180 281 {'pid': 'T2_Baudouin-E_008', 'date': '2019-12-30', 'phys': 'DRY', 'pl': [0, 0, 0], 'error': None}
+190 281 {'pid': 'T2_Baudouin-E_020', 'date': '2022-12-10', 'phys': 'DRY', 'pl': [0, 0, 0], 'error': None}
+200 281 {'pid': 'T2_Baudouin-E_031', 'date': None, 'phys': None, 'pl': None, 'error': 'RuntimeError: no usable item'}
+210 281 {'pid': 'T2_Baudouin-E_041', 'date': '2022-01-28', 'phys': 'INVALID', 'pl': [0, 0, 0], 'error': None}
+220 281 {'pid': 'T2_Baudouin-E_051', 'date': '2024-01-14', 'phys': 'DRY', 'pl': [0, 0, 0], 'error': None}
+230 281 {'pid': 'T2_Baudouin-E_062', 'date': '2020-01-09', 'phys': 'DRY', 'pl': [0, 0, 0], 'error': None}
+240 281 {'pid': 'T2_Baudouin-E_074', 'date': '2021-12-29', 'phys': 'INVALID', 'pl': [0, 0, 0], 'error': None}
+250 281 {'pid': 'T2_Baudouin-W_005', 'date': '2023-02-21', 'phys': 'MIXED', 'pl': [9, 1, 0], 'error': None}
+260 281 {'pid': 'T2_Baudouin-W_017', 'date': '2018-12-14', 'phys': 'DRY', 'pl': [0, 0, 0], 'error': None}
+270 281 {'pid': 'T2_Baudouin-W_028', 'date': '2023-12-15', 'phys': 'DRY', 'pl': [0, 0, 0], 'error': None}
+280 281 {'pid': 'T2_Baudouin-W_045', 'date': '2021-12-18', 'phys': 'DRY', 'pl': [0, 0, 0], 'error': None}

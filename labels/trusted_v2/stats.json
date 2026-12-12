@@ -1,0 +1,65 @@
+{
+ "v1_label_full": {
+  "Nivlisen|N": 79,
+  "Nivlisen|-": 143,
+  "Nivlisen|L": 19,
+  "Riiser|-": 44,
+  "Baudouin-W|-": 19,
+  "Baudouin-W|N": 3,
+  "Baudouin-E|-": 33,
+  "Baudouin-E|N": 9
+ },
+ "v1_label_noPL": {
+  "Nivlisen|N": 81,
+  "Nivlisen|-": 140,
+  "Nivlisen|L": 20,
+  "Riiser|-": 44,
+  "Baudouin-W|-": 19,
+  "Baudouin-W|N": 3,
+  "Baudouin-E|-": 33,
+  "Baudouin-E|N": 9
+ },
+ "v2new_label_full": {
+  "Nivlisen|N": 34,
+  "Nivlisen|-": 44,
+  "Nivlisen|L": 3,
+  "Riiser|-": 42,
+  "Riiser|N": 27,
+  "Baudouin-E|N": 22,
+  "Baudouin-E|-": 21,
+  "Baudouin-E|L": 5,
+  "Baudouin-W|L": 1,
+  "Baudouin-W|N": 15,
+  "Baudouin-W|-": 12
+ },
+ "v2new_label_noPL": {
+  "Nivlisen|N": 37,
+  "Nivlisen|-": 41,
+  "Nivlisen|L": 3,
+  "Riiser|-": 38,
+  "Riiser|N": 31,
+  "Baudouin-E|N": 22,
+  "Baudouin-E|-": 21,
+  "Baudouin-E|L": 5,
+  "Baudouin-W|L": 1,
+  "Baudouin-W|N": 15,
+  "Baudouin-W|-": 12
+ },
+ "n_total": 575,
+ "n_full": 217,
+ "n_full_lake": 28,
+ "n_noPL": 227,
+ "n_noPL_lake": 29,
+ "n_tricky": 348,
+ "reasons": {
+  "multi_disagree": 64,
+  "phys_MIXED": 106,
+  "pl_not_lake": 1,
+  "pl_has_lake": 10,
+  "no_valid_multi": 96,
+  "phys_INVALID": 78,
+  "landsat_disagree": 1,
+  "pl_lt2_periods": 1,
+  "tuckett_meltwater": 1
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "args": {
+  "out": "runs/2026-11-28_r3/seed1",
+  "seed": 1,
+  "epochs": 6,
+  "patience": 3,
+  "lr": 1e-05,
+  "close_w": 1.0,
+  "close_lab_w": 0.25,
+  "sp_w": 0.2,
+  "replay_w": 2.0,
+  "guard": 0.01,
+  "dense_w": 0.3,
+  "slush_w": 0.5,
+  "first_layer": 81
+ },
+ "labels": "labels/labelset_v4.csv",
+ "trainable_params": 189857,
+ "total_params": 27776065,
+ "n_train_points": 339,
+ "train_counts": {
+  "L": 97,
+  "N": 238,
+  "S": 4
+ },
+ "n_val_points": 64,
+ "val_lake": 11,
+ "n_replay_train": 88,
+ "n_replay_val": 20,
+ "history": [
+  {
+   "val_bce": 0.23087,
+   "val_f1_090": 1.0,
+   "tp": 11,
+   "fp": 0,
+   "fn": 0,
+   "replay_val_bce": 0.05826,
+   "replay_val_f1_090": 0.8937,
+   "score": 0.28914,
+   "epoch": 0
+  },
+  {
+   "val_bce": 0.15309,
+   "val_f1_090": 1.0,
+   "tp": 11,
+   "fp": 0,
+   "fn": 0,
+   "replay_val_bce": 0.05444,
+   "replay_val_f1_090": 0.8689,
+   "score": 0.20753,
+   "epoch": 1,
+   "train_loss": [
+    0.60008,
+    0.41392,
+    0.02872,
+    0.06472,
+    0.05389,
+    0.02522
+   ],
+   "sec": 321,
+   "guard_ok": false
+  },
+  {
+   "val_bce": 0.13729,
+   "val_f1_090": 0.9,
+   "tp": 9,
+   "fp": 0,
+   "fn": 2,
+   "replay_val_bce": 0.05612,
+   "replay_val_f1_090": 0.8424,
+   "score": 0.19341,
+   "epoch": 2,
+   "train_loss": [
+    0.43436,
+    0.26229,
+    0.02398,
+    0.06037,
+    0.042,
+    0.10254
+   ],
+   "sec": 367,
+   "guard_ok": false
+  },
+  {
+   "val_bce": 0.129,
+   "val_f1_090": 0.8421,
+   "tp": 8,
+   "fp": 0,
+   "fn": 3,
+   "replay_val_bce": 0.05646,
+   "replay_val_f1_090": 0.8226,
+   "score": 0.18546,
+   "epoch": 3,
+   "train_loss": [
+    0.37428,
+    0.19569,
+    0.02133,
+    0.06325,
+    0.03828,
+    0.16199
+   ],
+   "sec": 329,
+   "guard_ok": false
+  }
+ ],
+ "selected_epoch": 1,
+ "guard_failed": true,
+ "epoch0": {
+  "val_bce": 0.23087,
+  "val_f1_090": 1.0,
+  "tp": 11,
+  "fp": 0,
+  "fn": 0,
+  "replay_val_bce": 0.05826,
+  "replay_val_f1_090": 0.8937,
+  "score": 0.28914,
+  "epoch": 0
+ },
+ "total_sec": 1018
+}

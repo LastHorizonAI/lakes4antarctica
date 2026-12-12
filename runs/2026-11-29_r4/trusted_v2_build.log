@@ -1,0 +1,19 @@
+{
+ "n_total": 575,
+ "n_full": 217,
+ "n_full_lake": 28,
+ "n_noPL": 227,
+ "n_noPL_lake": 29,
+ "n_tricky": 348,
+ "reasons": {
+  "multi_disagree": 64,
+  "phys_MIXED": 106,
+  "pl_not_lake": 1,
+  "pl_has_lake": 10,
+  "no_valid_multi": 96,
+  "phys_INVALID": 78,
+  "landsat_disagree": 1,
+  "pl_lt2_periods": 1,
+  "tuckett_meltwater": 1
+ }
+}

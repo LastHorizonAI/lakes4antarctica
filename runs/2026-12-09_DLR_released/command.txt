@@ -1,0 +1,2 @@
+2026-12-09 21:24:59 MST  git 44cee4a03ecc57bb86795e0254914cb9aad355df (dirty)
+python -m l4a.harness eval --name DLR_released --out runs/2026-12-09_DLR_released/

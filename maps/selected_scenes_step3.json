@@ -1,0 +1,45 @@
+{
+ "_note": "Step 3 shelves. Chosen from <shelf>/scene_candidates.json (Earth Search, Dec 1 - Feb 28, tile cloud <= 60%): AOI coverage ~1.0, lowest SCL cloud, peak melt (mid-Jan to mid-Feb) first, plus one earlier/later date per season for label diversity.",
+ "Riiser": {
+  "2023-24": [
+   "2023-12-30",
+   "2024-02-11"
+  ],
+  "2024-25": [
+   "2025-01-26",
+   "2025-02-22"
+  ],
+  "2025-26": [
+   "2025-12-29",
+   "2026-01-25"
+  ]
+ },
+ "Baudouin-W": {
+  "2023-24": [
+   "2024-01-14",
+   "2024-01-28"
+  ],
+  "2024-25": [
+   "2025-01-08",
+   "2025-02-07"
+  ],
+  "2025-26": [
+   "2025-12-28",
+   "2026-01-23"
+  ]
+ },
+ "Baudouin-E": {
+  "2023-24": [
+   "2024-01-14",
+   "2024-01-28"
+  ],
+  "2024-25": [
+   "2025-01-12",
+   "2025-02-07"
+  ],
+  "2025-26": [
+   "2026-01-03",
+   "2026-02-06"
+  ]
+ }
+}

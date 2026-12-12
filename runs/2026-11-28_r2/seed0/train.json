@@ -1,0 +1,123 @@
+{
+ "args": {
+  "out": "runs/2026-11-28_r2/seed0",
+  "seed": 0,
+  "epochs": 10,
+  "patience": 3,
+  "lr": 1e-05,
+  "enc_lr_mult": 0.1,
+  "teacher_w": 0.1,
+  "dense_w": 0.3,
+  "slush_w": 0.5,
+  "max_steps_per_epoch": 0
+ },
+ "bridge_layers": [
+  41,
+  54
+ ],
+ "trainable_params_decoder": 11875233,
+ "trainable_params_bridge": 11013120,
+ "total_params": 27776065,
+ "n_train_points": 335,
+ "train_counts": {
+  "L": 92,
+  "N": 236,
+  "S": 7
+ },
+ "n_val_points": 64,
+ "val_lake": 11,
+ "n_replay_crops": 108,
+ "labels": "labels/labelset_v3.csv",
+ "history": [
+  {
+   "val_bce": 0.23052,
+   "val_f1_090": 1.0,
+   "tp": 11,
+   "fp": 0,
+   "fn": 0,
+   "epoch": 0
+  },
+  {
+   "val_bce": 0.13832,
+   "val_f1_090": 1.0,
+   "tp": 11,
+   "fp": 0,
+   "fn": 0,
+   "epoch": 1,
+   "train_loss": [
+    0.30521,
+    0.19421,
+    0.01206,
+    0.61541,
+    0.04584
+   ],
+   "sec": 363
+  },
+  {
+   "val_bce": 0.12731,
+   "val_f1_090": 0.9,
+   "tp": 9,
+   "fp": 0,
+   "fn": 2,
+   "epoch": 2,
+   "train_loss": [
+    0.24696,
+    0.13928,
+    0.01161,
+    0.61364,
+    0.04283
+   ],
+   "sec": 308
+  },
+  {
+   "val_bce": 0.15071,
+   "val_f1_090": 1.0,
+   "tp": 11,
+   "fp": 0,
+   "fn": 0,
+   "epoch": 3,
+   "train_loss": [
+    0.23337,
+    0.13094,
+    0.01062,
+    0.60764,
+    0.03848
+   ],
+   "sec": 319
+  },
+  {
+   "val_bce": 0.13119,
+   "val_f1_090": 0.9524,
+   "tp": 10,
+   "fp": 0,
+   "fn": 1,
+   "epoch": 4,
+   "train_loss": [
+    0.21679,
+    0.11298,
+    0.01005,
+    0.61338,
+    0.03946
+   ],
+   "sec": 490
+  },
+  {
+   "val_bce": 0.13085,
+   "val_f1_090": 0.9524,
+   "tp": 10,
+   "fp": 0,
+   "fn": 1,
+   "epoch": 5,
+   "train_loss": [
+    0.20062,
+    0.10244,
+    0.00953,
+    0.61485,
+    0.03384
+   ],
+   "sec": 556
+  }
+ ],
+ "best_epoch": 2,
+ "total_sec": 2035
+}

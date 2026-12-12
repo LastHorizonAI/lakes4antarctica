@@ -1,0 +1,14 @@
+{
+ "created": "2026-11-28 (America/Vancouver)",
+ "script": "scripts/labels_v3.py",
+ "rules": "Labels v3 (round 2): consensus + physics + temporal labels for train/val point crops. Held-out labels untouched.\nStages:\n  cropprobs : full 480x480 probabilities of the Step 3 seeds on every point crop -> <out>/cropprobs/<pid>.npz\n  build     : dense masks <out>/dense/<pid>.npz (uint8: 0 not lake, 1 lake, 2 slush/transient candidate, 255 ignore)\n              + labels/labelset_v3.csv (+ provenance json) + <out>/stats.json\nVotes per pixel: DLR released (A, teacher in the Step 3 cache), our 3 Step-3 seeds, physics (Moussavi 2020 core rule:\nNDWI_ice>0.18 & (B3-B4)>0.09, not rock/cloud), Chudley 2026 U-Net (p>0.5, Greenland-trained, independent).\n  lake (1)     : A>0.9 & all seeds>0.9 & physics water\n  not lake (0) : A<0.1 & all seeds<0.1 & not physics water & Chudley<0.5\n  slush (2)    : A>0.9 & not physics water & Chudley<0.5 & 0.05<NDWI_ice<=0.18 (blue-ish, too weakly absorbing for\n                 ponded water: Moussavi's 0.18 sits between the slush 99th and lake 5th percentiles)\n  else 255 (ignore).\nPoint label (centre): AI label, overridden by a confident human label (train only); AI-unsure points get the consensus\nlabel of the 3x3 centre if all 9 agree; AI L/N points whose 3x3 centre is unanimously the opposite consensus class are\ndropped as conflicts (not flipped). Temporal: fraction of the season's mapped dates with A p>0.9 at the point\n(maps/<shelf>/<season>/*_prob.tif; cloud pixels excluded) -> 'persist' column; a point labelled lake by consensus but\nseen as lake on only 1 of >=2 valid dates and slush-like is set to slush.\nUsage: python scripts/labels_v3.py --stage cropprobs|build --out runs/2026-11-28_r2/labels_v3",
+ "inputs": [
+  "labels/labelset_v2.csv",
+  "runs/2026-11-28_ft/cache/points (A teacher)",
+  "runs/2026-11-28_ft/seed*/best.weights.h5",
+  "runs/2026-11-28_r2/bands/points",
+  "runs/2026-11-28_r2/baselines/chudley_crops",
+  "maps/**/_prob.tif"
+ ],
+ "note": "AI/consensus labels are NOT human-checked. Held-out labels are unchanged (evaluation only)."
+}

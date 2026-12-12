@@ -1,0 +1,2 @@
+2026-11-28 21:52:28 rc=0 peak_rss_gb=1.92 limit=3.0 killed_by_limit=False cmd=envs/venv312/bin/python scripts/pilot_crops_v5.py --out runs/2026-11-29_r4/pilot --n 340
+2026-11-28 22:21:44 rc=0 peak_rss_gb=1.88 limit=3.0 killed_by_limit=False cmd=envs/venv312/bin/python scripts/pilot_crops_v5.py --out runs/2026-11-29_r4/pilot --n 340 --seed 8 --prefix P6

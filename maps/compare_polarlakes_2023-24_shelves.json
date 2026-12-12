@@ -1,0 +1,23 @@
+{
+ "Riiser": {
+  "ours_km2": 0.817,
+  "polarlakes_sum_km2": 2.434,
+  "iou": 0.0,
+  "frac_ours_in_pl": 0.0,
+  "frac_pl_in_ours": 0.0
+ },
+ "Baudouin-W": {
+  "ours_km2": 2.426,
+  "polarlakes_sum_km2": 3.12,
+  "iou": 0.459,
+  "frac_ours_in_pl": 0.719,
+  "frac_pl_in_ours": 0.559
+ },
+ "Baudouin-E": {
+  "ours_km2": 3.972,
+  "polarlakes_sum_km2": 4.088,
+  "iou": 0.25,
+  "frac_ours_in_pl": 0.406,
+  "frac_pl_in_ours": 0.395
+ }
+}

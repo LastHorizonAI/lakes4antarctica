@@ -1,0 +1,134 @@
+== label_full all n 217 lake 28 blocks 80
+   F1: {'A': 0.9492, 'moussavi2020': 1.0, 'corr2022': 1.0, 'stokes2019': 0.9492, 'ndwiice025': 0.963, 'chudley2026': 0.9057, 'r1_s0': 1.0, 'r1_s1': 1.0, 'r1_s2': 0.9643, 'r2_s0': 0.9818, 'r2_s1': 1.0, 'r2_s2': 0.9818, 'r3_s0': 0.9825, 'r3_s1': 0.9825, 'r3_s2': 0.9825, 'pilot_0': 1.0, 'pilot_1': 1.0, 'pilotad_0': 1.0, 'r1_ens': 1.0, 'r2_ens': 0.9818, 'r3_ens': 0.9825, 'pilot_ens': 1.0, 'r3_dlrens': 0.9825, 'pilot_dlrens': 0.9825}
+   r1           vs A: diff 0.0389 CI95 [-0.0065, 0.1062] no detectable difference
+   r2           vs A: diff 0.0387 CI95 [-0.0171, 0.1163] no detectable difference
+   r3           vs A: diff 0.0333 CI95 [0.0, 0.0943] no detectable difference
+   pilot        vs A: diff 0.0508 CI95 [0.0, 0.125] no detectable difference
+   pilotad      vs A: diff 0.0508 CI95 [0.0, 0.125] no detectable difference
+   r1_ens       vs A: diff 0.0508 CI95 [0.0, 0.125] no detectable difference
+   r2_ens       vs A: diff 0.0327 CI95 [-0.0335, 0.1137] no detectable difference
+   r3_ens       vs A: diff 0.0333 CI95 [0.0, 0.0943] no detectable difference
+   r3_dlrens    vs A: diff 0.0333 CI95 [0.0, 0.0943] no detectable difference
+   pilot_ens    vs A: diff 0.0508 CI95 [0.0, 0.125] no detectable difference
+   pilot_dlrens vs A: diff 0.0333 CI95 [0.0, 0.0943] no detectable difference
+== label_full late_2021+ n 173 lake 23 blocks 65
+   F1: {'A': 0.9388, 'moussavi2020': 1.0, 'corr2022': 1.0, 'stokes2019': 0.9388, 'ndwiice025': 0.9545, 'chudley2026': 0.8837, 'r1_s0': 1.0, 'r1_s1': 1.0, 'r1_s2': 0.9565, 'r2_s0': 0.9778, 'r2_s1': 1.0, 'r2_s2': 0.9778, 'r3_s0': 0.9787, 'r3_s1': 0.9787, 'r3_s2': 0.9787, 'pilot_0': 1.0, 'pilot_1': 1.0, 'pilotad_0': 1.0, 'r1_ens': 1.0, 'r2_ens': 0.9778, 'r3_ens': 0.9787, 'pilot_ens': 1.0, 'r3_dlrens': 0.9787, 'pilot_dlrens': 0.9787}
+   r1           vs A: diff 0.0467 CI95 [-0.0078, 0.1354] no detectable difference
+   r2           vs A: diff 0.0464 CI95 [-0.021, 0.1481] no detectable difference
+   r3           vs A: diff 0.0399 CI95 [0.0, 0.1186] no detectable difference
+   pilot        vs A: diff 0.0612 CI95 [0.0, 0.1579] no detectable difference
+   pilotad      vs A: diff 0.0612 CI95 [0.0, 0.1579] no detectable difference
+   r1_ens       vs A: diff 0.0612 CI95 [0.0, 0.1579] no detectable difference
+   r2_ens       vs A: diff 0.039 CI95 [-0.04, 0.1429] no detectable difference
+   r3_ens       vs A: diff 0.0399 CI95 [0.0, 0.1186] no detectable difference
+   r3_dlrens    vs A: diff 0.0399 CI95 [0.0, 0.1186] no detectable difference
+   pilot_ens    vs A: diff 0.0612 CI95 [0.0, 0.1579] no detectable difference
+   pilot_dlrens vs A: diff 0.0399 CI95 [0.0, 0.1186] no detectable difference
+== label_full early_<=2020 n 44 lake 5 blocks 35
+   F1: {'A': 1.0, 'moussavi2020': 1.0, 'corr2022': 1.0, 'stokes2019': 1.0, 'ndwiice025': 1.0, 'chudley2026': 1.0, 'r1_s0': 1.0, 'r1_s1': 1.0, 'r1_s2': 1.0, 'r2_s0': 1.0, 'r2_s1': 1.0, 'r2_s2': 1.0, 'r3_s0': 1.0, 'r3_s1': 1.0, 'r3_s2': 1.0, 'pilot_0': 1.0, 'pilot_1': 1.0, 'pilotad_0': 1.0, 'r1_ens': 1.0, 'r2_ens': 1.0, 'r3_ens': 1.0, 'pilot_ens': 1.0, 'r3_dlrens': 1.0, 'pilot_dlrens': 1.0}
+   r1           vs A: diff 0.0 CI95 [0.0, 0.0] no detectable difference
+   r2           vs A: diff 0.0 CI95 [0.0, 0.0] no detectable difference
+   r3           vs A: diff 0.0 CI95 [0.0, 0.0] no detectable difference
+   pilot        vs A: diff 0.0 CI95 [0.0, 0.0] no detectable difference
+   pilotad      vs A: diff 0.0 CI95 [0.0, 0.0] no detectable difference
+   r1_ens       vs A: diff 0.0 CI95 [0.0, 0.0] no detectable difference
+   r2_ens       vs A: diff 0.0 CI95 [0.0, 0.0] no detectable difference
+   r3_ens       vs A: diff 0.0 CI95 [0.0, 0.0] no detectable difference
+   r3_dlrens    vs A: diff 0.0 CI95 [0.0, 0.0] no detectable difference
+   pilot_ens    vs A: diff 0.0 CI95 [0.0, 0.0] no detectable difference
+   pilot_dlrens vs A: diff 0.0 CI95 [0.0, 0.0] no detectable difference
+== label_full Baudouin-E n 36 lake 5 blocks 21
+   F1: {'A': 0.9091, 'moussavi2020': 1.0, 'corr2022': 1.0, 'stokes2019': 1.0, 'ndwiice025': 0.8889, 'chudley2026': 1.0, 'r1_s0': 1.0, 'r1_s1': 1.0, 'r1_s2': 1.0, 'r2_s0': 1.0, 'r2_s1': 1.0, 'r2_s2': 1.0, 'r3_s0': 1.0, 'r3_s1': 1.0, 'r3_s2': 1.0, 'pilot_0': 1.0, 'pilot_1': 1.0, 'pilotad_0': 1.0, 'r1_ens': 1.0, 'r2_ens': 1.0, 'r3_ens': 1.0, 'pilot_ens': 1.0, 'r3_dlrens': 1.0, 'pilot_dlrens': 1.0}
+   r1           vs A: diff 0.0909 CI95 [0.0, 0.4] no detectable difference
+   r2           vs A: diff 0.0909 CI95 [0.0, 0.4] no detectable difference
+   r3           vs A: diff 0.0909 CI95 [0.0, 0.4] no detectable difference
+   pilot        vs A: diff 0.0909 CI95 [0.0, 0.4] no detectable difference
+   pilotad      vs A: diff 0.0909 CI95 [0.0, 0.4] no detectable difference
+   r1_ens       vs A: diff 0.0909 CI95 [0.0, 0.4] no detectable difference
+   r2_ens       vs A: diff 0.0909 CI95 [0.0, 0.4] no detectable difference
+   r3_ens       vs A: diff 0.0909 CI95 [0.0, 0.4] no detectable difference
+   r3_dlrens    vs A: diff 0.0909 CI95 [0.0, 0.4] no detectable difference
+   pilot_ens    vs A: diff 0.0909 CI95 [0.0, 0.4] no detectable difference
+   pilot_dlrens vs A: diff 0.0909 CI95 [0.0, 0.4] no detectable difference
+label_full Baudouin-W {'n': 19, 'n_lake': 1, 'n_blocks': 10, 'skipped': 'too few lakes/blocks'}
+== label_full Nivlisen n 135 lake 22 blocks 35
+   F1: {'A': 0.9565, 'moussavi2020': 1.0, 'corr2022': 1.0, 'stokes2019': 0.9362, 'ndwiice025': 0.9767, 'chudley2026': 0.878, 'r1_s0': 1.0, 'r1_s1': 1.0, 'r1_s2': 0.9545, 'r2_s0': 0.9767, 'r2_s1': 1.0, 'r2_s2': 0.9767, 'r3_s0': 0.9778, 'r3_s1': 0.9778, 'r3_s2': 0.9778, 'pilot_0': 1.0, 'pilot_1': 1.0, 'pilotad_0': 1.0, 'r1_ens': 1.0, 'r2_ens': 0.9767, 'r3_ens': 0.9778, 'pilot_ens': 1.0, 'r3_dlrens': 0.9778, 'pilot_dlrens': 0.9778}
+   r1           vs A: diff 0.0283 CI95 [-0.0167, 0.0966] no detectable difference
+   r2           vs A: diff 0.028 CI95 [-0.0367, 0.1111] no detectable difference
+   r3           vs A: diff 0.0213 CI95 [0.0, 0.0769] no detectable difference
+   pilot        vs A: diff 0.0435 CI95 [0.0, 0.122] no detectable difference
+   pilotad      vs A: diff 0.0435 CI95 [0.0, 0.122] no detectable difference
+   r1_ens       vs A: diff 0.0435 CI95 [0.0, 0.122] no detectable difference
+   r2_ens       vs A: diff 0.0202 CI95 [-0.0594, 0.1111] no detectable difference
+   r3_ens       vs A: diff 0.0213 CI95 [0.0, 0.0769] no detectable difference
+   r3_dlrens    vs A: diff 0.0213 CI95 [0.0, 0.0769] no detectable difference
+   pilot_ens    vs A: diff 0.0435 CI95 [0.0, 0.122] no detectable difference
+   pilot_dlrens vs A: diff 0.0213 CI95 [0.0, 0.0769] no detectable difference
+label_full Riiser {'n': 27, 'n_lake': 0, 'n_blocks': 14, 'skipped': 'too few lakes/blocks'}
+== label_noPL all n 227 lake 29 blocks 81
+   F1: {'A': 0.9062, 'moussavi2020': 1.0, 'corr2022': 1.0, 'stokes2019': 0.9508, 'ndwiice025': 0.9643, 'chudley2026': 0.9091, 'r1_s0': 1.0, 'r1_s1': 1.0, 'r1_s2': 0.9655, 'r2_s0': 0.9825, 'r2_s1': 1.0, 'r2_s2': 0.9825, 'r3_s0': 0.9667, 'r3_s1': 0.9667, 'r3_s2': 0.9667, 'pilot_0': 1.0, 'pilot_1': 1.0, 'pilotad_0': 1.0, 'r1_ens': 1.0, 'r2_ens': 0.9825, 'r3_ens': 0.9667, 'pilot_ens': 1.0, 'r3_dlrens': 0.9355, 'pilot_dlrens': 0.9508}
+   r1           vs A: diff 0.0823 CI95 [0.0038, 0.1989] better
+   r2           vs A: diff 0.0821 CI95 [-0.0057, 0.2] no detectable difference
+   r3           vs A: diff 0.0604 CI95 [0.0, 0.1353] no detectable difference
+   pilot        vs A: diff 0.0938 CI95 [0.0145, 0.2113] better
+   pilotad      vs A: diff 0.0938 CI95 [0.0145, 0.2113] better
+   r1_ens       vs A: diff 0.0938 CI95 [0.0145, 0.2113] better
+   r2_ens       vs A: diff 0.0762 CI95 [-0.0188, 0.2] no detectable difference
+   r3_ens       vs A: diff 0.0604 CI95 [0.0, 0.1353] no detectable difference
+   r3_dlrens    vs A: diff 0.0292 CI95 [0.0, 0.0808] no detectable difference
+   pilot_ens    vs A: diff 0.0938 CI95 [0.0145, 0.2113] better
+   pilot_dlrens vs A: diff 0.0446 CI95 [0.0, 0.0986] no detectable difference
+== label_noPL late_2021+ n 180 lake 24 blocks 66
+   F1: {'A': 0.8889, 'moussavi2020': 1.0, 'corr2022': 1.0, 'stokes2019': 0.9412, 'ndwiice025': 0.9565, 'chudley2026': 0.8889, 'r1_s0': 1.0, 'r1_s1': 1.0, 'r1_s2': 0.9583, 'r2_s0': 0.9787, 'r2_s1': 1.0, 'r2_s2': 0.9787, 'r3_s0': 0.96, 'r3_s1': 0.96, 'r3_s2': 0.96, 'pilot_0': 1.0, 'pilot_1': 1.0, 'pilotad_0': 1.0, 'r1_ens': 1.0, 'r2_ens': 0.9787, 'r3_ens': 0.96, 'pilot_ens': 1.0, 'r3_dlrens': 0.9231, 'pilot_dlrens': 0.9412}
+   r1           vs A: diff 0.0972 CI95 [0.0045, 0.2382] better
+   r2           vs A: diff 0.0969 CI95 [-0.0071, 0.2444] no detectable difference
+   r3           vs A: diff 0.0711 CI95 [0.0, 0.1615] no detectable difference
+   pilot        vs A: diff 0.1111 CI95 [0.0175, 0.2549] better
+   pilotad      vs A: diff 0.1111 CI95 [0.0175, 0.2549] better
+   r1_ens       vs A: diff 0.1111 CI95 [0.0175, 0.2549] better
+   r2_ens       vs A: diff 0.0898 CI95 [-0.0231, 0.2414] no detectable difference
+   r3_ens       vs A: diff 0.0711 CI95 [0.0, 0.1615] no detectable difference
+   r3_dlrens    vs A: diff 0.0342 CI95 [0.0, 0.0978] no detectable difference
+   pilot_ens    vs A: diff 0.1111 CI95 [0.0175, 0.2549] better
+   pilot_dlrens vs A: diff 0.0523 CI95 [0.0, 0.1167] no detectable difference
+== label_noPL early_<=2020 n 47 lake 5 blocks 36
+   F1: {'A': 1.0, 'moussavi2020': 1.0, 'corr2022': 1.0, 'stokes2019': 1.0, 'ndwiice025': 1.0, 'chudley2026': 1.0, 'r1_s0': 1.0, 'r1_s1': 1.0, 'r1_s2': 1.0, 'r2_s0': 1.0, 'r2_s1': 1.0, 'r2_s2': 1.0, 'r3_s0': 1.0, 'r3_s1': 1.0, 'r3_s2': 1.0, 'pilot_0': 1.0, 'pilot_1': 1.0, 'pilotad_0': 1.0, 'r1_ens': 1.0, 'r2_ens': 1.0, 'r3_ens': 1.0, 'pilot_ens': 1.0, 'r3_dlrens': 1.0, 'pilot_dlrens': 1.0}
+   r1           vs A: diff 0.0 CI95 [0.0, 0.0] no detectable difference
+   r2           vs A: diff 0.0 CI95 [0.0, 0.0] no detectable difference
+   r3           vs A: diff 0.0 CI95 [0.0, 0.0] no detectable difference
+   pilot        vs A: diff 0.0 CI95 [0.0, 0.0] no detectable difference
+   pilotad      vs A: diff 0.0 CI95 [0.0, 0.0] no detectable difference
+   r1_ens       vs A: diff 0.0 CI95 [0.0, 0.0] no detectable difference
+   r2_ens       vs A: diff 0.0 CI95 [0.0, 0.0] no detectable difference
+   r3_ens       vs A: diff 0.0 CI95 [0.0, 0.0] no detectable difference
+   r3_dlrens    vs A: diff 0.0 CI95 [0.0, 0.0] no detectable difference
+   pilot_ens    vs A: diff 0.0 CI95 [0.0, 0.0] no detectable difference
+   pilot_dlrens vs A: diff 0.0 CI95 [0.0, 0.0] no detectable difference
+== label_noPL Baudouin-E n 36 lake 5 blocks 21
+   F1: {'A': 0.9091, 'moussavi2020': 1.0, 'corr2022': 1.0, 'stokes2019': 1.0, 'ndwiice025': 0.8889, 'chudley2026': 1.0, 'r1_s0': 1.0, 'r1_s1': 1.0, 'r1_s2': 1.0, 'r2_s0': 1.0, 'r2_s1': 1.0, 'r2_s2': 1.0, 'r3_s0': 1.0, 'r3_s1': 1.0, 'r3_s2': 1.0, 'pilot_0': 1.0, 'pilot_1': 1.0, 'pilotad_0': 1.0, 'r1_ens': 1.0, 'r2_ens': 1.0, 'r3_ens': 1.0, 'pilot_ens': 1.0, 'r3_dlrens': 1.0, 'pilot_dlrens': 1.0}
+   r1           vs A: diff 0.0909 CI95 [0.0, 0.4] no detectable difference
+   r2           vs A: diff 0.0909 CI95 [0.0, 0.4] no detectable difference
+   r3           vs A: diff 0.0909 CI95 [0.0, 0.4] no detectable difference
+   pilot        vs A: diff 0.0909 CI95 [0.0, 0.4] no detectable difference
+   pilotad      vs A: diff 0.0909 CI95 [0.0, 0.4] no detectable difference
+   r1_ens       vs A: diff 0.0909 CI95 [0.0, 0.4] no detectable difference
+   r2_ens       vs A: diff 0.0909 CI95 [0.0, 0.4] no detectable difference
+   r3_ens       vs A: diff 0.0909 CI95 [0.0, 0.4] no detectable difference
+   r3_dlrens    vs A: diff 0.0909 CI95 [0.0, 0.4] no detectable difference
+   pilot_ens    vs A: diff 0.0909 CI95 [0.0, 0.4] no detectable difference
+   pilot_dlrens vs A: diff 0.0909 CI95 [0.0, 0.4] no detectable difference
+label_noPL Baudouin-W {'n': 19, 'n_lake': 1, 'n_blocks': 10, 'skipped': 'too few lakes/blocks'}
+== label_noPL Nivlisen n 141 lake 23 blocks 36
+   F1: {'A': 0.902, 'moussavi2020': 1.0, 'corr2022': 1.0, 'stokes2019': 0.9388, 'ndwiice025': 0.9778, 'chudley2026': 0.8837, 'r1_s0': 1.0, 'r1_s1': 1.0, 'r1_s2': 0.9565, 'r2_s0': 0.9778, 'r2_s1': 1.0, 'r2_s2': 0.9778, 'r3_s0': 0.9583, 'r3_s1': 0.9583, 'r3_s2': 0.9583, 'pilot_0': 1.0, 'pilot_1': 1.0, 'pilotad_0': 1.0, 'r1_ens': 1.0, 'r2_ens': 0.9778, 'r3_ens': 0.9583, 'pilot_ens': 1.0, 'r3_dlrens': 0.92, 'pilot_dlrens': 0.9388}
+   r1           vs A: diff 0.0835 CI95 [-0.0081, 0.2222] no detectable difference
+   r2           vs A: diff 0.0832 CI95 [-0.0202, 0.2305] no detectable difference
+   r3           vs A: diff 0.0564 CI95 [0.0, 0.1399] no detectable difference
+   pilot        vs A: diff 0.098 CI95 [0.0, 0.24] no detectable difference
+   pilotad      vs A: diff 0.098 CI95 [0.0, 0.24] no detectable difference
+   r1_ens       vs A: diff 0.098 CI95 [0.0, 0.24] no detectable difference
+   r2_ens       vs A: diff 0.0758 CI95 [-0.0371, 0.2258] no detectable difference
+   r3_ens       vs A: diff 0.0564 CI95 [0.0, 0.1399] no detectable difference
+   r3_dlrens    vs A: diff 0.018 CI95 [0.0, 0.0611] no detectable difference
+   pilot_ens    vs A: diff 0.098 CI95 [0.0, 0.24] no detectable difference
+   pilot_dlrens vs A: diff 0.0368 CI95 [0.0, 0.0848] no detectable difference
+label_noPL Riiser {'n': 31, 'n_lake': 0, 'n_blocks': 14, 'skipped': 'too few lakes/blocks'}

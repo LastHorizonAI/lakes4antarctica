@@ -1,0 +1,116 @@
+{
+ "reference": "runs/2026-12-09_DLR_released",
+ "candidates": {
+  "runs/2026-12-10_TerraMind_tiny_head": {
+   "paper16": {
+    "n_units": 16,
+    "unit": "site",
+    "missing": [],
+    "ref_f1": 0.8811,
+    "cand_f1": 0.8058,
+    "cand_f1_each": [
+     0.7988,
+     0.8122,
+     0.8065
+    ],
+    "diff": -0.0753,
+    "ci": {
+     "95": [
+      -0.2061,
+      -0.0365
+     ],
+     "99.17": [
+      -0.2685,
+      -0.0266
+     ]
+    },
+    "verdict95": "worse",
+    "verdict99": "worse"
+   },
+   "heldout": {
+    "n_units": 48,
+    "unit": "5km block",
+    "n_points": 204,
+    "n_lake": 78,
+    "ref_f1": 0.962,
+    "cand_f1": 0.8565,
+    "cand_f1_each": [
+     0.8,
+     0.9167,
+     0.8529
+    ],
+    "diff": -0.1055,
+    "ci": {
+     "95": [
+      -0.1734,
+      -0.0353
+     ],
+     "99.17": [
+      -0.1982,
+      -0.0095
+     ]
+    },
+    "n_boot_valid": 20000,
+    "verdict95": "worse",
+    "verdict99": "worse"
+   },
+   "unseen": {
+    "n_units": 42,
+    "unit": "5km block",
+    "n_points": 148,
+    "n_lake": 24,
+    "ref_f1": 0.4082,
+    "cand_f1": 0.1046,
+    "cand_f1_each": [
+     0.08,
+     0.08,
+     0.1538
+    ],
+    "diff": -0.3035,
+    "ci": {
+     "95": [
+      -0.464,
+      0.0
+     ],
+     "99.17": [
+      -0.5273,
+      0.1333
+     ]
+    },
+    "n_boot_valid": 19691,
+    "verdict95": "no detectable difference",
+    "verdict99": "no detectable difference"
+   },
+   "trusted": {
+    "n_units": 36,
+    "unit": "5km block",
+    "n_points": 113,
+    "n_lake": 20,
+    "ref_f1": 0.9302,
+    "cand_f1": 0.8837,
+    "cand_f1_each": [
+     0.8333,
+     0.9231,
+     0.8947
+    ],
+    "diff": -0.0465,
+    "ci": {
+     "95": [
+      -0.1227,
+      0.0501
+     ],
+     "99.17": [
+      -0.1499,
+      0.1109
+     ]
+    },
+    "n_boot_valid": 20000,
+    "verdict95": "no detectable difference",
+    "verdict99": "no detectable difference"
+   }
+  }
+ },
+ "bootstrap": 20000,
+ "seed": 0,
+ "note": "diff = candidate - reference; Bonferroni 99.17% CI for multi-arm families"
+}

@@ -1,0 +1,55 @@
+2026-11-29 01:47:38.682828: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1795942058.701097  427048 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1795942058.706168  427048 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1795942058.723383  427048 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1795942058.723410  427048 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1795942058.723412  427048 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1795942058.723414  427048 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2026-11-29 01:47:41.317742: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+{"args": {"out": "runs/2026-11-29_r4/pilot_1", "seed": 1, "epochs": 6, "patience": 3, "lr": 1e-05, "close_w": 1.0, "close_lab_w": 0.25, "sp_w": 0.2, "replay_w": 2.0, "guard": 0.01, "smoke": 0, "extra": ["runs/2026-11-29_r4/pilot"], "adapter": false, "ad_lr": 0.001, "ad_l2": 0.01, "dense_w": 0.3, "slush_w": 0.5, "first_layer": 81}, "labels": "labels/labelset_v4.csv", "trainable_params": 189857, "total_params": 27776065, "n_train_points": 639, "train_counts": {"L": 117, "N": 518, "S": 4}, "n_val_points": 64, "val_lake": 11, "n_replay_train": 88, "n_replay_val": 20}
+{"val_bce": 0.23087, "val_f1_090": 1.0, "tp": 11, "fp": 0, "fn": 0, "replay_val_bce": 0.05826, "replay_val_f1_090": 0.8937, "score": 0.28914, "epoch": 0}
+E0000 00:00:1795942087.064006  427048 meta_optimizer.cc:967] remapper failed: INVALID_ARGUMENT: Mutation::Apply error: fanout 'gradient_tape/model/leaky_re_lu_23/LeakyRelu/LeakyReluGrad' exist for missing node 'model/add_8/add'.
+ep 1 step 0/639 loss [0.655, 0.4824, 0.0023, 0.0884, 0.0417, 0.0] 3s
+ep 1 step 50/639 loss [0.5189, 0.3106, 0.0258, 0.082, 0.0592, 0.0007] 44s
+ep 1 step 100/639 loss [0.428, 0.2519, 0.0216, 0.0604, 0.0544, 0.0019] 91s
+ep 1 step 150/639 loss [0.4474, 0.2765, 0.0183, 0.0592, 0.0527, 0.0041] 129s
+ep 1 step 200/639 loss [0.4046, 0.2416, 0.0151, 0.0554, 0.0508, 0.0072] 163s
+ep 1 step 250/639 loss [0.4189, 0.2489, 0.0148, 0.0585, 0.0525, 0.0101] 196s
+ep 1 step 300/639 loss [0.414, 0.2471, 0.015, 0.0572, 0.0512, 0.0137] 231s
+ep 1 step 350/639 loss [0.3957, 0.2262, 0.0167, 0.0586, 0.0512, 0.0173] 269s
+ep 1 step 400/639 loss [0.3855, 0.2195, 0.0155, 0.0549, 0.0512, 0.0207] 308s
+ep 1 step 450/639 loss [0.3739, 0.2079, 0.0158, 0.0543, 0.0511, 0.0239] 348s
+ep 1 step 500/639 loss [0.3635, 0.1989, 0.0153, 0.0544, 0.0501, 0.0271] 388s
+ep 1 step 550/639 loss [0.3789, 0.2157, 0.0144, 0.0529, 0.0498, 0.0314] 427s
+ep 1 step 600/639 loss [0.3694, 0.2085, 0.0151, 0.0517, 0.0488, 0.0358] 466s
+{"val_bce": 0.13581, "val_f1_090": 1.0, "tp": 11, "fp": 0, "fn": 0, "replay_val_bce": 0.05047, "replay_val_f1_090": 0.8551, "score": 0.18629, "epoch": 1, "train_loss": [0.36283, 0.202, 0.01631, 0.05137, 0.0484, 0.03881], "sec": 513}
+ep 2 step 0/639 loss [0.1674, -0.0, 0.0, 0.0002, 0.0749, 0.0873] 1s
+ep 2 step 50/639 loss [0.2998, 0.1529, 0.0207, 0.0507, 0.0356, 0.0934] 39s
+ep 2 step 100/639 loss [0.2704, 0.1376, 0.0147, 0.041, 0.0343, 0.094] 77s
+ep 2 step 150/639 loss [0.2836, 0.136, 0.0133, 0.0529, 0.0357, 0.0966] 114s
+ep 2 step 200/639 loss [0.3003, 0.1518, 0.0123, 0.0509, 0.0369, 0.1002] 151s
+ep 2 step 250/639 loss [0.3035, 0.1501, 0.0137, 0.056, 0.0363, 0.1036] 187s
+ep 2 step 300/639 loss [0.2999, 0.1464, 0.0133, 0.0544, 0.0368, 0.1071] 223s
+ep 2 step 350/639 loss [0.3017, 0.1443, 0.0175, 0.0544, 0.0378, 0.1105] 257s
+ep 2 step 400/639 loss [0.2921, 0.1385, 0.0159, 0.0507, 0.0377, 0.1135] 289s
+ep 2 step 450/639 loss [0.2835, 0.1306, 0.0156, 0.0492, 0.038, 0.1157] 324s
+ep 2 step 500/639 loss [0.2841, 0.132, 0.0148, 0.0482, 0.0379, 0.1176] 357s
+ep 2 step 550/639 loss [0.2821, 0.1307, 0.0141, 0.047, 0.0381, 0.1197] 390s
+ep 2 step 600/639 loss [0.2796, 0.1281, 0.0133, 0.047, 0.038, 0.1221] 423s
+{"val_bce": 0.12276, "val_f1_090": 0.8421, "tp": 8, "fp": 0, "fn": 3, "replay_val_bce": 0.05164, "replay_val_f1_090": 0.8272, "score": 0.17441, "epoch": 2, "train_loss": [0.2772, 0.12565, 0.01316, 0.04676, 0.03801, 0.12414], "sec": 461}
+ep 3 step 0/639 loss [0.1026, -0.0, 0.0, 0.0004, 0.0352, 0.159] 1s
+ep 3 step 50/639 loss [0.272, 0.103, 0.0284, 0.0562, 0.0362, 0.1594] 31s
+ep 3 step 100/639 loss [0.2422, 0.0894, 0.0178, 0.045, 0.0352, 0.1597] 61s
+ep 3 step 150/639 loss [0.2425, 0.0848, 0.0167, 0.0413, 0.0399, 0.1579] 3236s
+ep 3 step 200/639 loss [0.2667, 0.1087, 0.0145, 0.0449, 0.0386, 0.1578] 3276s
+ep 3 step 250/639 loss [0.2747, 0.1118, 0.0158, 0.0462, 0.0401, 0.1592] 3312s
+ep 3 step 300/639 loss [0.2644, 0.1017, 0.0138, 0.0465, 0.0398, 0.1616] 3351s
+ep 3 step 350/639 loss [0.27, 0.1075, 0.0142, 0.0477, 0.039, 0.1626] 3386s
+ep 3 step 400/639 loss [0.2716, 0.1112, 0.013, 0.0476, 0.0381, 0.1635] 3421s
+ep 3 step 450/639 loss [0.2657, 0.1054, 0.0127, 0.0482, 0.0377, 0.1643] 3456s
+ep 3 step 500/639 loss [0.2634, 0.1019, 0.0123, 0.0482, 0.0383, 0.1648] 3488s
+ep 3 step 550/639 loss [0.2625, 0.1001, 0.012, 0.048, 0.0388, 0.1655] 3520s
+ep 3 step 600/639 loss [0.2586, 0.096, 0.0119, 0.0483, 0.0387, 0.1662] 3552s
+{"val_bce": 0.12676, "val_f1_090": 0.8421, "tp": 8, "fp": 0, "fn": 3, "replay_val_bce": 0.05259, "replay_val_f1_090": 0.8186, "score": 0.17935, "epoch": 3, "train_loss": [0.26293, 0.09889, 0.01239, 0.0481, 0.03942, 0.16688], "sec": 3591}
+selected epoch 1 guard_failed True (epoch 0 = released model: {'val_bce': 0.23087, 'val_f1_090': 1.0, 'tp': 11, 'fp': 0, 'fn': 0, 'replay_val_bce': 0.05826, 'replay_val_f1_090': 0.8937, 'score': 0.28914, 'epoch': 0} )

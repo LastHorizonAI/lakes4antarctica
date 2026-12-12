@@ -1,0 +1,14 @@
+# Optional TerraMind arm (src/l4a/terramind_arm.py, scripts/tm_*.py). Python 3.12.16, CPU only.
+# Full pip-freeze lock (117 packages): envs/requirements-tm-lock.txt
+# Install: make env-tm   (PyTorch CPU wheels come from https://download.pytorch.org/whl/cpu; uv needs --index-strategy unsafe-best-match for that)
+torch==2.15.0
+torchvision==0.29.2
+terratorch==1.2.15
+torchgeo==0.10.1
+numpy==2.5.4
+scipy==1.18.1
+rasterio==1.4.4
+geopandas==1.1.4
+openpyxl==3.1.5
+h5py==3.16.0
+pytest==9.2.0

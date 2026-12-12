@@ -1,0 +1,27 @@
+{
+ "shelf": "Riiser",
+ "provisional": true,
+ "season": "2024-25",
+ "dates": [
+  "2025-01-26",
+  "2025-02-22"
+ ],
+ "per_date_lake_km2": {
+  "2025-01-26": 0.631,
+  "2025-02-22": 0.03
+ },
+ "per_date_valid_frac": {
+  "2025-01-26": 1.0,
+  "2025-02-22": 1.0
+ },
+ "per_date_scl_cloud_frac": {
+  "2025-01-26": 0.0031,
+  "2025-02-22": 0.0218
+ },
+ "max_single_date_lake_km2": 0.631,
+ "max_single_date": "2025-01-26",
+ "union_max_extent_lake_km2": 0.661,
+ "union_valid_frac_of_aoi": 1.0,
+ "aoi": "DLR PolarLakes AOI (AOI_Riiser.shp, clip None), 1123.4 km2",
+ "sha256_season_max": "0603d47c1f3a816c6d42a63574acc5cc57b1cb10eed81d76cfa36e72054a1dca"
+}

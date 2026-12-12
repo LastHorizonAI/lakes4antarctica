@@ -1,0 +1,79 @@
+{
+ "date": "2025-12-28",
+ "season": "2025-26",
+ "tiles": [
+  {
+   "item": "S2B_32DNG_20251228_0_L2A",
+   "product_uri": "S2B_MSIL2A_20251228T081929_N0511_R092_T32DNG_20251228T112959.SAFE",
+   "baseline": "05.11",
+   "tile_cloud_cover": 59.013629,
+   "offsets": [
+    0.0
+   ],
+   "offset_reasons": [
+    "baseline 5.11; 100.0% of B11 DN<1000 -> offset already removed (flag=True)",
+    "baseline 5.11; 95.5% of B11 DN<1000 -> offset already removed (flag=True)",
+    "baseline 5.11; 98.6% of B11 DN<1000 -> offset already removed (flag=True)"
+   ],
+   "unet_tiles": 554
+  },
+  {
+   "item": "S2B_32DNH_20251228_0_L2A",
+   "product_uri": "S2B_MSIL2A_20251228T081929_N0511_R092_T32DNH_20251228T112959.SAFE",
+   "baseline": "05.11",
+   "tile_cloud_cover": 83.959079,
+   "offsets": [
+    0.0
+   ],
+   "offset_reasons": [
+    "baseline 5.11; 100.0% of B11 DN<1000 -> offset already removed (flag=True)",
+    "baseline 5.11; 88.5% of B11 DN<1000 -> offset already removed (flag=True)",
+    "baseline 5.11; 95.2% of B11 DN<1000 -> offset already removed (flag=True)"
+   ],
+   "unet_tiles": 156
+  },
+  {
+   "item": "S2B_32DPG_20251228_0_L2A",
+   "product_uri": "S2B_MSIL2A_20251228T081929_N0511_R092_T32DPG_20251228T112959.SAFE",
+   "baseline": "05.11",
+   "tile_cloud_cover": 1.592236,
+   "offsets": [
+    0.0
+   ],
+   "offset_reasons": [
+    "baseline 5.11; 100.0% of B11 DN<1000 -> offset already removed (flag=True)"
+   ],
+   "unet_tiles": 352
+  },
+  {
+   "item": "S2B_32DPH_20251228_0_L2A",
+   "product_uri": "S2B_MSIL2A_20251228T081929_N0511_R092_T32DPH_20251228T112959.SAFE",
+   "baseline": "05.11",
+   "tile_cloud_cover": 82.36087,
+   "offsets": [
+    0.0
+   ],
+   "offset_reasons": [
+    "baseline 5.11; 100.0% of B11 DN<1000 -> offset already removed (flag=True)",
+    "baseline 5.11; 99.7% of B11 DN<1000 -> offset already removed (flag=True)"
+   ],
+   "unet_tiles": 121
+  }
+ ],
+ "aoi_km2": 2643.64,
+ "valid_km2": 2057.87,
+ "valid_frac_of_aoi": 0.7784,
+ "scl_cloud_frac_of_valid": 0.0713,
+ "lake_km2": 64.498,
+ "lake_km2_in_scl_cloud": 22.397,
+ "threshold": 0.9,
+ "ocean_mask": true,
+ "dem_mask": false,
+ "download_MB": 890.5,
+ "sec": 249,
+ "sha256": {
+  "2025-12-28_lakes090.tif": "2580eac66b25fec4e8fcc924fb5dd208b22b3d11e72658be19bb5c533ce2fa67",
+  "2025-12-28_prob.tif": "bd30e5dbdbf3f1c0edef56e08396efac3c1e3a0342a8252078575677b1c29dd9",
+  "2025-12-28_cloudscl.tif": "38ded96409fe5a6ead5884a1bad670a9b36e27b8de0653511faa8ec1ba6e1b8f"
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "date": "2025-02-25",
+ "season": "2024-25",
+ "tiles": [
+  {
+   "item": "S2B_32DNG_20250225_0_L2A",
+   "product_uri": "S2B_MSIL2A_20250225T075929_N0511_R006_T32DNG_20250225T095238.SAFE",
+   "baseline": "05.11",
+   "tile_cloud_cover": 26.179022,
+   "offsets": [
+    0.0
+   ],
+   "offset_reasons": [
+    "baseline 5.11; 100.0% of B11 DN<1000 -> offset already removed (flag=False)",
+    "baseline 5.11; 97.8% of B11 DN<1000 -> offset already removed (flag=False)",
+    "baseline 5.11; 99.7% of B11 DN<1000 -> offset already removed (flag=False)",
+    "baseline 5.11; 99.8% of B11 DN<1000 -> offset already removed (flag=False)"
+   ],
+   "unet_tiles": 554
+  },
+  {
+   "item": "S2B_32DNH_20250225_0_L2A",
+   "product_uri": "S2B_MSIL2A_20250225T075929_N0511_R006_T32DNH_20250225T095238.SAFE",
+   "baseline": "05.11",
+   "tile_cloud_cover": 16.458081,
+   "offsets": [
+    0.0
+   ],
+   "offset_reasons": [
+    "baseline 5.11; 100.0% of B11 DN<1000 -> offset already removed (flag=False)"
+   ],
+   "unet_tiles": 156
+  },
+  {
+   "item": "S2B_32DPG_20250225_0_L2A",
+   "product_uri": "S2B_MSIL2A_20250225T075929_N0511_R006_T32DPG_20250225T095238.SAFE",
+   "baseline": "05.11",
+   "tile_cloud_cover": 18.240997,
+   "offsets": [
+    0.0
+   ],
+   "offset_reasons": [
+    "baseline 5.11; 100.0% of B11 DN<1000 -> offset already removed (flag=False)",
+    "baseline 5.11; 98.4% of B11 DN<1000 -> offset already removed (flag=False)"
+   ],
+   "unet_tiles": 352
+  },
+  {
+   "item": "S2B_32DPH_20250225_0_L2A",
+   "product_uri": "S2B_MSIL2A_20250225T075929_N0511_R006_T32DPH_20250225T095238.SAFE",
+   "baseline": "05.11",
+   "tile_cloud_cover": 0.813876,
+   "offsets": [
+    0.0
+   ],
+   "offset_reasons": [
+    "baseline 5.11; 100.0% of B11 DN<1000 -> offset already removed (flag=False)",
+    "baseline 5.11; 99.9% of B11 DN<1000 -> offset already removed (flag=False)"
+   ],
+   "unet_tiles": 121
+  },
+  {
+   "item": "S2B_33DVB_20250225_0_L2A",
+   "product_uri": "S2B_MSIL2A_20250225T075929_N0511_R006_T33DVB_20250225T095238.SAFE",
+   "baseline": "05.11",
+   "tile_cloud_cover": 18.371826,
+   "offsets": [
+    0.0
+   ],
+   "offset_reasons": [
+    "baseline 5.11; 100.0% of B11 DN<1000 -> offset already removed (flag=False)",
+    "baseline 5.11; 99.9% of B11 DN<1000 -> offset already removed (flag=False)"
+   ],
+   "unet_tiles": 155
+  },
+  {
+   "item": "S2B_33DVC_20250225_0_L2A",
+   "product_uri": "S2B_MSIL2A_20250225T075929_N0511_R006_T33DVC_20250225T095238.SAFE",
+   "baseline": "05.11",
+   "tile_cloud_cover": 4.103414,
+   "offsets": [
+    0.0
+   ],
+   "offset_reasons": [
+    "baseline 5.11; 99.8% of B11 DN<1000 -> offset already removed (flag=False)",
+    "baseline 5.11; 99.9% of B11 DN<1000 -> offset already removed (flag=False)"
+   ],
+   "unet_tiles": 52
+  }
+ ],
+ "aoi_km2": 2643.64,
+ "valid_km2": 2643.64,
+ "valid_frac_of_aoi": 1.0,
+ "scl_cloud_frac_of_valid": 0.0376,
+ "lake_km2": 89.24,
+ "lake_km2_in_scl_cloud": 0.174,
+ "threshold": 0.9,
+ "ocean_mask": true,
+ "dem_mask": false,
+ "download_MB": 1506.5,
+ "sec": 349,
+ "sha256": {
+  "2025-02-25_lakes090.tif": "5fde30ad9d2344e4a993b5e219b1738382ceb720ebbc5ffd4f4a398c17a554a9",
+  "2025-02-25_prob.tif": "5a31f549c67dc2cf31b8a1fe22deb084adf8aa8df7f383e6a36e7923aa3cb460",
+  "2025-02-25_cloudscl.tif": "5a31e33f7e48f4243abf8a5763eb35667cb2aa717123225702f18da667fb6cc6"
+ }
+}

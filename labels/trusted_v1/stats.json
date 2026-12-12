@@ -1,0 +1,80 @@
+{
+ "n_heldout": 349,
+ "n_trusted": 110,
+ "n_lake": 19,
+ "n_not": 91,
+ "n_tricky": 239,
+ "n_expert_check": 50,
+ "by_aoi_season": {
+  "Nivlisen|2025-26": {
+   "L": 2,
+   "N": 27,
+   "tricky": 52
+  },
+  "Nivlisen|2024-25": {
+   "L": 6,
+   "N": 31,
+   "tricky": 36
+  },
+  "Nivlisen|2023-24": {
+   "L": 11,
+   "N": 21,
+   "tricky": 55
+  },
+  "Riiser|2024-25": {
+   "L": 0,
+   "N": 0,
+   "tricky": 17
+  },
+  "Riiser|2025-26": {
+   "L": 0,
+   "N": 0,
+   "tricky": 11
+  },
+  "Riiser|2023-24": {
+   "L": 0,
+   "N": 0,
+   "tricky": 16
+  },
+  "Baudouin-W|2024-25": {
+   "L": 0,
+   "N": 0,
+   "tricky": 13
+  },
+  "Baudouin-W|2025-26": {
+   "L": 0,
+   "N": 0,
+   "tricky": 6
+  },
+  "Baudouin-W|2023-24": {
+   "L": 0,
+   "N": 3,
+   "tricky": 0
+  },
+  "Baudouin-E|2024-25": {
+   "L": 0,
+   "N": 0,
+   "tricky": 15
+  },
+  "Baudouin-E|2025-26": {
+   "L": 0,
+   "N": 0,
+   "tricky": 9
+  },
+  "Baudouin-E|2023-24": {
+   "L": 0,
+   "N": 9,
+   "tricky": 9
+  }
+ },
+ "tricky_reasons": {
+  "sources_disagree_or_mixed": 52,
+  "no_other_valid_scene": 108,
+  "phys_mixed": 75,
+  "phys_invalid": 4
+ },
+ "ai_label_agreement": {
+  "agree": 97,
+  "n": 97
+ }
+}

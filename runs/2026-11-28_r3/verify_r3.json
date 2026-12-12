@@ -1,0 +1,774 @@
+{
+ "n_checks": 151,
+ "n_failed": 1,
+ "bootstrap": 20000,
+ "rng": 777,
+ "verdict_flips_vs_20k": [
+  "r3_ens3 vs ndwiice025 held-out",
+  "A_cal vs moussavi2020 held-out"
+ ],
+ "failed": [
+  {
+   "name": "A_cal vs stokes2019 paper CI95",
+   "ok": false,
+   "detail": "0.0334,0.3277 vs [0.034, 0.3216]"
+  }
+ ],
+ "checks": [
+  {
+   "name": "A arm counts identical to stored DLR testset_A (17 sites x 2 ocean modes)",
+   "ok": true,
+   "detail": "17"
+  },
+  {
+   "name": "held-out ai_label/block identical in labelset_v2 and v4",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "no held-out point has a v4 label",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "calibrated threshold A = 0.95",
+   "ok": true,
+   "detail": "independent 0.95"
+  },
+  {
+   "name": "calibrated threshold ens3 = 0.9",
+   "ok": true,
+   "detail": "independent 0.9"
+  },
+  {
+   "name": "calibrated threshold dlrens = 0.9",
+   "ok": true,
+   "detail": "independent 0.9"
+  },
+  {
+   "name": "held-out n matches",
+   "ok": true,
+   "detail": "243 vs 243"
+  },
+  {
+   "name": "r3 vs DLR_released paper point estimate",
+   "ok": true,
+   "detail": "-0.0049 vs -0.0049"
+  },
+  {
+   "name": "r3 vs DLR_released paper CI95",
+   "ok": true,
+   "detail": "-0.0239,0.0100 vs [-0.0235, 0.0101]"
+  },
+  {
+   "name": "r3 vs DLR_released held-out point estimate",
+   "ok": true,
+   "detail": "0.0029 vs 0.0029"
+  },
+  {
+   "name": "r3 vs DLR_released held-out CI95",
+   "ok": true,
+   "detail": "-0.0434,0.0595 vs [-0.0441, 0.0596]"
+  },
+  {
+   "name": "r3 vs moussavi2020 paper point estimate",
+   "ok": true,
+   "detail": "0.0464 vs 0.0464"
+  },
+  {
+   "name": "r3 vs moussavi2020 paper CI95",
+   "ok": true,
+   "detail": "0.0192,0.1299 vs [0.0194, 0.1317]"
+  },
+  {
+   "name": "r3 vs moussavi2020 held-out point estimate",
+   "ok": true,
+   "detail": "-0.0309 vs -0.0309"
+  },
+  {
+   "name": "r3 vs moussavi2020 held-out CI95",
+   "ok": true,
+   "detail": "-0.0769,0.0012 vs [-0.0769, 0.0013]"
+  },
+  {
+   "name": "r3 vs corr2022 paper point estimate",
+   "ok": true,
+   "detail": "0.0752 vs 0.0752"
+  },
+  {
+   "name": "r3 vs corr2022 paper CI95",
+   "ok": true,
+   "detail": "0.0272,0.1553 vs [0.0278, 0.155]"
+  },
+  {
+   "name": "r3 vs corr2022 held-out point estimate",
+   "ok": true,
+   "detail": "-0.0375 vs -0.0375"
+  },
+  {
+   "name": "r3 vs corr2022 held-out CI95",
+   "ok": true,
+   "detail": "-0.0879,-0.0046 vs [-0.088, -0.0045]"
+  },
+  {
+   "name": "r3 vs stokes2019 paper point estimate",
+   "ok": true,
+   "detail": "0.1175 vs 0.1175"
+  },
+  {
+   "name": "r3 vs stokes2019 paper CI95",
+   "ok": true,
+   "detail": "0.0286,0.3168 vs [0.0287, 0.3166]"
+  },
+  {
+   "name": "r3 vs stokes2019 held-out point estimate",
+   "ok": true,
+   "detail": "-0.0198 vs -0.0198"
+  },
+  {
+   "name": "r3 vs stokes2019 held-out CI95",
+   "ok": true,
+   "detail": "-0.0592,0.0158 vs [-0.0593, 0.0159]"
+  },
+  {
+   "name": "r3 vs ndwiice025 paper point estimate",
+   "ok": true,
+   "detail": "0.1968 vs 0.1968"
+  },
+  {
+   "name": "r3 vs ndwiice025 paper CI95",
+   "ok": true,
+   "detail": "0.0897,0.4265 vs [0.0905, 0.4252]"
+  },
+  {
+   "name": "r3 vs ndwiice025 held-out point estimate",
+   "ok": true,
+   "detail": "0.0597 vs 0.0597"
+  },
+  {
+   "name": "r3 vs ndwiice025 held-out CI95",
+   "ok": true,
+   "detail": "0.0128,0.1230 vs [0.0124, 0.1229]"
+  },
+  {
+   "name": "r3 vs chudley2026 paper point estimate",
+   "ok": true,
+   "detail": "0.1694 vs 0.1694"
+  },
+  {
+   "name": "r3 vs chudley2026 paper CI95",
+   "ok": true,
+   "detail": "0.0762,0.3344 vs [0.0777, 0.3328]"
+  },
+  {
+   "name": "r3 vs chudley2026 held-out point estimate",
+   "ok": true,
+   "detail": "0.1131 vs 0.1131"
+  },
+  {
+   "name": "r3 vs chudley2026 held-out CI95",
+   "ok": true,
+   "detail": "0.0425,0.2160 vs [0.0413, 0.215]"
+  },
+  {
+   "name": "r3_ens3 vs DLR_released paper point estimate",
+   "ok": true,
+   "detail": "-0.0048 vs -0.0048"
+  },
+  {
+   "name": "r3_ens3 vs DLR_released paper CI95",
+   "ok": true,
+   "detail": "-0.0230,0.0097 vs [-0.0233, 0.0101]"
+  },
+  {
+   "name": "r3_ens3 vs DLR_released held-out point estimate",
+   "ok": true,
+   "detail": "0.0029 vs 0.0029"
+  },
+  {
+   "name": "r3_ens3 vs DLR_released held-out CI95",
+   "ok": true,
+   "detail": "-0.0428,0.0591 vs [-0.0441, 0.0596]"
+  },
+  {
+   "name": "r3_ens3 vs moussavi2020 paper point estimate",
+   "ok": true,
+   "detail": "0.0464 vs 0.0464"
+  },
+  {
+   "name": "r3_ens3 vs moussavi2020 paper CI95",
+   "ok": true,
+   "detail": "0.0191,0.1307 vs [0.0195, 0.1317]"
+  },
+  {
+   "name": "r3_ens3 vs moussavi2020 held-out point estimate",
+   "ok": true,
+   "detail": "-0.0309 vs -0.0309"
+  },
+  {
+   "name": "r3_ens3 vs moussavi2020 held-out CI95",
+   "ok": true,
+   "detail": "-0.0781,0.0013 vs [-0.0769, 0.0013]"
+  },
+  {
+   "name": "r3_ens3 vs corr2022 paper point estimate",
+   "ok": true,
+   "detail": "0.0752 vs 0.0752"
+  },
+  {
+   "name": "r3_ens3 vs corr2022 paper CI95",
+   "ok": true,
+   "detail": "0.0278,0.1577 vs [0.0279, 0.155]"
+  },
+  {
+   "name": "r3_ens3 vs corr2022 held-out point estimate",
+   "ok": true,
+   "detail": "-0.0375 vs -0.0375"
+  },
+  {
+   "name": "r3_ens3 vs corr2022 held-out CI95",
+   "ok": true,
+   "detail": "-0.0883,-0.0046 vs [-0.088, -0.0045]"
+  },
+  {
+   "name": "r3_ens3 vs stokes2019 paper point estimate",
+   "ok": true,
+   "detail": "0.1175 vs 0.1175"
+  },
+  {
+   "name": "r3_ens3 vs stokes2019 paper CI95",
+   "ok": true,
+   "detail": "0.0292,0.3169 vs [0.0287, 0.3166]"
+  },
+  {
+   "name": "r3_ens3 vs stokes2019 held-out point estimate",
+   "ok": true,
+   "detail": "-0.0198 vs -0.0198"
+  },
+  {
+   "name": "r3_ens3 vs stokes2019 held-out CI95",
+   "ok": true,
+   "detail": "-0.0589,0.0153 vs [-0.0593, 0.0159]"
+  },
+  {
+   "name": "r3_ens3 vs ndwiice025 paper point estimate",
+   "ok": true,
+   "detail": "0.1968 vs 0.1968"
+  },
+  {
+   "name": "r3_ens3 vs ndwiice025 paper CI95",
+   "ok": true,
+   "detail": "0.0888,0.4301 vs [0.0905, 0.4253]"
+  },
+  {
+   "name": "r3_ens3 vs ndwiice025 held-out point estimate",
+   "ok": true,
+   "detail": "0.0597 vs 0.0597"
+  },
+  {
+   "name": "r3_ens3 vs ndwiice025 held-out CI95",
+   "ok": true,
+   "detail": "0.0141,0.1246 vs [0.0124, 0.1229]"
+  },
+  {
+   "name": "r3_ens3 vs chudley2026 paper point estimate",
+   "ok": true,
+   "detail": "0.1694 vs 0.1694"
+  },
+  {
+   "name": "r3_ens3 vs chudley2026 paper CI95",
+   "ok": true,
+   "detail": "0.0772,0.3282 vs [0.0777, 0.3329]"
+  },
+  {
+   "name": "r3_ens3 vs chudley2026 held-out point estimate",
+   "ok": true,
+   "detail": "0.1131 vs 0.1131"
+  },
+  {
+   "name": "r3_ens3 vs chudley2026 held-out CI95",
+   "ok": true,
+   "detail": "0.0422,0.2169 vs [0.0413, 0.215]"
+  },
+  {
+   "name": "r3_dlrens vs DLR_released paper point estimate",
+   "ok": true,
+   "detail": "0.0023 vs 0.0023"
+  },
+  {
+   "name": "r3_dlrens vs DLR_released paper CI95",
+   "ok": true,
+   "detail": "-0.0053,0.0107 vs [-0.0053, 0.0108]"
+  },
+  {
+   "name": "r3_dlrens vs DLR_released held-out point estimate",
+   "ok": true,
+   "detail": "0.0029 vs 0.0029"
+  },
+  {
+   "name": "r3_dlrens vs DLR_released held-out CI95",
+   "ok": true,
+   "detail": "-0.0439,0.0590 vs [-0.0441, 0.0596]"
+  },
+  {
+   "name": "r3_dlrens vs moussavi2020 paper point estimate",
+   "ok": true,
+   "detail": "0.0528 vs 0.0528"
+  },
+  {
+   "name": "r3_dlrens vs moussavi2020 paper CI95",
+   "ok": true,
+   "detail": "0.0256,0.1570 vs [0.0258, 0.1531]"
+  },
+  {
+   "name": "r3_dlrens vs moussavi2020 held-out point estimate",
+   "ok": true,
+   "detail": "-0.0309 vs -0.0309"
+  },
+  {
+   "name": "r3_dlrens vs moussavi2020 held-out CI95",
+   "ok": true,
+   "detail": "-0.0769,0.0011 vs [-0.0769, 0.0013]"
+  },
+  {
+   "name": "r3_dlrens vs corr2022 paper point estimate",
+   "ok": true,
+   "detail": "0.0816 vs 0.0816"
+  },
+  {
+   "name": "r3_dlrens vs corr2022 paper CI95",
+   "ok": true,
+   "detail": "0.0373,0.1654 vs [0.0375, 0.164]"
+  },
+  {
+   "name": "r3_dlrens vs corr2022 held-out point estimate",
+   "ok": true,
+   "detail": "-0.0375 vs -0.0375"
+  },
+  {
+   "name": "r3_dlrens vs corr2022 held-out CI95",
+   "ok": true,
+   "detail": "-0.0870,-0.0013 vs [-0.088, -0.0045]"
+  },
+  {
+   "name": "r3_dlrens vs stokes2019 paper point estimate",
+   "ok": true,
+   "detail": "0.1239 vs 0.1239"
+  },
+  {
+   "name": "r3_dlrens vs stokes2019 paper CI95",
+   "ok": true,
+   "detail": "0.0372,0.3291 vs [0.0374, 0.3273]"
+  },
+  {
+   "name": "r3_dlrens vs stokes2019 held-out point estimate",
+   "ok": true,
+   "detail": "-0.0198 vs -0.0198"
+  },
+  {
+   "name": "r3_dlrens vs stokes2019 held-out CI95",
+   "ok": true,
+   "detail": "-0.0588,0.0164 vs [-0.0593, 0.0159]"
+  },
+  {
+   "name": "r3_dlrens vs ndwiice025 paper point estimate",
+   "ok": true,
+   "detail": "0.2032 vs 0.2032"
+  },
+  {
+   "name": "r3_dlrens vs ndwiice025 paper CI95",
+   "ok": true,
+   "detail": "0.0924,0.4379 vs [0.0938, 0.4397]"
+  },
+  {
+   "name": "r3_dlrens vs ndwiice025 held-out point estimate",
+   "ok": true,
+   "detail": "0.0597 vs 0.0597"
+  },
+  {
+   "name": "r3_dlrens vs ndwiice025 held-out CI95",
+   "ok": true,
+   "detail": "0.0134,0.1236 vs [0.0124, 0.1229]"
+  },
+  {
+   "name": "r3_dlrens vs chudley2026 paper point estimate",
+   "ok": true,
+   "detail": "0.1758 vs 0.1758"
+  },
+  {
+   "name": "r3_dlrens vs chudley2026 paper CI95",
+   "ok": true,
+   "detail": "0.0789,0.3445 vs [0.0803, 0.3474]"
+  },
+  {
+   "name": "r3_dlrens vs chudley2026 held-out point estimate",
+   "ok": true,
+   "detail": "0.1131 vs 0.1131"
+  },
+  {
+   "name": "r3_dlrens vs chudley2026 held-out CI95",
+   "ok": true,
+   "detail": "0.0422,0.2164 vs [0.0413, 0.215]"
+  },
+  {
+   "name": "A_cal vs DLR_released paper point estimate",
+   "ok": true,
+   "detail": "-0.0002 vs -0.0002"
+  },
+  {
+   "name": "A_cal vs DLR_released paper CI95",
+   "ok": true,
+   "detail": "-0.0169,0.0147 vs [-0.0171, 0.0147]"
+  },
+  {
+   "name": "A_cal vs DLR_released held-out point estimate",
+   "ok": true,
+   "detail": "-0.0029 vs -0.0029"
+  },
+  {
+   "name": "A_cal vs DLR_released held-out CI95",
+   "ok": true,
+   "detail": "-0.0449,0.0412 vs [-0.0456, 0.0413]"
+  },
+  {
+   "name": "A_cal vs moussavi2020 paper point estimate",
+   "ok": true,
+   "detail": "0.0521 vs 0.0521"
+  },
+  {
+   "name": "A_cal vs moussavi2020 paper CI95",
+   "ok": true,
+   "detail": "0.0225,0.1427 vs [0.0225, 0.1414]"
+  },
+  {
+   "name": "A_cal vs moussavi2020 held-out point estimate",
+   "ok": true,
+   "detail": "-0.0367 vs -0.0367"
+  },
+  {
+   "name": "A_cal vs moussavi2020 held-out CI95",
+   "ok": true,
+   "detail": "-0.0858,-0.0015 vs [-0.0861, 0.0]"
+  },
+  {
+   "name": "A_cal vs corr2022 paper point estimate",
+   "ok": true,
+   "detail": "0.0809 vs 0.0809"
+  },
+  {
+   "name": "A_cal vs corr2022 paper CI95",
+   "ok": true,
+   "detail": "0.0317,0.1642 vs [0.0317, 0.1633]"
+  },
+  {
+   "name": "A_cal vs corr2022 held-out point estimate",
+   "ok": true,
+   "detail": "-0.0433 vs -0.0433"
+  },
+  {
+   "name": "A_cal vs corr2022 held-out CI95",
+   "ok": true,
+   "detail": "-0.0978,-0.0070 vs [-0.0969, -0.0068]"
+  },
+  {
+   "name": "A_cal vs stokes2019 paper point estimate",
+   "ok": true,
+   "detail": "0.1232 vs 0.1232"
+  },
+  {
+   "name": "A_cal vs stokes2019 paper CI95",
+   "ok": false,
+   "detail": "0.0334,0.3277 vs [0.034, 0.3216]"
+  },
+  {
+   "name": "A_cal vs stokes2019 held-out point estimate",
+   "ok": true,
+   "detail": "-0.0256 vs -0.0256"
+  },
+  {
+   "name": "A_cal vs stokes2019 held-out CI95",
+   "ok": true,
+   "detail": "-0.0686,0.0111 vs [-0.0675, 0.011]"
+  },
+  {
+   "name": "A_cal vs ndwiice025 paper point estimate",
+   "ok": true,
+   "detail": "0.2025 vs 0.2025"
+  },
+  {
+   "name": "A_cal vs ndwiice025 paper CI95",
+   "ok": true,
+   "detail": "0.0925,0.4345 vs [0.0951, 0.4311]"
+  },
+  {
+   "name": "A_cal vs ndwiice025 held-out point estimate",
+   "ok": true,
+   "detail": "0.0539 vs 0.0539"
+  },
+  {
+   "name": "A_cal vs ndwiice025 held-out CI95",
+   "ok": true,
+   "detail": "0.0066,0.1177 vs [0.005, 0.1163]"
+  },
+  {
+   "name": "A_cal vs chudley2026 paper point estimate",
+   "ok": true,
+   "detail": "0.1751 vs 0.1751"
+  },
+  {
+   "name": "A_cal vs chudley2026 paper CI95",
+   "ok": true,
+   "detail": "0.0817,0.3407 vs [0.082, 0.3393]"
+  },
+  {
+   "name": "A_cal vs chudley2026 held-out point estimate",
+   "ok": true,
+   "detail": "0.1073 vs 0.1073"
+  },
+  {
+   "name": "A_cal vs chudley2026 held-out CI95",
+   "ok": true,
+   "detail": "0.0353,0.2099 vs [0.0351, 0.2075]"
+  },
+  {
+   "name": "r3_ens3_cal vs DLR_released paper point estimate",
+   "ok": true,
+   "detail": "-0.0048 vs -0.0048"
+  },
+  {
+   "name": "r3_ens3_cal vs DLR_released paper CI95",
+   "ok": true,
+   "detail": "-0.0232,0.0100 vs [-0.0233, 0.0101]"
+  },
+  {
+   "name": "r3_ens3_cal vs DLR_released held-out point estimate",
+   "ok": true,
+   "detail": "0.0029 vs 0.0029"
+  },
+  {
+   "name": "r3_ens3_cal vs DLR_released held-out CI95",
+   "ok": true,
+   "detail": "-0.0436,0.0588 vs [-0.0441, 0.0596]"
+  },
+  {
+   "name": "r3_ens3_cal vs moussavi2020 paper point estimate",
+   "ok": true,
+   "detail": "0.0464 vs 0.0464"
+  },
+  {
+   "name": "r3_ens3_cal vs moussavi2020 paper CI95",
+   "ok": true,
+   "detail": "0.0193,0.1348 vs [0.0195, 0.1317]"
+  },
+  {
+   "name": "r3_ens3_cal vs moussavi2020 held-out point estimate",
+   "ok": true,
+   "detail": "-0.0309 vs -0.0309"
+  },
+  {
+   "name": "r3_ens3_cal vs moussavi2020 held-out CI95",
+   "ok": true,
+   "detail": "-0.0780,0.0011 vs [-0.0769, 0.0013]"
+  },
+  {
+   "name": "r3_ens3_cal vs corr2022 paper point estimate",
+   "ok": true,
+   "detail": "0.0752 vs 0.0752"
+  },
+  {
+   "name": "r3_ens3_cal vs corr2022 paper CI95",
+   "ok": true,
+   "detail": "0.0274,0.1537 vs [0.0279, 0.155]"
+  },
+  {
+   "name": "r3_ens3_cal vs corr2022 held-out point estimate",
+   "ok": true,
+   "detail": "-0.0375 vs -0.0375"
+  },
+  {
+   "name": "r3_ens3_cal vs corr2022 held-out CI95",
+   "ok": true,
+   "detail": "-0.0878,-0.0008 vs [-0.088, -0.0045]"
+  },
+  {
+   "name": "r3_ens3_cal vs stokes2019 paper point estimate",
+   "ok": true,
+   "detail": "0.1175 vs 0.1175"
+  },
+  {
+   "name": "r3_ens3_cal vs stokes2019 paper CI95",
+   "ok": true,
+   "detail": "0.0291,0.3172 vs [0.0287, 0.3166]"
+  },
+  {
+   "name": "r3_ens3_cal vs stokes2019 held-out point estimate",
+   "ok": true,
+   "detail": "-0.0198 vs -0.0198"
+  },
+  {
+   "name": "r3_ens3_cal vs stokes2019 held-out CI95",
+   "ok": true,
+   "detail": "-0.0584,0.0162 vs [-0.0593, 0.0159]"
+  },
+  {
+   "name": "r3_ens3_cal vs ndwiice025 paper point estimate",
+   "ok": true,
+   "detail": "0.1968 vs 0.1968"
+  },
+  {
+   "name": "r3_ens3_cal vs ndwiice025 paper CI95",
+   "ok": true,
+   "detail": "0.0889,0.4230 vs [0.0905, 0.4253]"
+  },
+  {
+   "name": "r3_ens3_cal vs ndwiice025 held-out point estimate",
+   "ok": true,
+   "detail": "0.0597 vs 0.0597"
+  },
+  {
+   "name": "r3_ens3_cal vs ndwiice025 held-out CI95",
+   "ok": true,
+   "detail": "0.0134,0.1231 vs [0.0124, 0.1229]"
+  },
+  {
+   "name": "r3_ens3_cal vs chudley2026 paper point estimate",
+   "ok": true,
+   "detail": "0.1694 vs 0.1694"
+  },
+  {
+   "name": "r3_ens3_cal vs chudley2026 paper CI95",
+   "ok": true,
+   "detail": "0.0757,0.3311 vs [0.0777, 0.3329]"
+  },
+  {
+   "name": "r3_ens3_cal vs chudley2026 held-out point estimate",
+   "ok": true,
+   "detail": "0.1131 vs 0.1131"
+  },
+  {
+   "name": "r3_ens3_cal vs chudley2026 held-out CI95",
+   "ok": true,
+   "detail": "0.0427,0.2156 vs [0.0413, 0.215]"
+  },
+  {
+   "name": "r3_dlrens_cal vs DLR_released paper point estimate",
+   "ok": true,
+   "detail": "0.0023 vs 0.0023"
+  },
+  {
+   "name": "r3_dlrens_cal vs DLR_released paper CI95",
+   "ok": true,
+   "detail": "-0.0052,0.0108 vs [-0.0053, 0.0108]"
+  },
+  {
+   "name": "r3_dlrens_cal vs DLR_released held-out point estimate",
+   "ok": true,
+   "detail": "0.0029 vs 0.0029"
+  },
+  {
+   "name": "r3_dlrens_cal vs DLR_released held-out CI95",
+   "ok": true,
+   "detail": "-0.0429,0.0607 vs [-0.0441, 0.0596]"
+  },
+  {
+   "name": "r3_dlrens_cal vs moussavi2020 paper point estimate",
+   "ok": true,
+   "detail": "0.0528 vs 0.0528"
+  },
+  {
+   "name": "r3_dlrens_cal vs moussavi2020 paper CI95",
+   "ok": true,
+   "detail": "0.0256,0.1481 vs [0.0258, 0.1531]"
+  },
+  {
+   "name": "r3_dlrens_cal vs moussavi2020 held-out point estimate",
+   "ok": true,
+   "detail": "-0.0309 vs -0.0309"
+  },
+  {
+   "name": "r3_dlrens_cal vs moussavi2020 held-out CI95",
+   "ok": true,
+   "detail": "-0.0769,0.0010 vs [-0.0769, 0.0013]"
+  },
+  {
+   "name": "r3_dlrens_cal vs corr2022 paper point estimate",
+   "ok": true,
+   "detail": "0.0816 vs 0.0816"
+  },
+  {
+   "name": "r3_dlrens_cal vs corr2022 paper CI95",
+   "ok": true,
+   "detail": "0.0376,0.1647 vs [0.0375, 0.164]"
+  },
+  {
+   "name": "r3_dlrens_cal vs corr2022 held-out point estimate",
+   "ok": true,
+   "detail": "-0.0375 vs -0.0375"
+  },
+  {
+   "name": "r3_dlrens_cal vs corr2022 held-out CI95",
+   "ok": true,
+   "detail": "-0.0867,-0.0008 vs [-0.088, -0.0045]"
+  },
+  {
+   "name": "r3_dlrens_cal vs stokes2019 paper point estimate",
+   "ok": true,
+   "detail": "0.1239 vs 0.1239"
+  },
+  {
+   "name": "r3_dlrens_cal vs stokes2019 paper CI95",
+   "ok": true,
+   "detail": "0.0363,0.3273 vs [0.0374, 0.3273]"
+  },
+  {
+   "name": "r3_dlrens_cal vs stokes2019 held-out point estimate",
+   "ok": true,
+   "detail": "-0.0198 vs -0.0198"
+  },
+  {
+   "name": "r3_dlrens_cal vs stokes2019 held-out CI95",
+   "ok": true,
+   "detail": "-0.0588,0.0163 vs [-0.0593, 0.0159]"
+  },
+  {
+   "name": "r3_dlrens_cal vs ndwiice025 paper point estimate",
+   "ok": true,
+   "detail": "0.2032 vs 0.2032"
+  },
+  {
+   "name": "r3_dlrens_cal vs ndwiice025 paper CI95",
+   "ok": true,
+   "detail": "0.0917,0.4435 vs [0.0938, 0.4397]"
+  },
+  {
+   "name": "r3_dlrens_cal vs ndwiice025 held-out point estimate",
+   "ok": true,
+   "detail": "0.0597 vs 0.0597"
+  },
+  {
+   "name": "r3_dlrens_cal vs ndwiice025 held-out CI95",
+   "ok": true,
+   "detail": "0.0140,0.1244 vs [0.0124, 0.1229]"
+  },
+  {
+   "name": "r3_dlrens_cal vs chudley2026 paper point estimate",
+   "ok": true,
+   "detail": "0.1758 vs 0.1758"
+  },
+  {
+   "name": "r3_dlrens_cal vs chudley2026 paper CI95",
+   "ok": true,
+   "detail": "0.0788,0.3478 vs [0.0803, 0.3474]"
+  },
+  {
+   "name": "r3_dlrens_cal vs chudley2026 held-out point estimate",
+   "ok": true,
+   "detail": "0.1131 vs 0.1131"
+  },
+  {
+   "name": "r3_dlrens_cal vs chudley2026 held-out CI95",
+   "ok": true,
+   "detail": "0.0431,0.2150 vs [0.0413, 0.215]"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+REF DLR_released {'paper_f1': 0.8811}
+REF moussavi2020 {'paper_f1': 0.8501}
+REF corr2022 {'paper_f1': 0.8213}
+REF stokes2019 {'paper_f1': 0.7789}
+REF ndwiice025 {'paper_f1': 0.6996}
+REF chudley2026 {'paper_f1': 0.727}
+CAND pilot no win | gate {'ref': 0.8811, 'each_accepted': [False, False], 'all_accepted': False} | vs_round3 {'paper': {'n_sites': 16, 'pilot_f1': 0.8635, 'r3_f1': 0.8762, 'ci95': [-0.0297, -0.0052]}}
+   vs DLR_released  paper16 0.8635 vs 0.8811 d=-0.0176 CI95=[-0.0518, 0.0039] no detectable difference | held 0.9554 vs 0.9412 d=0.0142 CI95=[-0.0488, 0.0816] no detectable difference
+   vs moussavi2020  paper13 0.8853 vs 0.8501 d=0.0352 CI95=[0.0083, 0.1075] better | held 0.9554 vs 0.975 d=-0.0196 CI95=[-0.049, 0.0] no detectable difference
+   vs corr2022      paper13 0.8853 vs 0.8213 d=0.064 CI95=[0.0136, 0.1417] better | held 0.9554 vs 0.9816 d=-0.0262 CI95=[-0.0751, 0.0053] no detectable difference
+   vs stokes2019    paper13 0.8853 vs 0.7789 d=0.1063 CI95=[0.016, 0.2996] better | held 0.9554 vs 0.9639 d=-0.0084 CI95=[-0.0553, 0.0326] no detectable difference
+   vs ndwiice025    paper13 0.8853 vs 0.6996 d=0.1857 CI95=[0.0822, 0.404] better | held 0.9554 vs 0.8844 d=0.0711 CI95=[0.0275, 0.1333] better
+   vs chudley2026   paper13 0.8853 vs 0.727 d=0.1582 CI95=[0.0709, 0.3101] better | held 0.9554 vs 0.831 d=0.1244 CI95=[0.0558, 0.2267] better
+CAND pilot_ens no win | gate {'ref': 0.8811, 'each_accepted': [False], 'all_accepted': False} | vs_round3 None
+   vs DLR_released  paper16 0.8635 vs 0.8811 d=-0.0176 CI95=[-0.0517, 0.004] no detectable difference | held 0.9554 vs 0.9412 d=0.0142 CI95=[-0.0488, 0.0816] no detectable difference
+   vs moussavi2020  paper13 0.8853 vs 0.8501 d=0.0352 CI95=[0.0083, 0.1075] better | held 0.9554 vs 0.975 d=-0.0196 CI95=[-0.049, 0.0] no detectable difference
+   vs corr2022      paper13 0.8853 vs 0.8213 d=0.064 CI95=[0.0136, 0.1417] better | held 0.9554 vs 0.9816 d=-0.0262 CI95=[-0.0751, 0.0053] no detectable difference
+   vs stokes2019    paper13 0.8853 vs 0.7789 d=0.1063 CI95=[0.016, 0.2995] no detectable difference | held 0.9554 vs 0.9639 d=-0.0084 CI95=[-0.0553, 0.0326] no detectable difference
+   vs ndwiice025    paper13 0.8853 vs 0.6996 d=0.1856 CI95=[0.0822, 0.4039] better | held 0.9554 vs 0.8844 d=0.0711 CI95=[0.0275, 0.1333] better
+   vs chudley2026   paper13 0.8853 vs 0.727 d=0.1582 CI95=[0.0709, 0.3101] better | held 0.9554 vs 0.831 d=0.1244 CI95=[0.0558, 0.2267] better
+CAND pilot_dlrens no win | gate {'ref': 0.8811, 'each_accepted': [False], 'all_accepted': False} | vs_round3 None
+   vs DLR_released  paper16 0.8806 vs 0.8811 d=-0.0005 CI95=[-0.0129, 0.012] no detectable difference | held 0.9441 vs 0.9412 d=0.0029 CI95=[-0.0441, 0.0596] no detectable difference
+   vs moussavi2020  paper13 0.9 vs 0.8501 d=0.0499 CI95=[0.0225, 0.1433] better | held 0.9441 vs 0.975 d=-0.0309 CI95=[-0.0769, 0.0013] no detectable difference
+   vs corr2022      paper13 0.9 vs 0.8213 d=0.0787 CI95=[0.0324, 0.1612] better | held 0.9441 vs 0.9816 d=-0.0375 CI95=[-0.088, -0.0045] no detectable difference
+   vs stokes2019    paper13 0.9 vs 0.7789 d=0.1211 CI95=[0.033, 0.323] better | held 0.9441 vs 0.9639 d=-0.0198 CI95=[-0.0593, 0.0159] no detectable difference
+   vs ndwiice025    paper13 0.9 vs 0.6996 d=0.2004 CI95=[0.0926, 0.4338] better | held 0.9441 vs 0.8844 d=0.0597 CI95=[0.0124, 0.1229] no detectable difference
+   vs chudley2026   paper13 0.9 vs 0.727 d=0.173 CI95=[0.0798, 0.3413] better | held 0.9441 vs 0.831 d=0.1131 CI95=[0.0413, 0.215] better

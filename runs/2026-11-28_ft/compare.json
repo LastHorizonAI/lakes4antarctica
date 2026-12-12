@@ -1,0 +1,694 @@
+{
+ "run": "runs/2026-11-28_ft",
+ "seeds": [
+  "seed0",
+  "seed1",
+  "seed2"
+ ],
+ "bootstrap": 2000,
+ "paper16": {
+  "n_sites": 16,
+  "A_f1": 0.8811,
+  "seeds": [
+   {
+    "f1": 0.8597,
+    "diff": -0.0213,
+    "diff_ci95": [
+     -0.0556,
+     -0.0006
+    ],
+    "verdict": "worse"
+   },
+   {
+    "f1": 0.865,
+    "diff": -0.0161,
+    "diff_ci95": [
+     -0.0456,
+     0.0018
+    ],
+    "verdict": "no detectable difference"
+   },
+   {
+    "f1": 0.8465,
+    "diff": -0.0346,
+    "diff_ci95": [
+     -0.0934,
+     -0.0045
+    ],
+    "verdict": "worse"
+   }
+  ],
+  "n_boot_valid": 2000,
+  "seed_mean": {
+   "f1_mean": 0.8571,
+   "f1_sd": 0.0095,
+   "diff": -0.024,
+   "diff_ci95": [
+    -0.0641,
+    -0.0014
+   ],
+   "verdict": "worse"
+  },
+  "per_site": {
+   "Abbott-1-1": {
+    "A": 0.7166,
+    "seeds": [
+     0.6662,
+     0.7083,
+     0.6625
+    ]
+   },
+   "Enderby-1-1": {
+    "A": 0.7329,
+    "seeds": [
+     0.6761,
+     0.6717,
+     0.5952
+    ]
+   },
+   "Enderby-1-2": {
+    "A": 0.6487,
+    "seeds": [
+     0.6343,
+     0.6696,
+     0.6232
+    ]
+   },
+   "Enderby-1-3": {
+    "A": 0.7138,
+    "seeds": [
+     0.6585,
+     0.7079,
+     0.6527
+    ]
+   },
+   "GeorgeVI-7-1": {
+    "A": 0.8839,
+    "seeds": [
+     0.7782,
+     0.7652,
+     0.6744
+    ]
+   },
+   "Hull-1-1": {
+    "A": 0.4743,
+    "seeds": [
+     0.4601,
+     0.5493,
+     0.51
+    ]
+   },
+   "Hull-1-2": {
+    "A": 0.3628,
+    "seeds": [
+     0.3309,
+     0.38,
+     0.3719
+    ]
+   },
+   "LarsenC-1-1": {
+    "A": 0.5242,
+    "seeds": [
+     0.4752,
+     0.5315,
+     0.5677
+    ]
+   },
+   "LarsenC-1-2": {
+    "A": 0.253,
+    "seeds": [
+     0.3698,
+     0.456,
+     0.6117
+    ]
+   },
+   "Moscow-1-1": {
+    "A": 0.8805,
+    "seeds": [
+     0.8328,
+     0.8421,
+     0.8037
+    ]
+   },
+   "Moscow-1-2": {
+    "A": 0.8153,
+    "seeds": [
+     0.7685,
+     0.7772,
+     0.7312
+    ]
+   },
+   "Nivlisen-1-1": {
+    "A": 0.961,
+    "seeds": [
+     0.9227,
+     0.9341,
+     0.9136
+    ]
+   },
+   "Nivlisen-1-2": {
+    "A": 0.9027,
+    "seeds": [
+     0.8417,
+     0.8332,
+     0.7932
+    ]
+   },
+   "Roi-1-1": {
+    "A": 0.7808,
+    "seeds": [
+     0.693,
+     0.7424,
+     0.6543
+    ]
+   },
+   "Roi-1-2": {
+    "A": 0.8454,
+    "seeds": [
+     0.865,
+     0.8573,
+     0.865
+    ]
+   },
+   "Roi-1-3": {
+    "A": 0.9756,
+    "seeds": [
+     0.9636,
+     0.9644,
+     0.9569
+    ]
+   }
+  }
+ },
+ "LarsenC-2-1": {
+  "A": 0.5239,
+  "seeds": [
+   0.6401,
+   0.598,
+   0.6533
+  ],
+  "A_counts": {
+   "tp": 55658,
+   "fp": 99174,
+   "fn": 1993,
+   "tn": 274011
+  },
+  "seed_counts": [
+   {
+    "tp": 51847,
+    "fp": 52491,
+    "fn": 5804,
+    "tn": 320694
+   },
+   {
+    "tp": 52758,
+    "fp": 66048,
+    "fn": 4893,
+    "tn": 307137
+   },
+   {
+    "tp": 50422,
+    "fp": 46290,
+    "fn": 7229,
+    "tn": 326895
+   }
+  ]
+ },
+ "heldout_ai": {
+  "n_points": 243,
+  "n_lake": 82,
+  "n_blocks": 62,
+  "A_f1": 0.9412,
+  "A_cm": {
+   "tp": 80,
+   "fp": 8,
+   "fn": 2,
+   "tn": 153
+  },
+  "seeds": [
+   {
+    "f1": 0.9487,
+    "cm": {
+     "tp": 74,
+     "fp": 0,
+     "fn": 8,
+     "tn": 161
+    },
+    "diff": 0.0075,
+    "diff_ci95": [
+     -0.0474,
+     0.069
+    ],
+    "verdict": "no detectable difference",
+    "n_changed": 14
+   },
+   {
+    "f1": 0.9686,
+    "cm": {
+     "tp": 77,
+     "fp": 0,
+     "fn": 5,
+     "tn": 161
+    },
+    "diff": 0.0274,
+    "diff_ci95": [
+     -0.0148,
+     0.0872
+    ],
+    "verdict": "no detectable difference",
+    "n_changed": 11
+   },
+   {
+    "f1": 0.9359,
+    "cm": {
+     "tp": 73,
+     "fp": 1,
+     "fn": 9,
+     "tn": 160
+    },
+    "diff": -0.0053,
+    "diff_ci95": [
+     -0.0584,
+     0.0528
+    ],
+    "verdict": "no detectable difference",
+    "n_changed": 14
+   }
+  ],
+  "n_boot_valid": 2000,
+  "seed_mean": {
+   "f1_mean": 0.9511,
+   "f1_sd": 0.0165,
+   "diff": 0.0099,
+   "diff_ci95": [
+    -0.0382,
+    0.0679
+   ],
+   "verdict": "no detectable difference"
+  }
+ },
+ "heldout_ai_by_shelf": {
+  "Nivlisen": {
+   "n_points": 163,
+   "n_lake": 68,
+   "n_blocks": 26,
+   "A_f1": 0.9635,
+   "A_cm": {
+    "tp": 66,
+    "fp": 3,
+    "fn": 2,
+    "tn": 92
+   },
+   "seeds": [
+    {
+     "f1": 0.9774,
+     "cm": {
+      "tp": 65,
+      "fp": 0,
+      "fn": 3,
+      "tn": 95
+     },
+     "diff": 0.0139,
+     "diff_ci95": [
+      -0.0141,
+      0.0475
+     ],
+     "verdict": "no detectable difference",
+     "n_changed": 4
+    },
+    {
+     "f1": 0.9774,
+     "cm": {
+      "tp": 65,
+      "fp": 0,
+      "fn": 3,
+      "tn": 95
+     },
+     "diff": 0.0139,
+     "diff_ci95": [
+      -0.0141,
+      0.0475
+     ],
+     "verdict": "no detectable difference",
+     "n_changed": 4
+    },
+    {
+     "f1": 0.9545,
+     "cm": {
+      "tp": 63,
+      "fp": 1,
+      "fn": 5,
+      "tn": 94
+     },
+     "diff": -0.009,
+     "diff_ci95": [
+      -0.0407,
+      0.0249
+     ],
+     "verdict": "no detectable difference",
+     "n_changed": 5
+    }
+   ],
+   "n_boot_valid": 2000,
+   "seed_mean": {
+    "f1_mean": 0.9698,
+    "f1_sd": 0.0132,
+    "diff": 0.0063,
+    "diff_ci95": [
+     -0.0199,
+     0.0384
+    ],
+    "verdict": "no detectable difference"
+   }
+  },
+  "Riiser": {
+   "n_points": 39,
+   "n_lake": 4,
+   "n_blocks": 14,
+   "A_f1": 0.6667,
+   "A_cm": {
+    "tp": 4,
+    "fp": 4,
+    "fn": 0,
+    "tn": 31
+   },
+   "seeds": [
+    {
+     "f1": 0.6667,
+     "cm": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 2,
+      "tn": 35
+     },
+     "diff": 0.0,
+     "diff_ci95": [
+      -0.3333,
+      0.1961
+     ],
+     "verdict": "no detectable difference",
+     "n_changed": 6
+    },
+    {
+     "f1": 0.8571,
+     "cm": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 1,
+      "tn": 35
+     },
+     "diff": 0.1905,
+     "diff_ci95": [
+      -0.1429,
+      0.3866
+     ],
+     "verdict": "no detectable difference",
+     "n_changed": 5
+    },
+    {
+     "f1": 0.8571,
+     "cm": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 1,
+      "tn": 35
+     },
+     "diff": 0.1905,
+     "diff_ci95": [
+      -0.1429,
+      0.3866
+     ],
+     "verdict": "no detectable difference",
+     "n_changed": 5
+    }
+   ],
+   "n_boot_valid": 1314,
+   "seed_mean": {
+    "f1_mean": 0.7936,
+    "f1_sd": 0.1099,
+    "diff": 0.127,
+    "diff_ci95": [
+     -0.2063,
+     0.3231
+    ],
+    "verdict": "no detectable difference"
+   }
+  },
+  "Baudouin-W": {
+   "n_points": 17,
+   "n_lake": 6,
+   "n_blocks": 8,
+   "A_f1": 1.0,
+   "A_cm": {
+    "tp": 6,
+    "fp": 0,
+    "fn": 0,
+    "tn": 11
+   },
+   "seeds": [
+    {
+     "f1": 1.0,
+     "cm": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "tn": 11
+     },
+     "diff": 0.0,
+     "diff_ci95": [
+      0.0,
+      0.0
+     ],
+     "verdict": "no detectable difference",
+     "n_changed": 0
+    },
+    {
+     "f1": 1.0,
+     "cm": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "tn": 11
+     },
+     "diff": 0.0,
+     "diff_ci95": [
+      0.0,
+      0.0
+     ],
+     "verdict": "no detectable difference",
+     "n_changed": 0
+    },
+    {
+     "f1": 1.0,
+     "cm": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "tn": 11
+     },
+     "diff": 0.0,
+     "diff_ci95": [
+      0.0,
+      0.0
+     ],
+     "verdict": "no detectable difference",
+     "n_changed": 0
+    }
+   ],
+   "n_boot_valid": 1956,
+   "seed_mean": {
+    "f1_mean": 1.0,
+    "f1_sd": 0.0,
+    "diff": 0.0,
+    "diff_ci95": [
+     0.0,
+     0.0
+    ],
+    "verdict": "no detectable difference"
+   }
+  },
+  "Baudouin-E": {
+   "n_points": 24,
+   "n_lake": 4,
+   "n_blocks": 14,
+   "A_f1": 0.8889,
+   "A_cm": {
+    "tp": 4,
+    "fp": 1,
+    "fn": 0,
+    "tn": 19
+   },
+   "seeds": [
+    {
+     "f1": 0.4,
+     "cm": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 3,
+      "tn": 20
+     },
+     "diff": -0.4889,
+     "diff_ci95": [
+      -1.0,
+      -0.1333
+     ],
+     "verdict": "worse",
+     "n_changed": 4
+    },
+    {
+     "f1": 0.8571,
+     "cm": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 1,
+      "tn": 20
+     },
+     "diff": -0.0317,
+     "diff_ci95": [
+      -0.8889,
+      0.4286
+     ],
+     "verdict": "no detectable difference",
+     "n_changed": 2
+    },
+    {
+     "f1": 0.4,
+     "cm": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 3,
+      "tn": 20
+     },
+     "diff": -0.4889,
+     "diff_ci95": [
+      -1.0,
+      -0.1333
+     ],
+     "verdict": "worse",
+     "n_changed": 4
+    }
+   ],
+   "n_boot_valid": 1943,
+   "seed_mean": {
+    "f1_mean": 0.5524,
+    "f1_sd": 0.2639,
+    "diff": -0.3365,
+    "diff_ci95": [
+     -0.9014,
+     0.0
+    ],
+    "verdict": "no detectable difference"
+   }
+  }
+ },
+ "heldout_human_strict": {
+  "n": 15,
+  "n_lake": 5,
+  "A": {
+   "agree": 14,
+   "n": 15,
+   "agree_ci95_exact": [
+    0.681,
+    0.998
+   ],
+   "tp": 4,
+   "fp": 0,
+   "fn": 1,
+   "tn": 10
+  },
+  "seeds": [
+   {
+    "agree": 14,
+    "n": 15,
+    "agree_ci95_exact": [
+     0.681,
+     0.998
+    ],
+    "tp": 4,
+    "fp": 0,
+    "fn": 1,
+    "tn": 10
+   },
+   {
+    "agree": 14,
+    "n": 15,
+    "agree_ci95_exact": [
+     0.681,
+     0.998
+    ],
+    "tp": 4,
+    "fp": 0,
+    "fn": 1,
+    "tn": 10
+   },
+   {
+    "agree": 14,
+    "n": 15,
+    "agree_ci95_exact": [
+     0.681,
+     0.998
+    ],
+    "tp": 4,
+    "fp": 0,
+    "fn": 1,
+    "tn": 10
+   }
+  ]
+ },
+ "heldout_human_lenient": {
+  "n": 24,
+  "n_lake": 10,
+  "A": {
+   "agree": 20,
+   "n": 24,
+   "agree_ci95_exact": [
+    0.626,
+    0.953
+   ],
+   "tp": 8,
+   "fp": 2,
+   "fn": 2,
+   "tn": 12
+  },
+  "seeds": [
+   {
+    "agree": 21,
+    "n": 24,
+    "agree_ci95_exact": [
+     0.676,
+     0.973
+    ],
+    "tp": 7,
+    "fp": 0,
+    "fn": 3,
+    "tn": 14
+   },
+   {
+    "agree": 20,
+    "n": 24,
+    "agree_ci95_exact": [
+     0.626,
+     0.953
+    ],
+    "tp": 7,
+    "fp": 1,
+    "fn": 3,
+    "tn": 13
+   },
+   {
+    "agree": 20,
+    "n": 24,
+    "agree_ci95_exact": [
+     0.626,
+     0.953
+    ],
+    "tp": 7,
+    "fp": 1,
+    "fn": 3,
+    "tn": 13
+   }
+  ]
+ },
+ "n_heldout_points_missing_crop": 0,
+ "note": "Point F1: model prob at the point from one 480x480 crop centred on it (not the full-scene map). AI labels are not human-checked. Paired = same sites/blocks resampled for A and the fine-tuned model."
+}

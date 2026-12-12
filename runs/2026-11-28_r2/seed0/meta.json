@@ -1,0 +1,31 @@
+{
+ "args": {
+  "out": "runs/2026-11-28_r2/seed0",
+  "seed": 0,
+  "epochs": 10,
+  "patience": 3,
+  "lr": 1e-05,
+  "enc_lr_mult": 0.1,
+  "teacher_w": 0.1,
+  "dense_w": 0.3,
+  "slush_w": 0.5,
+  "max_steps_per_epoch": 0
+ },
+ "bridge_layers": [
+  41,
+  54
+ ],
+ "trainable_params_decoder": 11875233,
+ "trainable_params_bridge": 11013120,
+ "total_params": 27776065,
+ "n_train_points": 335,
+ "train_counts": {
+  "L": 92,
+  "N": 236,
+  "S": 7
+ },
+ "n_val_points": 64,
+ "val_lake": 11,
+ "n_replay_crops": 108,
+ "labels": "labels/labelset_v3.csv"
+}

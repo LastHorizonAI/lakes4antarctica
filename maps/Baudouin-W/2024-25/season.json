@@ -1,0 +1,27 @@
+{
+ "shelf": "Baudouin-W",
+ "provisional": true,
+ "season": "2024-25",
+ "dates": [
+  "2025-01-08",
+  "2025-02-07"
+ ],
+ "per_date_lake_km2": {
+  "2025-01-08": 5.17,
+  "2025-02-07": 20.108
+ },
+ "per_date_valid_frac": {
+  "2025-01-08": 1.0,
+  "2025-02-07": 1.0
+ },
+ "per_date_scl_cloud_frac": {
+  "2025-01-08": 0.0255,
+  "2025-02-07": 0.0003
+ },
+ "max_single_date_lake_km2": 20.108,
+ "max_single_date": "2025-02-07",
+ "union_max_extent_lake_km2": 24.338,
+ "union_valid_frac_of_aoi": 1.0,
+ "aoi": "DLR PolarLakes AOI (AOI_Baudouin.shp, clip (980000, 1855000, 1035000, 1890000)), 1215.8 km2",
+ "sha256_season_max": "3863fce44c7ac4c110928ea8ae16b6cc2ead8a93650f555902ad8d25755edd9d"
+}

@@ -1,0 +1,2506 @@
+{
+ "bootstrap": 20000,
+ "calibration": {
+  "A": {
+   "thr": 0.95,
+   "f1_by_thr": {
+    "0.5": 0.7744,
+    "0.7": 0.8099,
+    "0.8": 0.8291,
+    "0.9": 0.8311,
+    "0.95": 0.8673,
+    "0.99": 0.7066
+   },
+   "n_points": 403,
+   "n_lake": 108
+  },
+  "ens3": {
+   "thr": 0.9,
+   "f1_by_thr": {
+    "0.5": 0.8374,
+    "0.7": 0.8546,
+    "0.8": 0.8868,
+    "0.9": 0.8878,
+    "0.95": 0.8132,
+    "0.99": 0.5
+   },
+   "n_points": 403,
+   "n_lake": 108
+  },
+  "dlrens": {
+   "thr": 0.9,
+   "f1_by_thr": {
+    "0.5": 0.8078,
+    "0.7": 0.8326,
+    "0.8": 0.8571,
+    "0.9": 0.88,
+    "0.95": 0.8466,
+    "0.99": 0.6065
+   },
+   "n_points": 403,
+   "n_lake": 108
+  }
+ },
+ "n_heldout": 243,
+ "candidates": {
+  "r3": {
+   "members": [
+    [
+     "s0",
+     0.9
+    ],
+    [
+     "s1",
+     0.9
+    ],
+    [
+     "s2",
+     0.9
+    ]
+   ],
+   "vs": {
+    "DLR_released": {
+     "paper": {
+      "n_sites": 16,
+      "missing": [],
+      "ref_f1": 0.8811,
+      "cand_f1": 0.8762,
+      "cand_f1_each": [
+       0.8756,
+       0.8759,
+       0.877
+      ],
+      "diff": -0.0049,
+      "ci": {
+       "95": [
+        -0.0235,
+        0.0101
+       ],
+       "99.17": [
+        -0.0309,
+        0.0157
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "no detectable difference",
+      "verdict99": "no detectable difference"
+     },
+     "heldout": {
+      "n_points": 243,
+      "n_lake": 82,
+      "n_blocks": 62,
+      "ref_f1": 0.9412,
+      "cand_f1": 0.9441,
+      "cand_f1_each": [
+       0.9441,
+       0.9441,
+       0.9441
+      ],
+      "diff": 0.0029,
+      "ci": {
+       "95": [
+        -0.0441,
+        0.0596
+       ],
+       "99.17": [
+        -0.0633,
+        0.0871
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "no detectable difference",
+      "verdict99": "no detectable difference"
+     }
+    },
+    "moussavi2020": {
+     "paper": {
+      "n_sites": 13,
+      "missing": [
+       "Enderby-1-1",
+       "Enderby-1-2",
+       "Enderby-1-3"
+      ],
+      "ref_f1": 0.8501,
+      "cand_f1": 0.8964,
+      "cand_f1_each": [
+       0.8957,
+       0.8962,
+       0.8973
+      ],
+      "diff": 0.0464,
+      "ci": {
+       "95": [
+        0.0194,
+        0.1317
+       ],
+       "99.17": [
+        0.0128,
+        0.195
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "better",
+      "verdict99": "better"
+     },
+     "heldout": {
+      "n_points": 243,
+      "n_lake": 82,
+      "n_blocks": 62,
+      "ref_f1": 0.975,
+      "cand_f1": 0.9441,
+      "cand_f1_each": [
+       0.9441,
+       0.9441,
+       0.9441
+      ],
+      "diff": -0.0309,
+      "ci": {
+       "95": [
+        -0.0769,
+        0.0013
+       ],
+       "99.17": [
+        -0.1016,
+        0.014
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "no detectable difference",
+      "verdict99": "no detectable difference"
+     }
+    },
+    "corr2022": {
+     "paper": {
+      "n_sites": 13,
+      "missing": [
+       "Enderby-1-1",
+       "Enderby-1-2",
+       "Enderby-1-3"
+      ],
+      "ref_f1": 0.8213,
+      "cand_f1": 0.8964,
+      "cand_f1_each": [
+       0.8957,
+       0.8962,
+       0.8973
+      ],
+      "diff": 0.0752,
+      "ci": {
+       "95": [
+        0.0278,
+        0.155
+       ],
+       "99.17": [
+        0.0192,
+        0.2038
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "better",
+      "verdict99": "better"
+     },
+     "heldout": {
+      "n_points": 243,
+      "n_lake": 82,
+      "n_blocks": 62,
+      "ref_f1": 0.9816,
+      "cand_f1": 0.9441,
+      "cand_f1_each": [
+       0.9441,
+       0.9441,
+       0.9441
+      ],
+      "diff": -0.0375,
+      "ci": {
+       "95": [
+        -0.088,
+        -0.0045
+       ],
+       "99.17": [
+        -0.1147,
+        0.0057
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "worse",
+      "verdict99": "no detectable difference"
+     }
+    },
+    "stokes2019": {
+     "paper": {
+      "n_sites": 13,
+      "missing": [
+       "Enderby-1-1",
+       "Enderby-1-2",
+       "Enderby-1-3"
+      ],
+      "ref_f1": 0.7789,
+      "cand_f1": 0.8964,
+      "cand_f1_each": [
+       0.8957,
+       0.8962,
+       0.8973
+      ],
+      "diff": 0.1175,
+      "ci": {
+       "95": [
+        0.0287,
+        0.3166
+       ],
+       "99.17": [
+        0.0118,
+        0.4092
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "better",
+      "verdict99": "better"
+     },
+     "heldout": {
+      "n_points": 243,
+      "n_lake": 82,
+      "n_blocks": 62,
+      "ref_f1": 0.9639,
+      "cand_f1": 0.9441,
+      "cand_f1_each": [
+       0.9441,
+       0.9441,
+       0.9441
+      ],
+      "diff": -0.0198,
+      "ci": {
+       "95": [
+        -0.0593,
+        0.0159
+       ],
+       "99.17": [
+        -0.0758,
+        0.0283
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "no detectable difference",
+      "verdict99": "no detectable difference"
+     }
+    },
+    "ndwiice025": {
+     "paper": {
+      "n_sites": 13,
+      "missing": [
+       "Enderby-1-1",
+       "Enderby-1-2",
+       "Enderby-1-3"
+      ],
+      "ref_f1": 0.6996,
+      "cand_f1": 0.8964,
+      "cand_f1_each": [
+       0.8957,
+       0.8962,
+       0.8973
+      ],
+      "diff": 0.1968,
+      "ci": {
+       "95": [
+        0.0905,
+        0.4252
+       ],
+       "99.17": [
+        0.0646,
+        0.5201
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "better",
+      "verdict99": "better"
+     },
+     "heldout": {
+      "n_points": 243,
+      "n_lake": 82,
+      "n_blocks": 62,
+      "ref_f1": 0.8844,
+      "cand_f1": 0.9441,
+      "cand_f1_each": [
+       0.9441,
+       0.9441,
+       0.9441
+      ],
+      "diff": 0.0597,
+      "ci": {
+       "95": [
+        0.0124,
+        0.1229
+       ],
+       "99.17": [
+        -0.0023,
+        0.153
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "better",
+      "verdict99": "no detectable difference"
+     }
+    },
+    "chudley2026": {
+     "paper": {
+      "n_sites": 13,
+      "missing": [
+       "Enderby-1-1",
+       "Enderby-1-2",
+       "Enderby-1-3"
+      ],
+      "ref_f1": 0.727,
+      "cand_f1": 0.8964,
+      "cand_f1_each": [
+       0.8957,
+       0.8962,
+       0.8973
+      ],
+      "diff": 0.1694,
+      "ci": {
+       "95": [
+        0.0777,
+        0.3328
+       ],
+       "99.17": [
+        0.0558,
+        0.3964
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "better",
+      "verdict99": "better"
+     },
+     "heldout": {
+      "n_points": 243,
+      "n_lake": 82,
+      "n_blocks": 62,
+      "ref_f1": 0.831,
+      "cand_f1": 0.9441,
+      "cand_f1_each": [
+       0.9441,
+       0.9441,
+       0.9441
+      ],
+      "diff": 0.1131,
+      "ci": {
+       "95": [
+        0.0413,
+        0.215
+       ],
+       "99.17": [
+        0.0212,
+        0.2668
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "better",
+      "verdict99": "better"
+     }
+    }
+   },
+   "paper16_f1_each": [
+    0.8756,
+    0.8759,
+    0.877
+   ],
+   "gate_noninferior_vs_DLR_paper16": {
+    "ref": 0.8811,
+    "each_accepted": [
+     false,
+     false,
+     false
+    ],
+    "all_accepted": false
+   },
+   "larsenC21": [
+    0.5788,
+    0.5853,
+    0.5841
+   ],
+   "WIN_vs_all": false,
+   "win_rule": "95% CI > 0",
+   "human_strict": [
+    {
+     "agree": 14,
+     "n": 15
+    },
+    {
+     "agree": 14,
+     "n": 15
+    },
+    {
+     "agree": 14,
+     "n": 15
+    }
+   ],
+   "human_lenient": [
+    {
+     "agree": 21,
+     "n": 24
+    },
+    {
+     "agree": 21,
+     "n": 24
+    },
+    {
+     "agree": 21,
+     "n": 24
+    }
+   ]
+  },
+  "r3_ens3": {
+   "members": [
+    [
+     "ens3",
+     0.9
+    ]
+   ],
+   "vs": {
+    "DLR_released": {
+     "paper": {
+      "n_sites": 16,
+      "missing": [],
+      "ref_f1": 0.8811,
+      "cand_f1": 0.8763,
+      "cand_f1_each": [
+       0.8763
+      ],
+      "diff": -0.0048,
+      "ci": {
+       "95": [
+        -0.0233,
+        0.0101
+       ],
+       "99.17": [
+        -0.0307,
+        0.0158
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "no detectable difference",
+      "verdict99": "no detectable difference"
+     },
+     "heldout": {
+      "n_points": 243,
+      "n_lake": 82,
+      "n_blocks": 62,
+      "ref_f1": 0.9412,
+      "cand_f1": 0.9441,
+      "cand_f1_each": [
+       0.9441
+      ],
+      "diff": 0.0029,
+      "ci": {
+       "95": [
+        -0.0441,
+        0.0596
+       ],
+       "99.17": [
+        -0.0633,
+        0.0871
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "no detectable difference",
+      "verdict99": "no detectable difference"
+     }
+    },
+    "moussavi2020": {
+     "paper": {
+      "n_sites": 13,
+      "missing": [
+       "Enderby-1-1",
+       "Enderby-1-2",
+       "Enderby-1-3"
+      ],
+      "ref_f1": 0.8501,
+      "cand_f1": 0.8964,
+      "cand_f1_each": [
+       0.8964
+      ],
+      "diff": 0.0464,
+      "ci": {
+       "95": [
+        0.0195,
+        0.1317
+       ],
+       "99.17": [
+        0.0129,
+        0.1952
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "better",
+      "verdict99": "better"
+     },
+     "heldout": {
+      "n_points": 243,
+      "n_lake": 82,
+      "n_blocks": 62,
+      "ref_f1": 0.975,
+      "cand_f1": 0.9441,
+      "cand_f1_each": [
+       0.9441
+      ],
+      "diff": -0.0309,
+      "ci": {
+       "95": [
+        -0.0769,
+        0.0013
+       ],
+       "99.17": [
+        -0.1016,
+        0.014
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "no detectable difference",
+      "verdict99": "no detectable difference"
+     }
+    },
+    "corr2022": {
+     "paper": {
+      "n_sites": 13,
+      "missing": [
+       "Enderby-1-1",
+       "Enderby-1-2",
+       "Enderby-1-3"
+      ],
+      "ref_f1": 0.8213,
+      "cand_f1": 0.8964,
+      "cand_f1_each": [
+       0.8964
+      ],
+      "diff": 0.0752,
+      "ci": {
+       "95": [
+        0.0279,
+        0.155
+       ],
+       "99.17": [
+        0.0192,
+        0.204
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "better",
+      "verdict99": "better"
+     },
+     "heldout": {
+      "n_points": 243,
+      "n_lake": 82,
+      "n_blocks": 62,
+      "ref_f1": 0.9816,
+      "cand_f1": 0.9441,
+      "cand_f1_each": [
+       0.9441
+      ],
+      "diff": -0.0375,
+      "ci": {
+       "95": [
+        -0.088,
+        -0.0045
+       ],
+       "99.17": [
+        -0.1147,
+        0.0057
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "worse",
+      "verdict99": "no detectable difference"
+     }
+    },
+    "stokes2019": {
+     "paper": {
+      "n_sites": 13,
+      "missing": [
+       "Enderby-1-1",
+       "Enderby-1-2",
+       "Enderby-1-3"
+      ],
+      "ref_f1": 0.7789,
+      "cand_f1": 0.8964,
+      "cand_f1_each": [
+       0.8964
+      ],
+      "diff": 0.1175,
+      "ci": {
+       "95": [
+        0.0287,
+        0.3166
+       ],
+       "99.17": [
+        0.0118,
+        0.4094
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "better",
+      "verdict99": "better"
+     },
+     "heldout": {
+      "n_points": 243,
+      "n_lake": 82,
+      "n_blocks": 62,
+      "ref_f1": 0.9639,
+      "cand_f1": 0.9441,
+      "cand_f1_each": [
+       0.9441
+      ],
+      "diff": -0.0198,
+      "ci": {
+       "95": [
+        -0.0593,
+        0.0159
+       ],
+       "99.17": [
+        -0.0758,
+        0.0283
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "no detectable difference",
+      "verdict99": "no detectable difference"
+     }
+    },
+    "ndwiice025": {
+     "paper": {
+      "n_sites": 13,
+      "missing": [
+       "Enderby-1-1",
+       "Enderby-1-2",
+       "Enderby-1-3"
+      ],
+      "ref_f1": 0.6996,
+      "cand_f1": 0.8964,
+      "cand_f1_each": [
+       0.8964
+      ],
+      "diff": 0.1968,
+      "ci": {
+       "95": [
+        0.0905,
+        0.4253
+       ],
+       "99.17": [
+        0.0646,
+        0.5204
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "better",
+      "verdict99": "better"
+     },
+     "heldout": {
+      "n_points": 243,
+      "n_lake": 82,
+      "n_blocks": 62,
+      "ref_f1": 0.8844,
+      "cand_f1": 0.9441,
+      "cand_f1_each": [
+       0.9441
+      ],
+      "diff": 0.0597,
+      "ci": {
+       "95": [
+        0.0124,
+        0.1229
+       ],
+       "99.17": [
+        -0.0023,
+        0.153
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "better",
+      "verdict99": "no detectable difference"
+     }
+    },
+    "chudley2026": {
+     "paper": {
+      "n_sites": 13,
+      "missing": [
+       "Enderby-1-1",
+       "Enderby-1-2",
+       "Enderby-1-3"
+      ],
+      "ref_f1": 0.727,
+      "cand_f1": 0.8964,
+      "cand_f1_each": [
+       0.8964
+      ],
+      "diff": 0.1694,
+      "ci": {
+       "95": [
+        0.0777,
+        0.3329
+       ],
+       "99.17": [
+        0.0559,
+        0.3966
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "better",
+      "verdict99": "better"
+     },
+     "heldout": {
+      "n_points": 243,
+      "n_lake": 82,
+      "n_blocks": 62,
+      "ref_f1": 0.831,
+      "cand_f1": 0.9441,
+      "cand_f1_each": [
+       0.9441
+      ],
+      "diff": 0.1131,
+      "ci": {
+       "95": [
+        0.0413,
+        0.215
+       ],
+       "99.17": [
+        0.0212,
+        0.2668
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "better",
+      "verdict99": "better"
+     }
+    }
+   },
+   "paper16_f1_each": [
+    0.8763
+   ],
+   "gate_noninferior_vs_DLR_paper16": {
+    "ref": 0.8811,
+    "each_accepted": [
+     false
+    ],
+    "all_accepted": false
+   },
+   "larsenC21": [
+    0.5828
+   ],
+   "WIN_vs_all": false,
+   "win_rule": "Bonferroni 99.17% CI > 0 (6 pre-declared arms)",
+   "human_strict": [
+    {
+     "agree": 14,
+     "n": 15
+    }
+   ],
+   "human_lenient": [
+    {
+     "agree": 21,
+     "n": 24
+    }
+   ]
+  },
+  "r3_dlrens": {
+   "members": [
+    [
+     "dlrens",
+     0.9
+    ]
+   ],
+   "vs": {
+    "DLR_released": {
+     "paper": {
+      "n_sites": 16,
+      "missing": [],
+      "ref_f1": 0.8811,
+      "cand_f1": 0.8772,
+      "cand_f1_each": [
+       0.8772
+      ],
+      "diff": -0.0039,
+      "ci": {
+       "95": [
+        -0.0216,
+        0.0115
+       ],
+       "99.17": [
+        -0.0289,
+        0.0171
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "no detectable difference",
+      "verdict99": "no detectable difference"
+     },
+     "heldout": {
+      "n_points": 243,
+      "n_lake": 82,
+      "n_blocks": 62,
+      "ref_f1": 0.9412,
+      "cand_f1": 0.9441,
+      "cand_f1_each": [
+       0.9441
+      ],
+      "diff": 0.0029,
+      "ci": {
+       "95": [
+        -0.0441,
+        0.0596
+       ],
+       "99.17": [
+        -0.0633,
+        0.0871
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "no detectable difference",
+      "verdict99": "no detectable difference"
+     }
+    },
+    "moussavi2020": {
+     "paper": {
+      "n_sites": 13,
+      "missing": [
+       "Enderby-1-1",
+       "Enderby-1-2",
+       "Enderby-1-3"
+      ],
+      "ref_f1": 0.8501,
+      "cand_f1": 0.8969,
+      "cand_f1_each": [
+       0.8969
+      ],
+      "diff": 0.0468,
+      "ci": {
+       "95": [
+        0.0196,
+        0.1323
+       ],
+       "99.17": [
+        0.013,
+        0.1959
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "better",
+      "verdict99": "better"
+     },
+     "heldout": {
+      "n_points": 243,
+      "n_lake": 82,
+      "n_blocks": 62,
+      "ref_f1": 0.975,
+      "cand_f1": 0.9441,
+      "cand_f1_each": [
+       0.9441
+      ],
+      "diff": -0.0309,
+      "ci": {
+       "95": [
+        -0.0769,
+        0.0013
+       ],
+       "99.17": [
+        -0.1016,
+        0.014
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "no detectable difference",
+      "verdict99": "no detectable difference"
+     }
+    },
+    "corr2022": {
+     "paper": {
+      "n_sites": 13,
+      "missing": [
+       "Enderby-1-1",
+       "Enderby-1-2",
+       "Enderby-1-3"
+      ],
+      "ref_f1": 0.8213,
+      "cand_f1": 0.8969,
+      "cand_f1_each": [
+       0.8969
+      ],
+      "diff": 0.0756,
+      "ci": {
+       "95": [
+        0.028,
+        0.1557
+       ],
+       "99.17": [
+        0.0194,
+        0.2049
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "better",
+      "verdict99": "better"
+     },
+     "heldout": {
+      "n_points": 243,
+      "n_lake": 82,
+      "n_blocks": 62,
+      "ref_f1": 0.9816,
+      "cand_f1": 0.9441,
+      "cand_f1_each": [
+       0.9441
+      ],
+      "diff": -0.0375,
+      "ci": {
+       "95": [
+        -0.088,
+        -0.0045
+       ],
+       "99.17": [
+        -0.1147,
+        0.0057
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "worse",
+      "verdict99": "no detectable difference"
+     }
+    },
+    "stokes2019": {
+     "paper": {
+      "n_sites": 13,
+      "missing": [
+       "Enderby-1-1",
+       "Enderby-1-2",
+       "Enderby-1-3"
+      ],
+      "ref_f1": 0.7789,
+      "cand_f1": 0.8969,
+      "cand_f1_each": [
+       0.8969
+      ],
+      "diff": 0.1179,
+      "ci": {
+       "95": [
+        0.029,
+        0.3173
+       ],
+       "99.17": [
+        0.012,
+        0.41
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "better",
+      "verdict99": "better"
+     },
+     "heldout": {
+      "n_points": 243,
+      "n_lake": 82,
+      "n_blocks": 62,
+      "ref_f1": 0.9639,
+      "cand_f1": 0.9441,
+      "cand_f1_each": [
+       0.9441
+      ],
+      "diff": -0.0198,
+      "ci": {
+       "95": [
+        -0.0593,
+        0.0159
+       ],
+       "99.17": [
+        -0.0758,
+        0.0283
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "no detectable difference",
+      "verdict99": "no detectable difference"
+     }
+    },
+    "ndwiice025": {
+     "paper": {
+      "n_sites": 13,
+      "missing": [
+       "Enderby-1-1",
+       "Enderby-1-2",
+       "Enderby-1-3"
+      ],
+      "ref_f1": 0.6996,
+      "cand_f1": 0.8969,
+      "cand_f1_each": [
+       0.8969
+      ],
+      "diff": 0.1973,
+      "ci": {
+       "95": [
+        0.0909,
+        0.4258
+       ],
+       "99.17": [
+        0.0649,
+        0.5214
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "better",
+      "verdict99": "better"
+     },
+     "heldout": {
+      "n_points": 243,
+      "n_lake": 82,
+      "n_blocks": 62,
+      "ref_f1": 0.8844,
+      "cand_f1": 0.9441,
+      "cand_f1_each": [
+       0.9441
+      ],
+      "diff": 0.0597,
+      "ci": {
+       "95": [
+        0.0124,
+        0.1229
+       ],
+       "99.17": [
+        -0.0023,
+        0.153
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "better",
+      "verdict99": "no detectable difference"
+     }
+    },
+    "chudley2026": {
+     "paper": {
+      "n_sites": 13,
+      "missing": [
+       "Enderby-1-1",
+       "Enderby-1-2",
+       "Enderby-1-3"
+      ],
+      "ref_f1": 0.727,
+      "cand_f1": 0.8969,
+      "cand_f1_each": [
+       0.8969
+      ],
+      "diff": 0.1698,
+      "ci": {
+       "95": [
+        0.0782,
+        0.3334
+       ],
+       "99.17": [
+        0.0563,
+        0.397
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "better",
+      "verdict99": "better"
+     },
+     "heldout": {
+      "n_points": 243,
+      "n_lake": 82,
+      "n_blocks": 62,
+      "ref_f1": 0.831,
+      "cand_f1": 0.9441,
+      "cand_f1_each": [
+       0.9441
+      ],
+      "diff": 0.1131,
+      "ci": {
+       "95": [
+        0.0413,
+        0.215
+       ],
+       "99.17": [
+        0.0212,
+        0.2668
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "better",
+      "verdict99": "better"
+     }
+    }
+   },
+   "paper16_f1_each": [
+    0.8772
+   ],
+   "gate_noninferior_vs_DLR_paper16": {
+    "ref": 0.8811,
+    "each_accepted": [
+     false
+    ],
+    "all_accepted": false
+   },
+   "larsenC21": [
+    0.5835
+   ],
+   "WIN_vs_all": false,
+   "win_rule": "Bonferroni 99.17% CI > 0 (6 pre-declared arms)",
+   "human_strict": [
+    {
+     "agree": 14,
+     "n": 15
+    }
+   ],
+   "human_lenient": [
+    {
+     "agree": 21,
+     "n": 24
+    }
+   ]
+  },
+  "A_cal": {
+   "members": [
+    [
+     "A",
+     0.95
+    ]
+   ],
+   "vs": {
+    "DLR_released": {
+     "paper": {
+      "n_sites": 16,
+      "missing": [],
+      "ref_f1": 0.8811,
+      "cand_f1": 0.842,
+      "cand_f1_each": [
+       0.842
+      ],
+      "diff": -0.0391,
+      "ci": {
+       "95": [
+        -0.0928,
+        -0.0107
+       ],
+       "99.17": [
+        -0.1198,
+        -0.002
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "worse",
+      "verdict99": "worse"
+     },
+     "heldout": {
+      "n_points": 243,
+      "n_lake": 82,
+      "n_blocks": 62,
+      "ref_f1": 0.9412,
+      "cand_f1": 0.9383,
+      "cand_f1_each": [
+       0.9383
+      ],
+      "diff": -0.0029,
+      "ci": {
+       "95": [
+        -0.0456,
+        0.0413
+       ],
+       "99.17": [
+        -0.0645,
+        0.0607
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "no detectable difference",
+      "verdict99": "no detectable difference"
+     }
+    },
+    "moussavi2020": {
+     "paper": {
+      "n_sites": 13,
+      "missing": [
+       "Enderby-1-1",
+       "Enderby-1-2",
+       "Enderby-1-3"
+      ],
+      "ref_f1": 0.8501,
+      "cand_f1": 0.8633,
+      "cand_f1_each": [
+       0.8633
+      ],
+      "diff": 0.0132,
+      "ci": {
+       "95": [
+        -0.0133,
+        0.0664
+       ],
+       "99.17": [
+        -0.0189,
+        0.1124
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "no detectable difference",
+      "verdict99": "no detectable difference"
+     },
+     "heldout": {
+      "n_points": 243,
+      "n_lake": 82,
+      "n_blocks": 62,
+      "ref_f1": 0.975,
+      "cand_f1": 0.9383,
+      "cand_f1_each": [
+       0.9383
+      ],
+      "diff": -0.0367,
+      "ci": {
+       "95": [
+        -0.0861,
+        0.0
+       ],
+       "99.17": [
+        -0.1118,
+        0.0092
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "no detectable difference",
+      "verdict99": "no detectable difference"
+     }
+    },
+    "corr2022": {
+     "paper": {
+      "n_sites": 13,
+      "missing": [
+       "Enderby-1-1",
+       "Enderby-1-2",
+       "Enderby-1-3"
+      ],
+      "ref_f1": 0.8213,
+      "cand_f1": 0.8633,
+      "cand_f1_each": [
+       0.8633
+      ],
+      "diff": 0.042,
+      "ci": {
+       "95": [
+        -0.0126,
+        0.1136
+       ],
+       "99.17": [
+        -0.0245,
+        0.1493
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "no detectable difference",
+      "verdict99": "no detectable difference"
+     },
+     "heldout": {
+      "n_points": 243,
+      "n_lake": 82,
+      "n_blocks": 62,
+      "ref_f1": 0.9816,
+      "cand_f1": 0.9383,
+      "cand_f1_each": [
+       0.9383
+      ],
+      "diff": -0.0433,
+      "ci": {
+       "95": [
+        -0.0969,
+        -0.0068
+       ],
+       "99.17": [
+        -0.1248,
+        0.0
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "worse",
+      "verdict99": "no detectable difference"
+     }
+    },
+    "stokes2019": {
+     "paper": {
+      "n_sites": 13,
+      "missing": [
+       "Enderby-1-1",
+       "Enderby-1-2",
+       "Enderby-1-3"
+      ],
+      "ref_f1": 0.7789,
+      "cand_f1": 0.8633,
+      "cand_f1_each": [
+       0.8633
+      ],
+      "diff": 0.0843,
+      "ci": {
+       "95": [
+        -0.0078,
+        0.2644
+       ],
+       "99.17": [
+        -0.0289,
+        0.3452
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "no detectable difference",
+      "verdict99": "no detectable difference"
+     },
+     "heldout": {
+      "n_points": 243,
+      "n_lake": 82,
+      "n_blocks": 62,
+      "ref_f1": 0.9639,
+      "cand_f1": 0.9383,
+      "cand_f1_each": [
+       0.9383
+      ],
+      "diff": -0.0256,
+      "ci": {
+       "95": [
+        -0.0675,
+        0.011
+       ],
+       "99.17": [
+        -0.0874,
+        0.0244
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "no detectable difference",
+      "verdict99": "no detectable difference"
+     }
+    },
+    "ndwiice025": {
+     "paper": {
+      "n_sites": 13,
+      "missing": [
+       "Enderby-1-1",
+       "Enderby-1-2",
+       "Enderby-1-3"
+      ],
+      "ref_f1": 0.6996,
+      "cand_f1": 0.8633,
+      "cand_f1_each": [
+       0.8633
+      ],
+      "diff": 0.1637,
+      "ci": {
+       "95": [
+        0.0641,
+        0.3651
+       ],
+       "99.17": [
+        0.0425,
+        0.4379
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "better",
+      "verdict99": "better"
+     },
+     "heldout": {
+      "n_points": 243,
+      "n_lake": 82,
+      "n_blocks": 62,
+      "ref_f1": 0.8844,
+      "cand_f1": 0.9383,
+      "cand_f1_each": [
+       0.9383
+      ],
+      "diff": 0.0539,
+      "ci": {
+       "95": [
+        0.005,
+        0.1163
+       ],
+       "99.17": [
+        -0.0111,
+        0.1444
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "better",
+      "verdict99": "no detectable difference"
+     }
+    },
+    "chudley2026": {
+     "paper": {
+      "n_sites": 13,
+      "missing": [
+       "Enderby-1-1",
+       "Enderby-1-2",
+       "Enderby-1-3"
+      ],
+      "ref_f1": 0.727,
+      "cand_f1": 0.8633,
+      "cand_f1_each": [
+       0.8633
+      ],
+      "diff": 0.1362,
+      "ci": {
+       "95": [
+        0.0533,
+        0.2726
+       ],
+       "99.17": [
+        0.0326,
+        0.3274
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "better",
+      "verdict99": "better"
+     },
+     "heldout": {
+      "n_points": 243,
+      "n_lake": 82,
+      "n_blocks": 62,
+      "ref_f1": 0.831,
+      "cand_f1": 0.9383,
+      "cand_f1_each": [
+       0.9383
+      ],
+      "diff": 0.1073,
+      "ci": {
+       "95": [
+        0.0351,
+        0.2075
+       ],
+       "99.17": [
+        0.0132,
+        0.2594
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "better",
+      "verdict99": "better"
+     }
+    }
+   },
+   "paper16_f1_each": [
+    0.842
+   ],
+   "gate_noninferior_vs_DLR_paper16": {
+    "ref": 0.8811,
+    "each_accepted": [
+     false
+    ],
+    "all_accepted": false
+   },
+   "larsenC21": [
+    0.6769
+   ],
+   "WIN_vs_all": false,
+   "win_rule": "Bonferroni 99.17% CI > 0 (6 pre-declared arms)",
+   "human_strict": [
+    {
+     "agree": 14,
+     "n": 15
+    }
+   ],
+   "human_lenient": [
+    {
+     "agree": 21,
+     "n": 24
+    }
+   ]
+  },
+  "r3_ens3_cal": {
+   "members": [
+    [
+     "ens3",
+     0.9
+    ]
+   ],
+   "vs": {
+    "DLR_released": {
+     "paper": {
+      "n_sites": 16,
+      "missing": [],
+      "ref_f1": 0.8811,
+      "cand_f1": 0.8763,
+      "cand_f1_each": [
+       0.8763
+      ],
+      "diff": -0.0048,
+      "ci": {
+       "95": [
+        -0.0233,
+        0.0101
+       ],
+       "99.17": [
+        -0.0307,
+        0.0158
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "no detectable difference",
+      "verdict99": "no detectable difference"
+     },
+     "heldout": {
+      "n_points": 243,
+      "n_lake": 82,
+      "n_blocks": 62,
+      "ref_f1": 0.9412,
+      "cand_f1": 0.9441,
+      "cand_f1_each": [
+       0.9441
+      ],
+      "diff": 0.0029,
+      "ci": {
+       "95": [
+        -0.0441,
+        0.0596
+       ],
+       "99.17": [
+        -0.0633,
+        0.0871
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "no detectable difference",
+      "verdict99": "no detectable difference"
+     }
+    },
+    "moussavi2020": {
+     "paper": {
+      "n_sites": 13,
+      "missing": [
+       "Enderby-1-1",
+       "Enderby-1-2",
+       "Enderby-1-3"
+      ],
+      "ref_f1": 0.8501,
+      "cand_f1": 0.8964,
+      "cand_f1_each": [
+       0.8964
+      ],
+      "diff": 0.0464,
+      "ci": {
+       "95": [
+        0.0195,
+        0.1317
+       ],
+       "99.17": [
+        0.0129,
+        0.1952
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "better",
+      "verdict99": "better"
+     },
+     "heldout": {
+      "n_points": 243,
+      "n_lake": 82,
+      "n_blocks": 62,
+      "ref_f1": 0.975,
+      "cand_f1": 0.9441,
+      "cand_f1_each": [
+       0.9441
+      ],
+      "diff": -0.0309,
+      "ci": {
+       "95": [
+        -0.0769,
+        0.0013
+       ],
+       "99.17": [
+        -0.1016,
+        0.014
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "no detectable difference",
+      "verdict99": "no detectable difference"
+     }
+    },
+    "corr2022": {
+     "paper": {
+      "n_sites": 13,
+      "missing": [
+       "Enderby-1-1",
+       "Enderby-1-2",
+       "Enderby-1-3"
+      ],
+      "ref_f1": 0.8213,
+      "cand_f1": 0.8964,
+      "cand_f1_each": [
+       0.8964
+      ],
+      "diff": 0.0752,
+      "ci": {
+       "95": [
+        0.0279,
+        0.155
+       ],
+       "99.17": [
+        0.0192,
+        0.204
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "better",
+      "verdict99": "better"
+     },
+     "heldout": {
+      "n_points": 243,
+      "n_lake": 82,
+      "n_blocks": 62,
+      "ref_f1": 0.9816,
+      "cand_f1": 0.9441,
+      "cand_f1_each": [
+       0.9441
+      ],
+      "diff": -0.0375,
+      "ci": {
+       "95": [
+        -0.088,
+        -0.0045
+       ],
+       "99.17": [
+        -0.1147,
+        0.0057
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "worse",
+      "verdict99": "no detectable difference"
+     }
+    },
+    "stokes2019": {
+     "paper": {
+      "n_sites": 13,
+      "missing": [
+       "Enderby-1-1",
+       "Enderby-1-2",
+       "Enderby-1-3"
+      ],
+      "ref_f1": 0.7789,
+      "cand_f1": 0.8964,
+      "cand_f1_each": [
+       0.8964
+      ],
+      "diff": 0.1175,
+      "ci": {
+       "95": [
+        0.0287,
+        0.3166
+       ],
+       "99.17": [
+        0.0118,
+        0.4094
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "better",
+      "verdict99": "better"
+     },
+     "heldout": {
+      "n_points": 243,
+      "n_lake": 82,
+      "n_blocks": 62,
+      "ref_f1": 0.9639,
+      "cand_f1": 0.9441,
+      "cand_f1_each": [
+       0.9441
+      ],
+      "diff": -0.0198,
+      "ci": {
+       "95": [
+        -0.0593,
+        0.0159
+       ],
+       "99.17": [
+        -0.0758,
+        0.0283
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "no detectable difference",
+      "verdict99": "no detectable difference"
+     }
+    },
+    "ndwiice025": {
+     "paper": {
+      "n_sites": 13,
+      "missing": [
+       "Enderby-1-1",
+       "Enderby-1-2",
+       "Enderby-1-3"
+      ],
+      "ref_f1": 0.6996,
+      "cand_f1": 0.8964,
+      "cand_f1_each": [
+       0.8964
+      ],
+      "diff": 0.1968,
+      "ci": {
+       "95": [
+        0.0905,
+        0.4253
+       ],
+       "99.17": [
+        0.0646,
+        0.5204
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "better",
+      "verdict99": "better"
+     },
+     "heldout": {
+      "n_points": 243,
+      "n_lake": 82,
+      "n_blocks": 62,
+      "ref_f1": 0.8844,
+      "cand_f1": 0.9441,
+      "cand_f1_each": [
+       0.9441
+      ],
+      "diff": 0.0597,
+      "ci": {
+       "95": [
+        0.0124,
+        0.1229
+       ],
+       "99.17": [
+        -0.0023,
+        0.153
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "better",
+      "verdict99": "no detectable difference"
+     }
+    },
+    "chudley2026": {
+     "paper": {
+      "n_sites": 13,
+      "missing": [
+       "Enderby-1-1",
+       "Enderby-1-2",
+       "Enderby-1-3"
+      ],
+      "ref_f1": 0.727,
+      "cand_f1": 0.8964,
+      "cand_f1_each": [
+       0.8964
+      ],
+      "diff": 0.1694,
+      "ci": {
+       "95": [
+        0.0777,
+        0.3329
+       ],
+       "99.17": [
+        0.0559,
+        0.3966
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "better",
+      "verdict99": "better"
+     },
+     "heldout": {
+      "n_points": 243,
+      "n_lake": 82,
+      "n_blocks": 62,
+      "ref_f1": 0.831,
+      "cand_f1": 0.9441,
+      "cand_f1_each": [
+       0.9441
+      ],
+      "diff": 0.1131,
+      "ci": {
+       "95": [
+        0.0413,
+        0.215
+       ],
+       "99.17": [
+        0.0212,
+        0.2668
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "better",
+      "verdict99": "better"
+     }
+    }
+   },
+   "paper16_f1_each": [
+    0.8763
+   ],
+   "gate_noninferior_vs_DLR_paper16": {
+    "ref": 0.8811,
+    "each_accepted": [
+     false
+    ],
+    "all_accepted": false
+   },
+   "larsenC21": [
+    0.5828
+   ],
+   "WIN_vs_all": false,
+   "win_rule": "Bonferroni 99.17% CI > 0 (6 pre-declared arms)",
+   "human_strict": [
+    {
+     "agree": 14,
+     "n": 15
+    }
+   ],
+   "human_lenient": [
+    {
+     "agree": 21,
+     "n": 24
+    }
+   ]
+  },
+  "r3_dlrens_cal": {
+   "members": [
+    [
+     "dlrens",
+     0.9
+    ]
+   ],
+   "vs": {
+    "DLR_released": {
+     "paper": {
+      "n_sites": 16,
+      "missing": [],
+      "ref_f1": 0.8811,
+      "cand_f1": 0.8772,
+      "cand_f1_each": [
+       0.8772
+      ],
+      "diff": -0.0039,
+      "ci": {
+       "95": [
+        -0.0216,
+        0.0115
+       ],
+       "99.17": [
+        -0.0289,
+        0.0171
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "no detectable difference",
+      "verdict99": "no detectable difference"
+     },
+     "heldout": {
+      "n_points": 243,
+      "n_lake": 82,
+      "n_blocks": 62,
+      "ref_f1": 0.9412,
+      "cand_f1": 0.9441,
+      "cand_f1_each": [
+       0.9441
+      ],
+      "diff": 0.0029,
+      "ci": {
+       "95": [
+        -0.0441,
+        0.0596
+       ],
+       "99.17": [
+        -0.0633,
+        0.0871
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "no detectable difference",
+      "verdict99": "no detectable difference"
+     }
+    },
+    "moussavi2020": {
+     "paper": {
+      "n_sites": 13,
+      "missing": [
+       "Enderby-1-1",
+       "Enderby-1-2",
+       "Enderby-1-3"
+      ],
+      "ref_f1": 0.8501,
+      "cand_f1": 0.8969,
+      "cand_f1_each": [
+       0.8969
+      ],
+      "diff": 0.0468,
+      "ci": {
+       "95": [
+        0.0196,
+        0.1323
+       ],
+       "99.17": [
+        0.013,
+        0.1959
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "better",
+      "verdict99": "better"
+     },
+     "heldout": {
+      "n_points": 243,
+      "n_lake": 82,
+      "n_blocks": 62,
+      "ref_f1": 0.975,
+      "cand_f1": 0.9441,
+      "cand_f1_each": [
+       0.9441
+      ],
+      "diff": -0.0309,
+      "ci": {
+       "95": [
+        -0.0769,
+        0.0013
+       ],
+       "99.17": [
+        -0.1016,
+        0.014
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "no detectable difference",
+      "verdict99": "no detectable difference"
+     }
+    },
+    "corr2022": {
+     "paper": {
+      "n_sites": 13,
+      "missing": [
+       "Enderby-1-1",
+       "Enderby-1-2",
+       "Enderby-1-3"
+      ],
+      "ref_f1": 0.8213,
+      "cand_f1": 0.8969,
+      "cand_f1_each": [
+       0.8969
+      ],
+      "diff": 0.0756,
+      "ci": {
+       "95": [
+        0.028,
+        0.1557
+       ],
+       "99.17": [
+        0.0194,
+        0.2049
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "better",
+      "verdict99": "better"
+     },
+     "heldout": {
+      "n_points": 243,
+      "n_lake": 82,
+      "n_blocks": 62,
+      "ref_f1": 0.9816,
+      "cand_f1": 0.9441,
+      "cand_f1_each": [
+       0.9441
+      ],
+      "diff": -0.0375,
+      "ci": {
+       "95": [
+        -0.088,
+        -0.0045
+       ],
+       "99.17": [
+        -0.1147,
+        0.0057
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "worse",
+      "verdict99": "no detectable difference"
+     }
+    },
+    "stokes2019": {
+     "paper": {
+      "n_sites": 13,
+      "missing": [
+       "Enderby-1-1",
+       "Enderby-1-2",
+       "Enderby-1-3"
+      ],
+      "ref_f1": 0.7789,
+      "cand_f1": 0.8969,
+      "cand_f1_each": [
+       0.8969
+      ],
+      "diff": 0.1179,
+      "ci": {
+       "95": [
+        0.029,
+        0.3173
+       ],
+       "99.17": [
+        0.012,
+        0.41
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "better",
+      "verdict99": "better"
+     },
+     "heldout": {
+      "n_points": 243,
+      "n_lake": 82,
+      "n_blocks": 62,
+      "ref_f1": 0.9639,
+      "cand_f1": 0.9441,
+      "cand_f1_each": [
+       0.9441
+      ],
+      "diff": -0.0198,
+      "ci": {
+       "95": [
+        -0.0593,
+        0.0159
+       ],
+       "99.17": [
+        -0.0758,
+        0.0283
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "no detectable difference",
+      "verdict99": "no detectable difference"
+     }
+    },
+    "ndwiice025": {
+     "paper": {
+      "n_sites": 13,
+      "missing": [
+       "Enderby-1-1",
+       "Enderby-1-2",
+       "Enderby-1-3"
+      ],
+      "ref_f1": 0.6996,
+      "cand_f1": 0.8969,
+      "cand_f1_each": [
+       0.8969
+      ],
+      "diff": 0.1973,
+      "ci": {
+       "95": [
+        0.0909,
+        0.4258
+       ],
+       "99.17": [
+        0.0649,
+        0.5214
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "better",
+      "verdict99": "better"
+     },
+     "heldout": {
+      "n_points": 243,
+      "n_lake": 82,
+      "n_blocks": 62,
+      "ref_f1": 0.8844,
+      "cand_f1": 0.9441,
+      "cand_f1_each": [
+       0.9441
+      ],
+      "diff": 0.0597,
+      "ci": {
+       "95": [
+        0.0124,
+        0.1229
+       ],
+       "99.17": [
+        -0.0023,
+        0.153
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "better",
+      "verdict99": "no detectable difference"
+     }
+    },
+    "chudley2026": {
+     "paper": {
+      "n_sites": 13,
+      "missing": [
+       "Enderby-1-1",
+       "Enderby-1-2",
+       "Enderby-1-3"
+      ],
+      "ref_f1": 0.727,
+      "cand_f1": 0.8969,
+      "cand_f1_each": [
+       0.8969
+      ],
+      "diff": 0.1698,
+      "ci": {
+       "95": [
+        0.0782,
+        0.3334
+       ],
+       "99.17": [
+        0.0563,
+        0.397
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "better",
+      "verdict99": "better"
+     },
+     "heldout": {
+      "n_points": 243,
+      "n_lake": 82,
+      "n_blocks": 62,
+      "ref_f1": 0.831,
+      "cand_f1": 0.9441,
+      "cand_f1_each": [
+       0.9441
+      ],
+      "diff": 0.1131,
+      "ci": {
+       "95": [
+        0.0413,
+        0.215
+       ],
+       "99.17": [
+        0.0212,
+        0.2668
+       ]
+      },
+      "n_boot_valid": 20000,
+      "verdict95": "better",
+      "verdict99": "better"
+     }
+    }
+   },
+   "paper16_f1_each": [
+    0.8772
+   ],
+   "gate_noninferior_vs_DLR_paper16": {
+    "ref": 0.8811,
+    "each_accepted": [
+     false
+    ],
+    "all_accepted": false
+   },
+   "larsenC21": [
+    0.5835
+   ],
+   "WIN_vs_all": false,
+   "win_rule": "Bonferroni 99.17% CI > 0 (6 pre-declared arms)",
+   "human_strict": [
+    {
+     "agree": 14,
+     "n": 15
+    }
+   ],
+   "human_lenient": [
+    {
+     "agree": 21,
+     "n": 24
+    }
+   ]
+  }
+ },
+ "references": {
+  "DLR_released": {
+   "paper_sites": 16,
+   "paper_f1": 0.8811,
+   "heldout_f1": 0.9412
+  },
+  "moussavi2020": {
+   "paper_sites": 13,
+   "paper_f1": 0.8501,
+   "heldout_f1": 0.975
+  },
+  "corr2022": {
+   "paper_sites": 13,
+   "paper_f1": 0.8213,
+   "heldout_f1": 0.9816
+  },
+  "stokes2019": {
+   "paper_sites": 13,
+   "paper_f1": 0.7789,
+   "heldout_f1": 0.9639
+  },
+  "ndwiice025": {
+   "paper_sites": 13,
+   "paper_f1": 0.6996,
+   "heldout_f1": 0.8844
+  },
+  "chudley2026": {
+   "paper_sites": 13,
+   "paper_f1": 0.727,
+   "heldout_f1": 0.831
+  }
+ },
+ "dlr_vs_public": {
+  "moussavi2020": {
+   "paper": {
+    "n_sites": 13,
+    "missing": [
+     "Enderby-1-1",
+     "Enderby-1-2",
+     "Enderby-1-3"
+    ],
+    "ref_f1": 0.8501,
+    "cand_f1": 0.9018,
+    "cand_f1_each": [
+     0.9018
+    ],
+    "diff": 0.0518,
+    "ci": {
+     "95": [
+      0.0265,
+      0.1579
+     ],
+     "99.17": [
+      0.0201,
+      0.2123
+     ]
+    },
+    "n_boot_valid": 20000,
+    "verdict95": "better",
+    "verdict99": "better"
+   },
+   "heldout": {
+    "n_points": 243,
+    "n_lake": 82,
+    "n_blocks": 62,
+    "ref_f1": 0.975,
+    "cand_f1": 0.9412,
+    "cand_f1_each": [
+     0.9412
+    ],
+    "diff": -0.0338,
+    "ci": {
+     "95": [
+      -0.1061,
+      0.0277
+     ],
+     "99.17": [
+      -0.1429,
+      0.0518
+     ]
+    },
+    "n_boot_valid": 20000,
+    "verdict95": "no detectable difference",
+    "verdict99": "no detectable difference"
+   }
+  },
+  "corr2022": {
+   "paper": {
+    "n_sites": 13,
+    "missing": [
+     "Enderby-1-1",
+     "Enderby-1-2",
+     "Enderby-1-3"
+    ],
+    "ref_f1": 0.8213,
+    "cand_f1": 0.9018,
+    "cand_f1_each": [
+     0.9018
+    ],
+    "diff": 0.0806,
+    "ci": {
+     "95": [
+      0.0427,
+      0.1589
+     ],
+     "99.17": [
+      0.0341,
+      0.2129
+     ]
+    },
+    "n_boot_valid": 20000,
+    "verdict95": "better",
+    "verdict99": "better"
+   },
+   "heldout": {
+    "n_points": 243,
+    "n_lake": 82,
+    "n_blocks": 62,
+    "ref_f1": 0.9816,
+    "cand_f1": 0.9412,
+    "cand_f1_each": [
+     0.9412
+    ],
+    "diff": -0.0404,
+    "ci": {
+     "95": [
+      -0.1081,
+      0.0039
+     ],
+     "99.17": [
+      -0.1429,
+      0.0149
+     ]
+    },
+    "n_boot_valid": 20000,
+    "verdict95": "no detectable difference",
+    "verdict99": "no detectable difference"
+   }
+  },
+  "stokes2019": {
+   "paper": {
+    "n_sites": 13,
+    "missing": [
+     "Enderby-1-1",
+     "Enderby-1-2",
+     "Enderby-1-3"
+    ],
+    "ref_f1": 0.7789,
+    "cand_f1": 0.9018,
+    "cand_f1_each": [
+     0.9018
+    ],
+    "diff": 0.1229,
+    "ci": {
+     "95": [
+      0.0392,
+      0.3236
+     ],
+     "99.17": [
+      0.0265,
+      0.4191
+     ]
+    },
+    "n_boot_valid": 20000,
+    "verdict95": "better",
+    "verdict99": "better"
+   },
+   "heldout": {
+    "n_points": 243,
+    "n_lake": 82,
+    "n_blocks": 62,
+    "ref_f1": 0.9639,
+    "cand_f1": 0.9412,
+    "cand_f1_each": [
+     0.9412
+    ],
+    "diff": -0.0227,
+    "ci": {
+     "95": [
+      -0.0808,
+      0.021
+     ],
+     "99.17": [
+      -0.1098,
+      0.0351
+     ]
+    },
+    "n_boot_valid": 20000,
+    "verdict95": "no detectable difference",
+    "verdict99": "no detectable difference"
+   }
+  },
+  "ndwiice025": {
+   "paper": {
+    "n_sites": 13,
+    "missing": [
+     "Enderby-1-1",
+     "Enderby-1-2",
+     "Enderby-1-3"
+    ],
+    "ref_f1": 0.6996,
+    "cand_f1": 0.9018,
+    "cand_f1_each": [
+     0.9018
+    ],
+    "diff": 0.2022,
+    "ci": {
+     "95": [
+      0.0917,
+      0.4382
+     ],
+     "99.17": [
+      0.0651,
+      0.5333
+     ]
+    },
+    "n_boot_valid": 20000,
+    "verdict95": "better",
+    "verdict99": "better"
+   },
+   "heldout": {
+    "n_points": 243,
+    "n_lake": 82,
+    "n_blocks": 62,
+    "ref_f1": 0.8844,
+    "cand_f1": 0.9412,
+    "cand_f1_each": [
+     0.9412
+    ],
+    "diff": 0.0568,
+    "ci": {
+     "95": [
+      -0.0101,
+      0.132
+     ],
+     "99.17": [
+      -0.0384,
+      0.1663
+     ]
+    },
+    "n_boot_valid": 20000,
+    "verdict95": "no detectable difference",
+    "verdict99": "no detectable difference"
+   }
+  },
+  "chudley2026": {
+   "paper": {
+    "n_sites": 13,
+    "missing": [
+     "Enderby-1-1",
+     "Enderby-1-2",
+     "Enderby-1-3"
+    ],
+    "ref_f1": 0.727,
+    "cand_f1": 0.9018,
+    "cand_f1_each": [
+     0.9018
+    ],
+    "diff": 0.1748,
+    "ci": {
+     "95": [
+      0.0759,
+      0.3493
+     ],
+     "99.17": [
+      0.0542,
+      0.4103
+     ]
+    },
+    "n_boot_valid": 20000,
+    "verdict95": "better",
+    "verdict99": "better"
+   },
+   "heldout": {
+    "n_points": 243,
+    "n_lake": 82,
+    "n_blocks": 62,
+    "ref_f1": 0.831,
+    "cand_f1": 0.9412,
+    "cand_f1_each": [
+     0.9412
+    ],
+    "diff": 0.1102,
+    "ci": {
+     "95": [
+      0.026,
+      0.2157
+     ],
+     "99.17": [
+      -0.0055,
+      0.2682
+     ]
+    },
+    "n_boot_valid": 20000,
+    "verdict95": "better",
+    "verdict99": "no detectable difference"
+   }
+  }
+ }
+}

@@ -1,0 +1,62 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below and also cite the DLR paper, weights and labels it builds on."
+title: "Lakes4Antarctica evaluation harness: paired evaluation of supraglacial-lake U-Nets on Sentinel-2"
+type: software
+authors:
+  - given-names: Cristian
+    family-names: Andrade
+    affiliation: "Last Horizon"
+version: "0.1.0"
+# date-released: set when a tagged release is made
+# doi: (none yet; to be added after a Zenodo deposit is approved by the owner)
+# repository-code: https://github.com/<org>/<repo>   (placeholder: the GitHub owner is not decided yet)
+license: MIT  # code; our data and figures are CC BY 4.0 (LICENSE-DATA). See LICENSING.md
+keywords:
+  - Antarctica
+  - supraglacial lakes
+  - Sentinel-2
+  - U-Net
+  - reproducibility
+abstract: >-
+  CPU-only evaluation harness that reproduces DLR's released Sentinel-2 U-Net for Antarctic supraglacial lakes and scores
+  candidate models against it with paired bootstrap confidence intervals. Unpublished and not peer reviewed; none of the
+  candidate models evaluated so far is significantly better than DLR's.
+references:
+  - type: article
+    title: "Advancing supraglacial lake mapping in Antarctica: A deep learning approach using Sentinel-2 imagery"
+    authors:
+      - family-names: Koehler
+        given-names: Jonas
+      - family-names: Baumhoer
+        given-names: Celia
+      - family-names: Wouters
+        given-names: Bert
+      - family-names: Lhermitte
+        given-names: Stef
+      - family-names: Dietz
+        given-names: Andreas
+    journal: "Environmental Data Science"
+    year: 2026
+    doi: "10.1017/eds.2026.10065"
+  - type: software
+    title: "The PolarLakes Workflow: A Reproducible Framework for Multi-Sensor Supraglacial Lake Detection and Dataset Generation Using U-Net on Sentinel-1 and Sentinel-2 Data"
+    authors:
+      - family-names: Baumhoer
+        given-names: Celia
+      - family-names: Köhler
+        given-names: Jonas
+      - family-names: Dirscherl
+        given-names: Mariel
+    version: "1.0.0"
+    year: 2025
+    doi: "10.5281/zenodo.17467230"
+  - type: dataset
+    title: "Training, testing and intercomparison data for the segmentation of supraglacial lakes in Antarctica"
+    authors:
+      - family-names: Baumhoer
+        given-names: Celia
+      - family-names: Koehler
+        given-names: Jonas
+    version: "1.0.0"
+    year: 2025
+    doi: "10.5281/zenodo.15723722"

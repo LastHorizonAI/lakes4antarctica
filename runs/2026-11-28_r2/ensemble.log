@@ -1,0 +1,25 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1795918499.913191   67339 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1795918499.957297   67339 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1795918500.277882   67339 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1795918500.278032   67339 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1795918500.278037   67339 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1795918500.278042   67339 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+Enderby-1-1 46
+Enderby-1-2 96
+Enderby-1-3 98
+GeorgeVI-7-1 20
+Hull-1-1 41
+Hull-1-2 50
+LarsenC-1-1 45
+LarsenC-1-2 61
+LarsenC-2-1 26
+Moscow-1-1 30
+Moscow-1-2 35
+Nivlisen-1-1 48
+Nivlisen-1-2 45
+Roi-1-1 78
+Roi-1-2 87
+Roi-1-3 53
+Abbott-1-1 66
+ensemble done

@@ -1,0 +1,73 @@
+{
+ "points": {
+  "train": {
+   "ai+consensus": 206,
+   "consensus_from_unsure": 13,
+   "unsure_no_consensus": 116,
+   "ai": 108,
+   "human_strict": 1,
+   "ai->slush": 5,
+   "consensus_from_unsure->slush": 2
+  },
+  "val": {
+   "ai": 25,
+   "ai+consensus": 38,
+   "unsure_no_consensus": 22,
+   "consensus_from_unsure": 1
+  },
+  "heldout": {
+   "heldout_untouched": 349
+  }
+ },
+ "pixels": {
+  "not": 98258011,
+  "lake": 6732256,
+  "slush": 906044,
+  "ignore": 17828489
+ },
+ "by_aoi": {
+  "Nivlisen": {
+   "not": 39621684,
+   "lake": 3322412,
+   "slush": 599219,
+   "ignore": 9679085
+  },
+  "Riiser": {
+   "not": 29122071,
+   "lake": 14084,
+   "slush": 23005,
+   "ignore": 1484040
+  },
+  "Baudouin-W": {
+   "not": 15372442,
+   "lake": 562249,
+   "slush": 54027,
+   "ignore": 1521682
+  },
+  "Baudouin-E": {
+   "not": 14141814,
+   "lake": 2833511,
+   "slush": 229793,
+   "ignore": 5143682
+  }
+ },
+ "point_labels": {
+  "train": {
+   "N": 236,
+   "L": 92,
+   "-": 116,
+   "S": 7
+  },
+  "val": {
+   "L": 11,
+   "N": 53,
+   "-": 22
+  }
+ },
+ "by_aoi_slush_points": {
+  "Nivlisen": 3,
+  "Riiser": 2,
+  "Baudouin-W": 1,
+  "Baudouin-E": 1
+ }
+}

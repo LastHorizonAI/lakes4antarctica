@@ -1,0 +1,110 @@
+{
+ "2023-12-29.json": {
+  "bytes": 2279,
+  "sha256": "ced58a5e12d6c4a9b207c254cc41defc46640ed593f016825a66b683f175a6ca"
+ },
+ "2023-12-29_cloudscl.tif": {
+  "bytes": 129072,
+  "sha256": "b56351b10528510da6281d3dbfa074738ae8bd7b9138ca99a12e5695ee2be7f6"
+ },
+ "2023-12-29_lakes090.tif": {
+  "bytes": 122116,
+  "sha256": "64982814129f5bb58476f929b2b9fa21985ea158a14a03240716962a477e14fa"
+ },
+ "2023-12-29_prob.tif": {
+  "bytes": 645055,
+  "sha256": "09a81437855c2425db6dfdc4a8477776e60c03deba6cc873a36a084482921d3d"
+ },
+ "2023-12-29_quicklook.png": {
+  "bytes": 401579,
+  "sha256": "e89dcbabf770f52a015f7aa9bf88fc1331d1e19c367d78e2e9d0e03819d310af"
+ },
+ "2023-12-29_scl.tif": {
+  "bytes": 125933,
+  "sha256": "42811cd2d9bca40427f69632b8ed4e22ce170dcd6718d9cc3f87768dd4e960ce"
+ },
+ "2024-01-12.json": {
+  "bytes": 3145,
+  "sha256": "500fcaac52e5ff3f4553ed5d743651d3555c13031db985843ed94b6baf29f336"
+ },
+ "2024-01-12_cloudscl.tif": {
+  "bytes": 152223,
+  "sha256": "c3f9a3a7e49862cc9714a25a090c528c8d51ff6b7d208f3933d21c23cd70214f"
+ },
+ "2024-01-12_lakes090.tif": {
+  "bytes": 138016,
+  "sha256": "ee40e34838983183d9ef67fd17c72dccb500b5fbd9748ca5fd659ca17c7e323e"
+ },
+ "2024-01-12_prob.tif": {
+  "bytes": 1043276,
+  "sha256": "bcd71522985bd9d6dda8ca8759bf6f9ab6e46b228fca1318981d4df50be7832f"
+ },
+ "2024-01-12_quicklook.png": {
+  "bytes": 663151,
+  "sha256": "f99d08fc5ce608d539603a6bd55cda341be8b9669f5772c425a79b9c1de920a2"
+ },
+ "2024-01-12_scl.tif": {
+  "bytes": 155406,
+  "sha256": "071ab1d704413d4b899dc1e592f118587694953367a9fcf35b9498134ff037e4"
+ },
+ "2024-01-22.json": {
+  "bytes": 3146,
+  "sha256": "ae8134020b330506e769ad82bad779dd5a823f2d3c4b284e5f8c8ef90d4841cb"
+ },
+ "2024-01-22_cloudscl.tif": {
+  "bytes": 161514,
+  "sha256": "43fc82f65a5ae5b1357ad5cdf0b1bd7bc800558ee961b57b8f5906bcc3461dd5"
+ },
+ "2024-01-22_lakes090.tif": {
+  "bytes": 160034,
+  "sha256": "01aaa3ea4ad0dca9f2c0a130b9a79b2e05fea86b599b72ee29087f7353f9562d"
+ },
+ "2024-01-22_prob.tif": {
+  "bytes": 1582351,
+  "sha256": "455f31f4e3e93ee3bf40bdf52004455c5f08a573bff1613ed259dc25988fecc2"
+ },
+ "2024-01-22_quicklook.png": {
+  "bytes": 737695,
+  "sha256": "471281f7320990e38469ddbb9a9b5dafd6586cc9d64112e8d3a3007d3348b9f4"
+ },
+ "2024-01-22_scl.tif": {
+  "bytes": 168133,
+  "sha256": "0da4d90b644aba8efe17cc22bd9e80aca8254c215f1c91350ce4bfd35b859d1a"
+ },
+ "2024-02-27.json": {
+  "bytes": 2795,
+  "sha256": "7f5212cfcea950d793c00fc227d05fda7714760a8be85da71a41e4dae161f3d6"
+ },
+ "2024-02-27_cloudscl.tif": {
+  "bytes": 269553,
+  "sha256": "c96e53e71dde76a4b90f46bf63102d04ed61318991d4bafd411f667b2ae03f11"
+ },
+ "2024-02-27_lakes090.tif": {
+  "bytes": 156678,
+  "sha256": "e2866d717e73f139f156c1a5e1ab189ef2973e79f5b6c1a9c70927997aed0a3f"
+ },
+ "2024-02-27_prob.tif": {
+  "bytes": 1479529,
+  "sha256": "c49e0306b7fde8b0dee47f91d26c829b089185acec8432b7b59ed178c90054eb"
+ },
+ "2024-02-27_quicklook.png": {
+  "bytes": 523281,
+  "sha256": "a3af3ad872f6959507f49bdc5921df8607efeb8a74f7f2bccf38243987611e2c"
+ },
+ "2024-02-27_scl.tif": {
+  "bytes": 145706,
+  "sha256": "be059a6e1458323d7fcd8577235e2716322cb5f70e9104c55be8f676a3520694"
+ },
+ "polarlakes_comparison.json": {
+  "bytes": 1497,
+  "sha256": "8a346da74c85c7db1d335822d79eca5ce275083486ff8e38a5b6bc743b7b1085"
+ },
+ "season.json": {
+  "bytes": 766,
+  "sha256": "fa413b2120b24fb5e2bb7cf2873ab223378b83a3652cdd58cb531ea72fdac4cb"
+ },
+ "season_max_lakes090.tif": {
+  "bytes": 188859,
+  "sha256": "1b9db8d5bb64cab6b000a24eaf581cee6703a4dfcf0a06401ef070e3d54d311f"
+ }
+}

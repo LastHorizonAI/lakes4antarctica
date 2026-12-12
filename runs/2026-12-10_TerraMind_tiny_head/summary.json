@@ -1,0 +1,1026 @@
+{
+ "name": "TerraMind_tiny_head",
+ "run": "runs/2026-12-10_TerraMind_tiny_head",
+ "declared": "Lakes round-3 shared evaluation harness (spec: ../lakes-r3-eval-harness-design.md, incl. reviewer A decisions Dec 6).\n\nPRE-DECLARED (written 2026-12-09 before any candidate was scored with this harness; do not change after seeing results):\n  Metric      : pixel F1 at p > 0.9 with the ocean/coastline mask (masks.ocean_buffer), confusion counts POOLED over sites;\n                IoU from the same pooled counts. F1 at 0.5/0.7/0.8/0.95/0.99 is reported for information only.\n  Sets        : paper16  = DLR's 16 test sites (run_testset.PAPER_SITES). Headline. LarsenC-2-1 is scored but reported apart.\n                heldout  = labels/labelset_v4.csv split=='heldout', ai_label in {L,N}, shelves Nivlisen + Baudouin-W/E\n                           (frozen 5 km blocks of labels/split_v1.json). AI labels, NOT human ground truth.\n                unseen   = every Riiser-Larsen point of labelset_v4 (train/val/heldout), ai_label in {L,N}: whole-shelf\n                           leave-out (reviewer A, Dec 6). No paper16 site is on Riiser, so nothing is double-counted.\n                trusted  = labels/trusted_v2/points.csv label_noPL in {L,N} (headline variant of its RULES.md); \"not ground\n                           truth, saturated\". Only points whose crop can be rebuilt locally are scored (see summary).\n                Point sets are scored on the centre pixel of a 480x480 crop (p > 0.9; public rule baselines at their own 0/1).\n  Comparison  : paired bootstrap of (arm - reference) F1. paper16: resample sites; point sets: resample 5 km blocks.\n                20,000 resamples, seed 0. 95% percentile CI; Bonferroni 99.17% CI (= 1 - 0.05/6) reported too and used\n                for the win rule when --n-arms > 1. Multi-seed arms: arm F1 = mean over seeds, CI of the mean difference.\n  References  : DLR released (model_I090_4L_V29_11_E50.25-0.06.h5, Zenodo 17467230) and every public baseline with saved\n                outputs (runs/2026-11-28_r2/baselines: moussavi2020, corr2022, stokes2019, ndwiice025, chudley2026; they lack\n                Enderby x3, so pairs with them use their 13 paper sites).\n  Drift guard : DLR released must reproduce paper16 F1 0.8811 within 0.0005 or the run ABORTS (exit 3).\n  Frozen guard: sha256 of labels/split_v1.json (+ its .sha256), labels/trusted_v*/, the DLR test masks + xlsx and the DLR\n                weights must match labels/frozen_v1.sha256 or the run ABORTS (exit 2).\n  Gate        : non-inferior = EVERY seed's paper16 F1 >= DLR released paper16 F1.\n                WIN = gate AND (arm - ref) CI lower bound > 0 against DLR and EVERY public baseline on paper16 AND on\n                heldout AND on unseen. TTA is an inference trick and is always its own arm (never mixed into a fine-tune).",
+ "sets": {
+  "paper16": {
+   "f1": 0.8058,
+   "iou": 0.6748,
+   "seeds": [
+    {
+     "n_sites": 16,
+     "missing": [],
+     "f1": 0.7988063441519231,
+     "iou": 0.6650104587739794,
+     "precision": 0.9384546712968252,
+     "recall": 0.6953357389919463,
+     "tp": 353209,
+     "fp": 23164,
+     "fn": 154760,
+     "f1_other_thresholds_info": {
+      "0.5": 0.8081,
+      "0.7": 0.811,
+      "0.8": 0.809,
+      "0.9": 0.7988,
+      "0.95": 0.7823,
+      "0.99": 0.7151
+     },
+     "f1_090_no_ocean_mask_info": 0.7988,
+     "per_site_f1": {
+      "Abbott-1-1": 0.213,
+      "Enderby-1-1": 0.5008,
+      "Enderby-1-2": 0.3525,
+      "Enderby-1-3": 0.4318,
+      "GeorgeVI-7-1": 0.46,
+      "Hull-1-1": 0.0,
+      "Hull-1-2": 0.0835,
+      "LarsenC-1-1": 0.4152,
+      "LarsenC-1-2": 0.0994,
+      "Moscow-1-1": 0.6891,
+      "Moscow-1-2": 0.4997,
+      "Nivlisen-1-1": 0.8949,
+      "Nivlisen-1-2": 0.7648,
+      "Roi-1-1": 0.4679,
+      "Roi-1-2": 0.815,
+      "Roi-1-3": 0.9701
+     },
+     "larsenC21_f1_info": 0.5897
+    },
+    {
+     "n_sites": 16,
+     "missing": [],
+     "f1": 0.8121594020064709,
+     "iou": 0.6837276006379562,
+     "precision": 0.892332897233714,
+     "recall": 0.7452049239225228,
+     "tp": 378541,
+     "fp": 45674,
+     "fn": 129428,
+     "f1_other_thresholds_info": {
+      "0.5": 0.7785,
+      "0.7": 0.8073,
+      "0.8": 0.8135,
+      "0.9": 0.8122,
+      "0.95": 0.8029,
+      "0.99": 0.7551
+     },
+     "f1_090_no_ocean_mask_info": 0.8122,
+     "per_site_f1": {
+      "Abbott-1-1": 0.3684,
+      "Enderby-1-1": 0.5742,
+      "Enderby-1-2": 0.4214,
+      "Enderby-1-3": 0.5193,
+      "GeorgeVI-7-1": 0.5924,
+      "Hull-1-1": 0.0731,
+      "Hull-1-2": 0.205,
+      "LarsenC-1-1": 0.4701,
+      "LarsenC-1-2": 0.1533,
+      "Moscow-1-1": 0.75,
+      "Moscow-1-2": 0.5755,
+      "Nivlisen-1-1": 0.9097,
+      "Nivlisen-1-2": 0.8023,
+      "Roi-1-1": 0.5245,
+      "Roi-1-2": 0.7878,
+      "Roi-1-3": 0.9733
+     },
+     "larsenC21_f1_info": 0.5822
+    },
+    {
+     "n_sites": 16,
+     "missing": [],
+     "f1": 0.8065150689267127,
+     "iou": 0.6757647691466224,
+     "precision": 0.9128371100270409,
+     "recall": 0.7223767592116842,
+     "tp": 366945,
+     "fp": 35038,
+     "fn": 141024,
+     "f1_other_thresholds_info": {
+      "0.5": 0.8114,
+      "0.7": 0.8171,
+      "0.8": 0.8152,
+      "0.9": 0.8065,
+      "0.95": 0.7924,
+      "0.99": 0.7407
+     },
+     "f1_090_no_ocean_mask_info": 0.8065,
+     "per_site_f1": {
+      "Abbott-1-1": 0.3266,
+      "Enderby-1-1": 0.5536,
+      "Enderby-1-2": 0.3954,
+      "Enderby-1-3": 0.4999,
+      "GeorgeVI-7-1": 0.5343,
+      "Hull-1-1": 0.0006,
+      "Hull-1-2": 0.1398,
+      "LarsenC-1-1": 0.4599,
+      "LarsenC-1-2": 0.171,
+      "Moscow-1-1": 0.7203,
+      "Moscow-1-2": 0.5548,
+      "Nivlisen-1-1": 0.8925,
+      "Nivlisen-1-2": 0.7899,
+      "Roi-1-1": 0.507,
+      "Roi-1-2": 0.8122,
+      "Roi-1-3": 0.9681
+     },
+     "larsenC21_f1_info": 0.6429
+    }
+   ]
+  },
+  "heldout": {
+   "f1": 0.8565,
+   "iou": 0.7521,
+   "seeds": [
+    {
+     "n_points": 204,
+     "n_points_in_set": 204,
+     "n_lake": 78,
+     "n_blocks": 48,
+     "f1": 0.8,
+     "iou": 0.6666666666666666,
+     "precision": 1.0,
+     "recall": 0.6666666666666666,
+     "tp": 52,
+     "fp": 0,
+     "fn": 26
+    },
+    {
+     "n_points": 204,
+     "n_points_in_set": 204,
+     "n_lake": 78,
+     "n_blocks": 48,
+     "f1": 0.9166666666666666,
+     "iou": 0.8461538461538461,
+     "precision": 1.0,
+     "recall": 0.8461538461538461,
+     "tp": 66,
+     "fp": 0,
+     "fn": 12
+    },
+    {
+     "n_points": 204,
+     "n_points_in_set": 204,
+     "n_lake": 78,
+     "n_blocks": 48,
+     "f1": 0.8529411764705882,
+     "iou": 0.7435897435897436,
+     "precision": 1.0,
+     "recall": 0.7435897435897436,
+     "tp": 58,
+     "fp": 0,
+     "fn": 20
+    }
+   ],
+   "labels": "AI labels (not human ground truth)"
+  },
+  "unseen": {
+   "f1": 0.1046,
+   "iou": 0.0556,
+   "seeds": [
+    {
+     "n_points": 148,
+     "n_points_in_set": 148,
+     "n_lake": 24,
+     "n_blocks": 42,
+     "f1": 0.08,
+     "iou": 0.041666666666666664,
+     "precision": 1.0,
+     "recall": 0.041666666666666664,
+     "tp": 1,
+     "fp": 0,
+     "fn": 23
+    },
+    {
+     "n_points": 148,
+     "n_points_in_set": 148,
+     "n_lake": 24,
+     "n_blocks": 42,
+     "f1": 0.08,
+     "iou": 0.041666666666666664,
+     "precision": 1.0,
+     "recall": 0.041666666666666664,
+     "tp": 1,
+     "fp": 0,
+     "fn": 23
+    },
+    {
+     "n_points": 148,
+     "n_points_in_set": 148,
+     "n_lake": 24,
+     "n_blocks": 42,
+     "f1": 0.15384615384615385,
+     "iou": 0.08333333333333333,
+     "precision": 1.0,
+     "recall": 0.08333333333333333,
+     "tp": 2,
+     "fp": 0,
+     "fn": 22
+    }
+   ],
+   "labels": "AI labels (not human ground truth)"
+  },
+  "trusted": {
+   "f1": 0.8837,
+   "iou": 0.7937,
+   "seeds": [
+    {
+     "n_points": 113,
+     "n_points_in_set": 227,
+     "n_lake": 20,
+     "n_blocks": 36,
+     "f1": 0.8333333333333334,
+     "iou": 0.7142857142857143,
+     "precision": 0.9375,
+     "recall": 0.75,
+     "tp": 15,
+     "fp": 1,
+     "fn": 5
+    },
+    {
+     "n_points": 113,
+     "n_points_in_set": 227,
+     "n_lake": 20,
+     "n_blocks": 36,
+     "f1": 0.9230769230769231,
+     "iou": 0.8571428571428571,
+     "precision": 0.9473684210526315,
+     "recall": 0.9,
+     "tp": 18,
+     "fp": 1,
+     "fn": 2
+    },
+    {
+     "n_points": 113,
+     "n_points_in_set": 227,
+     "n_lake": 20,
+     "n_blocks": 36,
+     "f1": 0.8947368421052632,
+     "iou": 0.8095238095238095,
+     "precision": 0.9444444444444444,
+     "recall": 0.85,
+     "tp": 17,
+     "fp": 1,
+     "fn": 3
+    }
+   ],
+   "labels": "trusted v2 label_noPL (multi-source votes, not ground truth, saturated)",
+   "LIMIT": "scored on 113 of 227 labelled points: the others have no locally rebuildable crop (trusted-v2 'v2new' candidates: coordinates only in the Drive archive lakes-runs-c, deliberately not restored)"
+  }
+ },
+ "reference_run": "runs/2026-12-09_DLR_released",
+ "reference_check": {
+  "expected": 0.8811,
+  "got": 0.8811,
+  "max_drift": 0.0005,
+  "ok": true
+ },
+ "vs": {
+  "DLR_released": {
+   "paper16": {
+    "n_units": 16,
+    "unit": "site",
+    "missing": [],
+    "ref_f1": 0.8811,
+    "cand_f1": 0.8058,
+    "cand_f1_each": [
+     0.7988,
+     0.8122,
+     0.8065
+    ],
+    "diff": -0.0753,
+    "ci": {
+     "95": [
+      -0.2061,
+      -0.0365
+     ],
+     "99.17": [
+      -0.2685,
+      -0.0266
+     ]
+    },
+    "verdict95": "worse",
+    "verdict99": "worse"
+   },
+   "heldout": {
+    "n_units": 48,
+    "unit": "5km block",
+    "n_points": 204,
+    "n_lake": 78,
+    "ref_f1": 0.962,
+    "cand_f1": 0.8565,
+    "cand_f1_each": [
+     0.8,
+     0.9167,
+     0.8529
+    ],
+    "diff": -0.1055,
+    "ci": {
+     "95": [
+      -0.1734,
+      -0.0353
+     ],
+     "99.17": [
+      -0.1982,
+      -0.0095
+     ]
+    },
+    "n_boot_valid": 20000,
+    "verdict95": "worse",
+    "verdict99": "worse"
+   },
+   "unseen": {
+    "n_units": 42,
+    "unit": "5km block",
+    "n_points": 148,
+    "n_lake": 24,
+    "ref_f1": 0.4082,
+    "cand_f1": 0.1046,
+    "cand_f1_each": [
+     0.08,
+     0.08,
+     0.1538
+    ],
+    "diff": -0.3035,
+    "ci": {
+     "95": [
+      -0.464,
+      0.0
+     ],
+     "99.17": [
+      -0.5273,
+      0.1333
+     ]
+    },
+    "n_boot_valid": 19691,
+    "verdict95": "no detectable difference",
+    "verdict99": "no detectable difference"
+   },
+   "trusted": {
+    "n_units": 36,
+    "unit": "5km block",
+    "n_points": 113,
+    "n_lake": 20,
+    "ref_f1": 0.9302,
+    "cand_f1": 0.8837,
+    "cand_f1_each": [
+     0.8333,
+     0.9231,
+     0.8947
+    ],
+    "diff": -0.0465,
+    "ci": {
+     "95": [
+      -0.1227,
+      0.0501
+     ],
+     "99.17": [
+      -0.1499,
+      0.1109
+     ]
+    },
+    "n_boot_valid": 20000,
+    "verdict95": "no detectable difference",
+    "verdict99": "no detectable difference"
+   }
+  },
+  "moussavi2020": {
+   "paper16": {
+    "n_units": 13,
+    "unit": "site",
+    "missing": [
+     "Enderby-1-1",
+     "Enderby-1-2",
+     "Enderby-1-3"
+    ],
+    "ref_f1": 0.8501,
+    "cand_f1": 0.8328,
+    "cand_f1_each": [
+     0.8284,
+     0.8375,
+     0.8325
+    ],
+    "diff": -0.0172,
+    "ci": {
+     "95": [
+      -0.0623,
+      0.0119
+     ],
+     "99.17": [
+      -0.1074,
+      0.0291
+     ]
+    },
+    "verdict95": "no detectable difference",
+    "verdict99": "no detectable difference"
+   },
+   "heldout": {
+    "n_units": 48,
+    "unit": "5km block",
+    "n_points": 204,
+    "n_lake": 78,
+    "ref_f1": 0.9935,
+    "cand_f1": 0.8565,
+    "cand_f1_each": [
+     0.8,
+     0.9167,
+     0.8529
+    ],
+    "diff": -0.137,
+    "ci": {
+     "95": [
+      -0.2082,
+      -0.0721
+     ],
+     "99.17": [
+      -0.2388,
+      -0.0537
+     ]
+    },
+    "n_boot_valid": 20000,
+    "verdict95": "worse",
+    "verdict99": "worse"
+   },
+   "unseen": {
+    "n_units": 42,
+    "unit": "5km block",
+    "n_points": 148,
+    "n_lake": 24,
+    "ref_f1": 0.08,
+    "cand_f1": 0.1046,
+    "cand_f1_each": [
+     0.08,
+     0.08,
+     0.1538
+    ],
+    "diff": 0.0246,
+    "ci": {
+     "95": [
+      0.0,
+      0.0392
+     ],
+     "99.17": [
+      0.0,
+      0.0392
+     ]
+    },
+    "n_boot_valid": 19691,
+    "verdict95": "no detectable difference",
+    "verdict99": "no detectable difference"
+   },
+   "trusted": {
+    "n_units": 36,
+    "unit": "5km block",
+    "n_points": 113,
+    "n_lake": 20,
+    "ref_f1": 1.0,
+    "cand_f1": 0.8837,
+    "cand_f1_each": [
+     0.8333,
+     0.9231,
+     0.8947
+    ],
+    "diff": -0.1163,
+    "ci": {
+     "95": [
+      -0.2189,
+      -0.0374
+     ],
+     "99.17": [
+      -0.2778,
+      0.0
+     ]
+    },
+    "n_boot_valid": 20000,
+    "verdict95": "worse",
+    "verdict99": "no detectable difference"
+   }
+  },
+  "corr2022": {
+   "paper16": {
+    "n_units": 13,
+    "unit": "site",
+    "missing": [
+     "Enderby-1-1",
+     "Enderby-1-2",
+     "Enderby-1-3"
+    ],
+    "ref_f1": 0.8213,
+    "cand_f1": 0.8328,
+    "cand_f1_each": [
+     0.8284,
+     0.8375,
+     0.8325
+    ],
+    "diff": 0.0116,
+    "ci": {
+     "95": [
+      -0.0671,
+      0.0621
+     ],
+     "99.17": [
+      -0.1355,
+      0.0865
+     ]
+    },
+    "verdict95": "no detectable difference",
+    "verdict99": "no detectable difference"
+   },
+   "heldout": {
+    "n_units": 48,
+    "unit": "5km block",
+    "n_points": 204,
+    "n_lake": 78,
+    "ref_f1": 0.9872,
+    "cand_f1": 0.8565,
+    "cand_f1_each": [
+     0.8,
+     0.9167,
+     0.8529
+    ],
+    "diff": -0.1306,
+    "ci": {
+     "95": [
+      -0.1973,
+      -0.0706
+     ],
+     "99.17": [
+      -0.2258,
+      -0.0532
+     ]
+    },
+    "n_boot_valid": 20000,
+    "verdict95": "worse",
+    "verdict99": "worse"
+   },
+   "unseen": {
+    "n_units": 42,
+    "unit": "5km block",
+    "n_points": 148,
+    "n_lake": 24,
+    "ref_f1": 0.8837,
+    "cand_f1": 0.1046,
+    "cand_f1_each": [
+     0.08,
+     0.08,
+     0.1538
+    ],
+    "diff": -0.7791,
+    "ci": {
+     "95": [
+      -1.0,
+      -0.4571
+     ],
+     "99.17": [
+      -1.0,
+      -0.4571
+     ]
+    },
+    "n_boot_valid": 19691,
+    "verdict95": "worse",
+    "verdict99": "worse"
+   },
+   "trusted": {
+    "n_units": 36,
+    "unit": "5km block",
+    "n_points": 113,
+    "n_lake": 20,
+    "ref_f1": 1.0,
+    "cand_f1": 0.8837,
+    "cand_f1_each": [
+     0.8333,
+     0.9231,
+     0.8947
+    ],
+    "diff": -0.1163,
+    "ci": {
+     "95": [
+      -0.2189,
+      -0.0374
+     ],
+     "99.17": [
+      -0.2778,
+      0.0
+     ]
+    },
+    "n_boot_valid": 20000,
+    "verdict95": "worse",
+    "verdict99": "no detectable difference"
+   }
+  },
+  "stokes2019": {
+   "paper16": {
+    "n_units": 13,
+    "unit": "site",
+    "missing": [
+     "Enderby-1-1",
+     "Enderby-1-2",
+     "Enderby-1-3"
+    ],
+    "ref_f1": 0.7789,
+    "cand_f1": 0.8328,
+    "cand_f1_each": [
+     0.8284,
+     0.8375,
+     0.8325
+    ],
+    "diff": 0.0539,
+    "ci": {
+     "95": [
+      -0.041,
+      0.2064
+     ],
+     "99.17": [
+      -0.0734,
+      0.2752
+     ]
+    },
+    "verdict95": "no detectable difference",
+    "verdict99": "no detectable difference"
+   },
+   "heldout": {
+    "n_units": 48,
+    "unit": "5km block",
+    "n_points": 204,
+    "n_lake": 78,
+    "ref_f1": 0.9686,
+    "cand_f1": 0.8565,
+    "cand_f1_each": [
+     0.8,
+     0.9167,
+     0.8529
+    ],
+    "diff": -0.112,
+    "ci": {
+     "95": [
+      -0.1823,
+      -0.039
+     ],
+     "99.17": [
+      -0.2075,
+      -0.0123
+     ]
+    },
+    "n_boot_valid": 20000,
+    "verdict95": "worse",
+    "verdict99": "worse"
+   },
+   "unseen": {
+    "n_units": 42,
+    "unit": "5km block",
+    "n_points": 148,
+    "n_lake": 24,
+    "ref_f1": 0.8293,
+    "cand_f1": 0.1046,
+    "cand_f1_each": [
+     0.08,
+     0.08,
+     0.1538
+    ],
+    "diff": -0.7247,
+    "ci": {
+     "95": [
+      -1.0,
+      -0.4571
+     ],
+     "99.17": [
+      -1.0,
+      -0.4571
+     ]
+    },
+    "n_boot_valid": 19691,
+    "verdict95": "worse",
+    "verdict99": "worse"
+   },
+   "trusted": {
+    "n_units": 36,
+    "unit": "5km block",
+    "n_points": 113,
+    "n_lake": 20,
+    "ref_f1": 0.9302,
+    "cand_f1": 0.8837,
+    "cand_f1_each": [
+     0.8333,
+     0.9231,
+     0.8947
+    ],
+    "diff": -0.0465,
+    "ci": {
+     "95": [
+      -0.1668,
+      0.1086
+     ],
+     "99.17": [
+      -0.2222,
+      0.2059
+     ]
+    },
+    "n_boot_valid": 20000,
+    "verdict95": "no detectable difference",
+    "verdict99": "no detectable difference"
+   }
+  },
+  "ndwiice025": {
+   "paper16": {
+    "n_units": 13,
+    "unit": "site",
+    "missing": [
+     "Enderby-1-1",
+     "Enderby-1-2",
+     "Enderby-1-3"
+    ],
+    "ref_f1": 0.6996,
+    "cand_f1": 0.8328,
+    "cand_f1_each": [
+     0.8284,
+     0.8375,
+     0.8325
+    ],
+    "diff": 0.1332,
+    "ci": {
+     "95": [
+      0.035,
+      0.2956
+     ],
+     "99.17": [
+      0.0137,
+      0.3561
+     ]
+    },
+    "verdict95": "better",
+    "verdict99": "better"
+   },
+   "heldout": {
+    "n_units": 48,
+    "unit": "5km block",
+    "n_points": 204,
+    "n_lake": 78,
+    "ref_f1": 0.8936,
+    "cand_f1": 0.8565,
+    "cand_f1_each": [
+     0.8,
+     0.9167,
+     0.8529
+    ],
+    "diff": -0.0371,
+    "ci": {
+     "95": [
+      -0.1151,
+      0.0599
+     ],
+     "99.17": [
+      -0.1404,
+      0.1001
+     ]
+    },
+    "n_boot_valid": 20000,
+    "verdict95": "no detectable difference",
+    "verdict99": "no detectable difference"
+   },
+   "unseen": {
+    "n_units": 42,
+    "unit": "5km block",
+    "n_points": 148,
+    "n_lake": 24,
+    "ref_f1": 0.7368,
+    "cand_f1": 0.1046,
+    "cand_f1_each": [
+     0.08,
+     0.08,
+     0.1538
+    ],
+    "diff": -0.6322,
+    "ci": {
+     "95": [
+      -1.0,
+      -0.2667
+     ],
+     "99.17": [
+      -1.0,
+      -0.2667
+     ]
+    },
+    "n_boot_valid": 19691,
+    "verdict95": "worse",
+    "verdict99": "worse"
+   },
+   "trusted": {
+    "n_units": 36,
+    "unit": "5km block",
+    "n_points": 113,
+    "n_lake": 20,
+    "ref_f1": 0.9744,
+    "cand_f1": 0.8837,
+    "cand_f1_each": [
+     0.8333,
+     0.9231,
+     0.8947
+    ],
+    "diff": -0.0906,
+    "ci": {
+     "95": [
+      -0.2013,
+      0.0122
+     ],
+     "99.17": [
+      -0.2676,
+      0.062
+     ]
+    },
+    "n_boot_valid": 20000,
+    "verdict95": "no detectable difference",
+    "verdict99": "no detectable difference"
+   }
+  },
+  "chudley2026": {
+   "paper16": {
+    "n_units": 13,
+    "unit": "site",
+    "missing": [
+     "Enderby-1-1",
+     "Enderby-1-2",
+     "Enderby-1-3"
+    ],
+    "ref_f1": 0.727,
+    "cand_f1": 0.8328,
+    "cand_f1_each": [
+     0.8284,
+     0.8375,
+     0.8325
+    ],
+    "diff": 0.1058,
+    "ci": {
+     "95": [
+      0.0119,
+      0.2249
+     ],
+     "99.17": [
+      -0.015,
+      0.274
+     ]
+    },
+    "verdict95": "better",
+    "verdict99": "no detectable difference"
+   },
+   "heldout": {
+    "n_units": 48,
+    "unit": "5km block",
+    "n_points": 204,
+    "n_lake": 78,
+    "ref_f1": 0.8382,
+    "cand_f1": 0.8565,
+    "cand_f1_each": [
+     0.8,
+     0.9167,
+     0.8529
+    ],
+    "diff": 0.0183,
+    "ci": {
+     "95": [
+      -0.0611,
+      0.136
+     ],
+     "99.17": [
+      -0.0856,
+      0.1956
+     ]
+    },
+    "n_boot_valid": 20000,
+    "verdict95": "no detectable difference",
+    "verdict99": "no detectable difference"
+   },
+   "unseen": {
+    "n_units": 42,
+    "unit": "5km block",
+    "n_points": 148,
+    "n_lake": 24,
+    "ref_f1": 0.5882,
+    "cand_f1": 0.1046,
+    "cand_f1_each": [
+     0.08,
+     0.08,
+     0.1538
+    ],
+    "diff": -0.4836,
+    "ci": {
+     "95": [
+      -0.6275,
+      0.0
+     ],
+     "99.17": [
+      -0.6275,
+      0.0
+     ]
+    },
+    "n_boot_valid": 19691,
+    "verdict95": "no detectable difference",
+    "verdict99": "no detectable difference"
+   },
+   "trusted": {
+    "n_units": 36,
+    "unit": "5km block",
+    "n_points": 113,
+    "n_lake": 20,
+    "ref_f1": 0.8947,
+    "cand_f1": 0.8837,
+    "cand_f1_each": [
+     0.8333,
+     0.9231,
+     0.8947
+    ],
+    "diff": -0.011,
+    "ci": {
+     "95": [
+      -0.135,
+      0.1626
+     ],
+     "99.17": [
+      -0.1965,
+      0.2857
+     ]
+    },
+    "n_boot_valid": 20000,
+    "verdict95": "no detectable difference",
+    "verdict99": "no detectable difference"
+   }
+  }
+ },
+ "gate": {
+  "rule": "non-inferior: every seed paper16 F1 >= DLR released; WIN: CI>0 vs DLR and every public baseline on paper16 AND heldout AND unseen",
+  "ci_level_for_win": "95%",
+  "n_arms": 1,
+  "dlr_paper16_f1": 0.8811,
+  "seeds": [
+   {
+    "seed": 0,
+    "f1": 0.7988063441519231,
+    "noninferior": false
+   },
+   {
+    "seed": 1,
+    "f1": 0.8121594020064709,
+    "noninferior": false
+   },
+   {
+    "seed": 2,
+    "f1": 0.8065150689267127,
+    "noninferior": false
+   }
+  ],
+  "noninferior_all_seeds": false,
+  "verdicts": {
+   "DLR_released": {
+    "paper16": "worse",
+    "heldout": "worse",
+    "unseen": "no detectable difference"
+   },
+   "moussavi2020": {
+    "paper16": "no detectable difference",
+    "heldout": "worse",
+    "unseen": "no detectable difference"
+   },
+   "corr2022": {
+    "paper16": "no detectable difference",
+    "heldout": "worse",
+    "unseen": "worse"
+   },
+   "stokes2019": {
+    "paper16": "no detectable difference",
+    "heldout": "worse",
+    "unseen": "worse"
+   },
+   "ndwiice025": {
+    "paper16": "better",
+    "heldout": "no detectable difference",
+    "unseen": "worse"
+   },
+   "chudley2026": {
+    "paper16": "better",
+    "heldout": "no detectable difference",
+    "unseen": "no detectable difference"
+   }
+  },
+  "sets_missing": {
+   "DLR_released": [],
+   "moussavi2020": [],
+   "corr2022": [],
+   "stokes2019": [],
+   "ndwiice025": [],
+   "chudley2026": []
+  },
+  "win": false,
+  "verdict": "FAIL (inferior on paper16)"
+ },
+ "command": "python -m l4a.harness eval --name TerraMind_tiny_head --backend l4a.terramind_arm:load --weights runs/2026-12-09_TerraMind_tiny_head/head_seed0.pt,runs/2026-12-09_TerraMind_tiny_head/head_seed1.pt,runs/2026-12-09_TerraMind_tiny_head/head_seed2.pt --sets paper16,heldout,unseen,trusted --out runs/2026-12-10_TerraMind_tiny_head/",
+ "git": "5bf6d95995ba6ccdc2bc84485e7d8014f2899f61",
+ "git_dirty_at_run": false,
+ "frozen_manifest_sha256": "167351df0b7f8fee458f02131c32837392284053d3d60d0900003f6ad65f4c1c",
+ "weights_sha256": [
+  "9b85da42f5600fc3889355b565f063adeb54e1fe56388762d6cd1621d522a514",
+  "090ac743cc1bcbc1c9fc9835f30919d169d6a754f2a236820f7a83131004962b",
+  "fa71795d937b15059d1d136733a7f5704e69d060bdb1178e464baa3b78730d3d"
+ ],
+ "tta": false,
+ "tta_mode": null,
+ "backend": "l4a.terramind_arm:load",
+ "wall_sec": 551.6,
+ "peak_rss_gb_self": 2.29
+}

@@ -1,0 +1,66 @@
+{
+ "seed": 20261128,
+ "target": {
+  "Nivlisen": 200,
+  "Riiser": 180,
+  "Baudouin-W": 100,
+  "Baudouin-E": 150
+ },
+ "frac": {
+  "L": 0.21,
+  "U": 0.17,
+  "B": 0.15,
+  "H_frozen": 0.08,
+  "H_shadow": 0.08,
+  "H_cloudedge": 0.08,
+  "H_sclwater": 0.06,
+  "H_rock": 0.06,
+  "D_reviewer_a": 0.05,
+  "D_polfix": 0.05
+ },
+ "doc": "Stratified blind sampling of label points on Nivlisen, Riiser, Baudouin-W/E from our corrected maps.\nFrozen split: labels/split_v1.json (blocks). Output: labels/points_v1.csv (+ .json params). Run after mapping.\nStrata (from OUR corrected-input maps; the stratum is never shown to the labeller):\n  L  p >= 0.90 (model lake)          U  0.30 <= p < 0.90 (uncertain; slush often here)   B  p < 0.30 (background)\n  H_frozen   p < 0.30 but inside the season's max lake extent (frozen-over / drained lake candidates)\n  H_shadow   SCL 2 (dark area / topographic shadow) or 3 (cloud shadow)\n  H_cloudedge within 300 m of an SCL cloud edge (classes 8/9/10), either side\n  H_sclwater SCL 6 (ESA water) with p < 0.90 (ESA and the U-Net disagree)\n  H_rock     within 150 m of SCL 5 (rock / bare) and p < 0.90 (blue ice, rock shadow, melt at nunataks)\n  D_reviewer_a  Nivlisen dates reviewer A also mapped: lake in ours but not in reviewer A's OLD (double-offset) map\n  D_polfix   Nivlisen dates in reviewer A's FIXED maps (step2_fixed): ours and theirs disagree, either direction\nBlocks with split 'excluded_testsite' are never sampled. Minimum 150 m between points of the same date.",
+ "quota": {
+  "Riiser": {
+   "L": 42,
+   "U": 55,
+   "B": 31,
+   "H_frozen": 14,
+   "H_shadow": 0,
+   "H_cloudedge": 14,
+   "H_sclwater": 11,
+   "H_rock": 11
+  },
+  "Baudouin-W": {
+   "L": 27,
+   "U": 35,
+   "B": 21,
+   "H_frozen": 8,
+   "H_shadow": 0,
+   "H_cloudedge": 8,
+   "H_sclwater": 0,
+   "H_rock": 0
+  },
+  "Baudouin-E": {
+   "L": 39,
+   "U": 47,
+   "B": 29,
+   "H_frozen": 12,
+   "H_shadow": 0,
+   "H_cloudedge": 12,
+   "H_sclwater": 9,
+   "H_rock": 0
+  },
+  "Nivlisen": {
+   "L": 42,
+   "U": 34,
+   "B": 30,
+   "H_frozen": 16,
+   "H_shadow": 16,
+   "H_cloudedge": 16,
+   "H_sclwater": 12,
+   "H_rock": 12,
+   "D_reviewer_a": 10,
+   "D_polfix": 10
+  }
+ }
+}

@@ -1,0 +1,44 @@
+# External label / model sources for round 2 (checked 2026-11-28, America/Vancouver)
+
+Rule: only openly licensed material (CC-BY / CC0 / MIT / OGL) is used, with attribution. Nothing here required an account or payment.
+
+| Source | What | Coverage | Licence | URL | Used? |
+|---|---|---|---|---|---|
+| Koehler et al. 2026 / Baumhoer & Koehler 2025, Lakes4Antarctica S2 labels | hand-labelled S2 train/test masks (incl. Nivlisen, Roi Baudouin) | 2017-2024, circum-Antarctic sites | CC-BY-4.0 | https://doi.org/10.5281/zenodo.15723722 | yes (test set; DLR train tiles as replay) |
+| PolarLakes code + weights (Baumhoer et al. 2025) | S2 U-Net (= "DLR released", `model_I090_4L_V29_11_E50.25-0.06.h5`) + 2 Sentinel-1 U-Nets (Dirscherl) | — | MIT (code), weights in Zenodo 17467230 | https://doi.org/10.5281/zenodo.17467230 | S2 model = reference A. S1 models not scored (need S1 input) |
+| PolarLakes dataset v1 (DLR EOC) | bi-weekly + seasonal S1/S2 lake maxima | Antarctic ice shelves 2014-2024 | CC-BY-4.0 | https://doi.org/10.15489/uiusp1di1i62 | already compared (bw_*, sum_2024). Same DLR model family -> not an independent "other model" |
+| Chudley et al. 2026, crevasse-hydrology U-Net | released S2 water-segmentation U-Net (`.keras`, 8.6 M params) | Greenland (trained), applied here out of domain | CC-BY-4.0 | https://github.com/trchudley/crevasse-hydrology-unet (commit b11df8c), https://doi.org/10.5281/zenodo.19496372 | yes: scored as a public model + consensus voter |
+| Moussavi et al. 2020 (Remote Sens. 12:134) | S2 threshold method (rock/cloud masks, NDWI_ice>0.18, B3-B4>0.09) tuned on **Amery, Roi Baudouin, Nivlisen, Riiser-Larsen** | method; dataset is Landsat-8 2013-2020 (USAP-DC 601401, 73.5 GB) | paper CC-BY-4.0; dataset CC-BY-4.0 | https://doi.org/10.3390/rs12010134 ; https://doi.org/10.15784/601401 | method: yes (public baseline + physics labels). Landsat dataset: not downloaded (30 m, other dates) |
+| Corr et al. 2022 (ESSD 14:209) | Dual-NDWI S2/L8 method + Jan-2017 lake/channel polygons | West Antarctica + Peninsula, Jan 2017 | CC-BY-4.0 | https://doi.org/10.5194/essd-14-209-2022 ; https://doi.org/10.5281/zenodo.5642755 | method: yes (public baseline). Polygons: not used (no overlap with our shelves; only Abbott test date overlaps) |
+| Stokes et al. 2019 (Sci. Rep. 9:13823) | 65,459 East Antarctic lakes, Landsat-8 Jan 2017, NDWI>0.30 | East Antarctica incl. DML | CC-BY-4.0 (article + suppl.) | https://doi.org/10.1038/s41598-019-50343-5 | method: yes (NDWI_GNIR>0.30 baseline). Polygons: not used (Landsat 30 m, Jan 2017 vs our 2023-26 seasons) |
+| Williamson et al. 2018 / Arthur et al. 2020 | NDWI_ice > 0.25 for S2 | — | CC-BY (TC) | https://doi.org/10.5194/tc-14-4103-2020 | method: yes (baseline) |
+| Arthur et al. 2020 Shackleton lakes | lake polygons + depths 1974-2020 | Shackleton Ice Shelf (100°E) | OGL v3.0 | https://doi.org/10.5285/649bbe03-8109-45be-92e5-bcef44a4703a | not used (far from our shelves; no test overlap) |
+| Dell et al. 2024 (Nat. Geosci.) slush + ponded water | monthly slush / ponded-water products, Landsat-8 RF, + GEE code | 57 Antarctic ice shelves 2013-2021 | CC-BY-4.0 | https://doi.org/10.17863/CAM.108421 | not used yet (30 m, pre-2022; candidate for a slush prior in round 3) |
+| Dell et al. 2022 (J. Glaciol.) | slush vs ponded water RF, Landsat-8, GEE scripts | — | CC-BY | https://doi.org/10.17863/CAM.77156 | not used (Landsat) |
+| Dirscherl 2021, "Antarctic Supraglacial Lake Extents 2015-2021" | bi-weekly S1+S2 maxima, incl. Nivlisen + Riiser-Larsen | 6 shelves, 2015-2021 | **licence not stated** | https://download.geoservice.dlr.de/ANTARCTICLAKES/files/ | **not used** (no explicit licence) - would cover the Nivlisen test date 2018-01; needs DLR's OK |
+| Sentinel-1 GRD (Planetary Computer, anonymous SAS) | SAR for slush-vs-water | global | Copernicus free & open | https://planetarycomputer.microsoft.com/dataset/sentinel-1-grd | checked: anonymous access works; not implemented this round (time) |
+| GISCup 2023 Greenland models (Mask R-CNN / DeepLabv3+ / SAM) | public weights | Greenland, RGB tiles | various | https://github.com/tum-bgd/GISCup23 , https://github.com/knowledge-computing/sigspatial-cup-2023 | not scored (PyTorch/Detectron2 stack, RGB-only Greenland mosaics; heavy on CPU) |
+
+Attribution for anything used: Koehler et al. 2026; Baumhoer & Koehler 2025; Baumhoer et al. 2025 (PolarLakes); Chudley et al. 2026,
+AGU Advances 7(3) e2025AV002150; Moussavi et al. 2020; Corr et al. 2022; Stokes et al. 2019; Williamson et al. 2018; Arthur et al. 2020.
+Contains modified Copernicus Sentinel data 2017-2026.
+
+## Round 3 additions (2026-11-28, America/Vancouver)
+| Source | How it is used in round 3 | Licence / attribution | Status |
+|---|---|---|---|
+| **PolarLakes bi-weekly mosaics** (Baumhoer, Koehler, Wouters, Lhermitte, Dietz, Kuenzer 2026, ESSD Discuss., doi:10.5194/essd-2025-569; dataset doi:10.15489/uiusp1di1i62; DLR EOC Geoservice) | Nivlisen/Baudouin/Riiser, periods 2022-11 .. 2024-03 (`data/polarlakes_r3/`, 60 binary masks + 60 contribution maps, ~11 MB). Used as the multi-date voter for the 2023/24 point crops: a pixel is "lake" only if it is lake in >=2 of 3 neighbouring bi-weekly periods AND the physics rule agrees. PolarLakes covers 2015-2024, so it cannot label the 2024/25 and 2025/26 crops (those use the DLR-model season maps instead, same 2+-dates rule). **PolarLakes is DLR's own model family (S2 U-Net + S1), so it is not independent supervision from DLR.** | CC-BY-4.0, attribution as given | used |
+| **Dell et al. 2024** slush / ponded water (doi:10.17863/CAM.108421, CC-BY-4.0; 13 GB tar, 30 m Landsat-8 monthly, 2013-2021) | planned as a slush-frequency prior | CC-BY-4.0 | **NOT used: the Cambridge repository (www.repository.cam.ac.uk) returned HTTP 503 on every attempt on 2026-11-28 (item page, handle, DOI, REST API).** The slush class in v4 therefore comes only from the spectral rule (A>0.9, not physics water, NDWI_ice 0.05-0.18, Chudley<0.5). |
+| **Moussavi et al. 2020 lakes** (USAP-DC 601401, doi:10.15784/601401, CC-BY-4.0) | planned as a recurrence prior | CC-BY-4.0 | **NOT used: the dataset is a 73.5 GB bulk download behind a captcha form (not scriptable without bypassing the captcha) and Landsat-8 2013-2020 (does not overlap our 2023-26 scenes).** Only Moussavi's published S2 threshold rule is used (as the physics vote and as a public baseline). |
+| **Sentinel-1 GRD** (Planetary Computer, anonymous SAS, Copernicus open licence) | per-point HH local-contrast check (`scripts/r3_s1.py`), all 537 train/val points | free and open | measured; **no usable lake-vs-not-lake signal (AUC 0.55 overall; 0.51 on Roi Baudouin E)**, so it is NOT applied as a filter (`runs/2026-11-28_r3/s1_auc.json`) |
+| Dirscherl 2021 | not used (licence not stated; per instruction, no permission request) | - | skipped |
+
+## Round 4 additions (2026-11-28/29, America/Vancouver) - all free, no accounts
+| Source | How it is used | Licence / attribution | Status |
+|---|---|---|---|
+| **PolarLakes bi-weekly mosaics, all seasons 2017-2024** (Baumhoer et al. 2026; DLR EOC Geoservice; dataset doi:10.15489/uiusp1di1i62) | labels v5 pilot crops (seasons 2017/18-2022/23, >=2 of 3 periods + physics) and trusted-v2 PL vote | CC-BY-4.0 | used (`data/polarlakes_r3/`, `scripts/fetch_polarlakes_all.sh`, 52 MB) |
+| **Tuckett et al. 2025**, Antarctic-wide surface meltwater (Zenodo 14865075; Landsat-8 30 m) | annual max extent 2013/14-2020/21 as an independent gate on pilot lake labels and a vote in trusted v2 | CC-BY-4.0; attribution Tuckett et al. 2025 | used (`data/tuckett/`, partial range read of the zip: recurrence + 8 annual rasters, 1.9 GB) |
+| **REMA v2.0 10 m** (Howat et al., PGC; anonymous AWS S3) | 2 derived channels (depression depth, slope) for the adapter arm | CC-BY-4.0; attribution: Howat et al. 2022, REMA, PGC | used (`data/rema/`, 12 tiles, 3.4 GB) |
+| **Picard AMSR/SSMI daily melt flags** 1979-2025 (Univ. Grenoble Alpes, snow.univ-grenoble-alpes.fr/melting; Picard & Fily 2006; Torinesi et al. 2003) | informational melt-day counts (pilot-label ignore gate for lake pixels; recorded in trusted v2) | free; licence statement not found (use for internal analysis only) | used (`data/melt/`, 6 MB) |
+| **Landsat 8/9 Collection-2 Level-2** (USGS/NASA via Planetary Computer, anonymous) | same-season independent vote in trusted v2 (+-3 days, centre 30 m pixel) | public domain (USGS) | used (windows only, nothing stored) |
+| **Dell et al. 2024** (Apollo) | slush prior if the repository comes back | CC-BY-4.0 (verified on the item page) | **still blocked (HTTP 503)**; `scripts/dell_retry.sh` probes every 30 min |
+| Stokes 2019 shapefile, Corr 2022 WAIS vector, FLUID-SuRRF Amery (Zenodo 10901738), MAR, Lutz Greenland | inventory only (`notes/data-inventory-2026-11-28.md`) | CC-BY-4.0 each | not downloaded (no test overlap / disk budget) |

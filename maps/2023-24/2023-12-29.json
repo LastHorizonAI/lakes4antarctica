@@ -1,0 +1,77 @@
+{
+ "date": "2023-12-29",
+ "season": "2023-24",
+ "tiles": [
+  {
+   "item": "S2B_32DNG_20231229_0_L2A",
+   "product_uri": "S2B_MSIL2A_20231229T081929_N0510_R092_T32DNG_20231229T100006.SAFE",
+   "baseline": "05.10",
+   "tile_cloud_cover": 28.004879,
+   "offsets": [
+    0.0
+   ],
+   "offset_reasons": [
+    "baseline 5.10; 100.0% of B11 DN<1000 -> offset already removed (flag=True)",
+    "baseline 5.10; 54.4% of B11 DN<1000 -> offset already removed (flag=True)",
+    "baseline 5.10; 91.7% of B11 DN<1000 -> offset already removed (flag=True)",
+    "baseline 5.10; 98.3% of B11 DN<1000 -> offset already removed (flag=True)"
+   ],
+   "unet_tiles": 554
+  },
+  {
+   "item": "S2B_32DNH_20231229_0_L2A",
+   "product_uri": "S2B_MSIL2A_20231229T081929_N0510_R092_T32DNH_20231229T100006.SAFE",
+   "baseline": "05.10",
+   "tile_cloud_cover": 68.726772,
+   "offsets": [
+    0.0
+   ],
+   "offset_reasons": [
+    "baseline 5.10; 100.0% of B11 DN<1000 -> offset already removed (flag=True)"
+   ],
+   "unet_tiles": 156
+  },
+  {
+   "item": "S2B_32DPG_20231229_0_L2A",
+   "product_uri": "S2B_MSIL2A_20231229T081929_N0510_R092_T32DPG_20231229T100006.SAFE",
+   "baseline": "05.10",
+   "tile_cloud_cover": 0.111956,
+   "offsets": [
+    0.0
+   ],
+   "offset_reasons": [
+    "baseline 5.10; 100.0% of B11 DN<1000 -> offset already removed (flag=True)"
+   ],
+   "unet_tiles": 352
+  },
+  {
+   "item": "S2B_32DPH_20231229_0_L2A",
+   "product_uri": "S2B_MSIL2A_20231229T081929_N0510_R092_T32DPH_20231229T100006.SAFE",
+   "baseline": "05.10",
+   "tile_cloud_cover": 14.141369,
+   "offsets": [
+    0.0
+   ],
+   "offset_reasons": [
+    "baseline 5.10; 100.0% of B11 DN<1000 -> offset already removed (flag=True)"
+   ],
+   "unet_tiles": 121
+  }
+ ],
+ "aoi_km2": 2643.64,
+ "valid_km2": 2057.56,
+ "valid_frac_of_aoi": 0.7783,
+ "scl_cloud_frac_of_valid": 0.1294,
+ "lake_km2": 1.02,
+ "lake_km2_in_scl_cloud": 0.0,
+ "threshold": 0.9,
+ "ocean_mask": true,
+ "dem_mask": false,
+ "download_MB": 924.4,
+ "sec": 389,
+ "sha256": {
+  "2023-12-29_lakes090.tif": "64982814129f5bb58476f929b2b9fa21985ea158a14a03240716962a477e14fa",
+  "2023-12-29_prob.tif": "09a81437855c2425db6dfdc4a8477776e60c03deba6cc873a36a084482921d3d",
+  "2023-12-29_cloudscl.tif": "b56351b10528510da6281d3dbfa074738ae8bd7b9138ca99a12e5695ee2be7f6"
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "shelf": "Baudouin-W",
+ "provisional": true,
+ "date": "2025-01-08",
+ "season": "2024-25",
+ "tiles": [
+  {
+   "item": "S2B_35DNB_20250108_0_L2A",
+   "product_uri": "S2B_MSIL2A_20250108T065839_N0511_R034_T35DNB_20250108T082524.SAFE",
+   "baseline": "05.11",
+   "tile_cloud_cover": 0.878617,
+   "offsets": [
+    0.0
+   ],
+   "offset_reasons": [
+    "baseline 5.11; 100.0% of B11 DN<1000 -> offset already removed (flag=True)"
+   ],
+   "unet_tiles": 432
+  }
+ ],
+ "aoi_km2": 1215.84,
+ "valid_km2": 1215.84,
+ "valid_frac_of_aoi": 1.0,
+ "scl_cloud_frac_of_valid": 0.0255,
+ "lake_km2": 5.17,
+ "lake_km2_in_scl_cloud": 0.0,
+ "threshold": 0.9,
+ "ocean_mask": true,
+ "dem_mask": false,
+ "download_MB": 474.9,
+ "sec": 109,
+ "sha256": {
+  "2025-01-08_lakes090.tif": "997a0c9bbef8f85e49c7e75216f273ede2458bf4448839138b02227b6491ab98",
+  "2025-01-08_prob.tif": "b0ff34cdd873a65ddbb05a321119f92454421c0c0cdba783956814fd9958ae26",
+  "2025-01-08_scl.tif": "fb7bb61e3b4346b4b81f892f5904452778a13033f0718656052bd7006c9e8808",
+  "2025-01-08_cloudscl.tif": "7f4f0f559576b39d9c43715bd799c94a750f01f2be300b1e69f49392742ea215"
+ }
+}

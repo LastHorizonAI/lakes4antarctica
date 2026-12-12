@@ -1,0 +1,325 @@
+2026-11-28 02:24:03.226456: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1795857843.240249 1060697 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1795857843.244076 1060697 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1795857843.258512 1060697 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1795857843.258535 1060697 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1795857843.258537 1060697 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1795857843.258539 1060697 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2026-11-28 02:24:05.001286: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+2024-01-14 S2B_35DNB_20240114_0_L2A 432 tiles 114 s
+{"shelf": "Baudouin-W", "provisional": true, "date": "2024-01-14", "season": "2023-24", "aoi_km2": 1215.84, "valid_km2": 1215.84, "valid_frac_of_aoi": 1.0, "scl_cloud_frac_of_valid": 0.0306, "lake_km2": 0.511, "lake_km2_in_scl_cloud": 0.0, "threshold": 0.9, "ocean_mask": true, "dem_mask": false, "download_MB": 483.0, "sec": 115}
+{"shelf": "Baudouin-W", "provisional": true, "season": "2023-24", "dates": ["2024-01-14"], "per_date_lake_km2": {"2024-01-14": 0.511}, "per_date_valid_frac": {"2024-01-14": 1.0}, "per_date_scl_cloud_frac": {"2024-01-14": 0.0306}, "max_single_date_lake_km2": 0.511, "max_single_date": "2024-01-14", "union_max_extent_lake_km2": 0.511, "union_valid_frac_of_aoi": 1.0, "aoi": "DLR PolarLakes AOI (AOI_Baudouin.shp, clip (980000, 1855000, 1035000, 1890000)), 1215.8 km2", "sha256_season_max": "4944bb1eae7a5cc23f17db12e22d92b3aa968143e4d8c7f21a57545caba9964d"}
+2026-11-28 02:25:57.137926: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1795857957.151865 1062902 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1795857957.155673 1062902 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1795857957.170793 1062902 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1795857957.170821 1062902 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1795857957.170825 1062902 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1795857957.170828 1062902 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2026-11-28 02:25:58.968852: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+2024-01-28 S2B_35DNB_20240128_0_L2A 432 tiles 103 s
+2024-01-28 S2B_35DNC_20240128_0_L2A footprint outside AOI, skipped
+{"shelf": "Baudouin-W", "provisional": true, "date": "2024-01-28", "season": "2023-24", "aoi_km2": 1215.84, "valid_km2": 1091.46, "valid_frac_of_aoi": 0.8977, "scl_cloud_frac_of_valid": 0.0076, "lake_km2": 2.173, "lake_km2_in_scl_cloud": 0.06, "threshold": 0.9, "ocean_mask": true, "dem_mask": false, "download_MB": 403.8, "sec": 104}
+{"shelf": "Baudouin-W", "provisional": true, "season": "2023-24", "dates": ["2024-01-28"], "per_date_lake_km2": {"2024-01-28": 2.173}, "per_date_valid_frac": {"2024-01-28": 0.8977}, "per_date_scl_cloud_frac": {"2024-01-28": 0.0076}, "max_single_date_lake_km2": 2.173, "max_single_date": "2024-01-28", "union_max_extent_lake_km2": 2.173, "union_valid_frac_of_aoi": 0.8977, "aoi": "DLR PolarLakes AOI (AOI_Baudouin.shp, clip (980000, 1855000, 1035000, 1890000)), 1215.8 km2", "sha256_season_max": "94687c01891ce9fbd74856586336cc517b1e02684f2c6db2d16a012f57865b41"}
+reuse 2024-01-14 0.511
+reuse 2024-01-28 2.173
+{"shelf": "Baudouin-W", "provisional": true, "season": "2023-24", "dates": ["2024-01-14", "2024-01-28"], "per_date_lake_km2": {"2024-01-14": 0.511, "2024-01-28": 2.173}, "per_date_valid_frac": {"2024-01-14": 1.0, "2024-01-28": 0.8977}, "per_date_scl_cloud_frac": {"2024-01-14": 0.0306, "2024-01-28": 0.0076}, "max_single_date_lake_km2": 2.173, "max_single_date": "2024-01-28", "union_max_extent_lake_km2": 2.426, "union_valid_frac_of_aoi": 1.0, "aoi": "DLR PolarLakes AOI (AOI_Baudouin.shp, clip (980000, 1855000, 1035000, 1890000)), 1215.8 km2", "sha256_season_max": "759c6119997da8754c1f135fd3c1726414e3d462333e5e7c3c981e5150f2f0ef"}
+2026-11-28 02:27:48.015562: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1795858068.029262 1065018 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1795858068.032776 1065018 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1795858068.045107 1065018 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1795858068.045132 1065018 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1795858068.045135 1065018 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1795858068.045136 1065018 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2026-11-28 02:27:49.710320: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+2025-01-08 S2B_35DNB_20250108_0_L2A 432 tiles 108 s
+2025-01-08 S2B_35DNC_20250108_0_L2A footprint outside AOI, skipped
+{"shelf": "Baudouin-W", "provisional": true, "date": "2025-01-08", "season": "2024-25", "aoi_km2": 1215.84, "valid_km2": 1215.84, "valid_frac_of_aoi": 1.0, "scl_cloud_frac_of_valid": 0.0255, "lake_km2": 5.17, "lake_km2_in_scl_cloud": 0.0, "threshold": 0.9, "ocean_mask": true, "dem_mask": false, "download_MB": 474.9, "sec": 109}
+{"shelf": "Baudouin-W", "provisional": true, "season": "2024-25", "dates": ["2025-01-08"], "per_date_lake_km2": {"2025-01-08": 5.17}, "per_date_valid_frac": {"2025-01-08": 1.0}, "per_date_scl_cloud_frac": {"2025-01-08": 0.0255}, "max_single_date_lake_km2": 5.17, "max_single_date": "2025-01-08", "union_max_extent_lake_km2": 5.17, "union_valid_frac_of_aoi": 1.0, "aoi": "DLR PolarLakes AOI (AOI_Baudouin.shp, clip (980000, 1855000, 1035000, 1890000)), 1215.8 km2", "sha256_season_max": "997a0c9bbef8f85e49c7e75216f273ede2458bf4448839138b02227b6491ab98"}
+2026-11-28 02:29:41.447888: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1795858181.462017 1067147 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1795858181.465631 1067147 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1795858181.478831 1067147 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1795858181.478858 1067147 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1795858181.478860 1067147 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1795858181.478862 1067147 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2026-11-28 02:29:43.275809: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+2025-02-07 S2B_35DNB_20250207_0_L2A 432 tiles 116 s
+2025-02-07 S2B_35DNC_20250207_0_L2A footprint outside AOI, skipped
+{"shelf": "Baudouin-W", "provisional": true, "date": "2025-02-07", "season": "2024-25", "aoi_km2": 1215.84, "valid_km2": 1215.84, "valid_frac_of_aoi": 1.0, "scl_cloud_frac_of_valid": 0.0003, "lake_km2": 20.108, "lake_km2_in_scl_cloud": 0.361, "threshold": 0.9, "ocean_mask": true, "dem_mask": false, "download_MB": 526.6, "sec": 117}
+{"shelf": "Baudouin-W", "provisional": true, "season": "2024-25", "dates": ["2025-02-07"], "per_date_lake_km2": {"2025-02-07": 20.108}, "per_date_valid_frac": {"2025-02-07": 1.0}, "per_date_scl_cloud_frac": {"2025-02-07": 0.0003}, "max_single_date_lake_km2": 20.108, "max_single_date": "2025-02-07", "union_max_extent_lake_km2": 20.108, "union_valid_frac_of_aoi": 1.0, "aoi": "DLR PolarLakes AOI (AOI_Baudouin.shp, clip (980000, 1855000, 1035000, 1890000)), 1215.8 km2", "sha256_season_max": "25537b21a472c9316e194405f0c5812111059589d7679b1f9535155f30a5fba1"}
+reuse 2025-01-08 5.17
+reuse 2025-02-07 20.108
+{"shelf": "Baudouin-W", "provisional": true, "season": "2024-25", "dates": ["2025-01-08", "2025-02-07"], "per_date_lake_km2": {"2025-01-08": 5.17, "2025-02-07": 20.108}, "per_date_valid_frac": {"2025-01-08": 1.0, "2025-02-07": 1.0}, "per_date_scl_cloud_frac": {"2025-01-08": 0.0255, "2025-02-07": 0.0003}, "max_single_date_lake_km2": 20.108, "max_single_date": "2025-02-07", "union_max_extent_lake_km2": 24.338, "union_valid_frac_of_aoi": 1.0, "aoi": "DLR PolarLakes AOI (AOI_Baudouin.shp, clip (980000, 1855000, 1035000, 1890000)), 1215.8 km2", "sha256_season_max": "3863fce44c7ac4c110928ea8ae16b6cc2ead8a93650f555902ad8d25755edd9d"}
+2026-11-28 02:31:39.352263: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1795858299.365157 1069357 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1795858299.368646 1069357 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1795858299.380971 1069357 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1795858299.380998 1069357 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1795858299.381001 1069357 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1795858299.381017 1069357 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2026-11-28 02:31:41.087000: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+2025-12-28 S2B_35DNB_20251228_0_L2A 432 tiles 95 s
+2025-12-28 S2B_35DNC_20251228_0_L2A footprint outside AOI, skipped
+{"shelf": "Baudouin-W", "provisional": true, "date": "2025-12-28", "season": "2025-26", "aoi_km2": 1215.84, "valid_km2": 1098.66, "valid_frac_of_aoi": 0.9036, "scl_cloud_frac_of_valid": 0.0867, "lake_km2": 18.076, "lake_km2_in_scl_cloud": 0.158, "threshold": 0.9, "ocean_mask": true, "dem_mask": false, "download_MB": 390.0, "sec": 96}
+{"shelf": "Baudouin-W", "provisional": true, "season": "2025-26", "dates": ["2025-12-28"], "per_date_lake_km2": {"2025-12-28": 18.076}, "per_date_valid_frac": {"2025-12-28": 0.9036}, "per_date_scl_cloud_frac": {"2025-12-28": 0.0867}, "max_single_date_lake_km2": 18.076, "max_single_date": "2025-12-28", "union_max_extent_lake_km2": 18.076, "union_valid_frac_of_aoi": 0.9036, "aoi": "DLR PolarLakes AOI (AOI_Baudouin.shp, clip (980000, 1855000, 1035000, 1890000)), 1215.8 km2", "sha256_season_max": "7e33d9c2821aac2cffe1383b65148942f74d4f290d354e0e57859cefaadd4e95"}
+2026-11-28 02:33:21.145787: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1795858401.158385 1071250 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1795858401.161911 1071250 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1795858401.173732 1071250 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1795858401.173759 1071250 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1795858401.173762 1071250 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1795858401.173764 1071250 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2026-11-28 02:33:22.935117: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+INFO:rasterio.session:boto3 not available, falling back to a DummySession.
+2026-01-23 S2B_35DNB_20260123_0_L2A 432 tiles 111 s
+{"shelf": "Baudouin-W", "provisional": true, "date": "2026-01-23", "season": "2025-26", "aoi_km2": 1215.84, "valid_km2": 1215.84, "valid_frac_of_aoi": 1.0, "scl_cloud_frac_of_valid": 0.0818, "lake_km2": 24.822, "lake_km2_in_scl_cloud": 0.036, "threshold": 0.9, "ocean_mask": true, "dem_mask": false, "download_MB": 499.3, "sec": 111}
+{"shelf": "Baudouin-W", "provisional": true, "season": "2025-26", "dates": ["2026-01-23"], "per_date_lake_km2": {"2026-01-23": 24.822}, "per_date_valid_frac": {"2026-01-23": 1.0}, "per_date_scl_cloud_frac": {"2026-01-23": 0.0818}, "max_single_date_lake_km2": 24.822, "max_single_date": "2026-01-23", "union_max_extent_lake_km2": 24.822, "union_valid_frac_of_aoi": 1.0, "aoi": "DLR PolarLakes AOI (AOI_Baudouin.shp, clip (980000, 1855000, 1035000, 1890000)), 1215.8 km2", "sha256_season_max": "6765745c60e2486f7b1c3b0297111d910bd2b10f596f2d62bda5540496579f79"}
+reuse 2025-12-28 18.076
+reuse 2026-01-23 24.822
+{"shelf": "Baudouin-W", "provisional": true, "season": "2025-26", "dates": ["2025-12-28", "2026-01-23"], "per_date_lake_km2": {"2025-12-28": 18.076, "2026-01-23": 24.822}, "per_date_valid_frac": {"2025-12-28": 0.9036, "2026-01-23": 1.0}, "per_date_scl_cloud_frac": {"2025-12-28": 0.0867, "2026-01-23": 0.0818}, "max_single_date_lake_km2": 24.822, "max_single_date": "2026-01-23", "union_max_extent_lake_km2": 33.831, "union_valid_frac_of_aoi": 1.0, "aoi": "DLR PolarLakes AOI (AOI_Baudouin.shp, clip (980000, 1855000, 1035000, 1890000)), 1215.8 km2", "sha256_season_max": "803db8ab9bfa3297daed8f364dc76931b84484771f62b0db10ea4cd638ae4a4d"}

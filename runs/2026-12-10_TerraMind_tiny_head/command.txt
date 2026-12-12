@@ -1,0 +1,2 @@
+2026-12-10 08:18:47 MST  git 5bf6d95995ba6ccdc2bc84485e7d8014f2899f61
+python -m l4a.harness eval --name TerraMind_tiny_head --backend l4a.terramind_arm:load --weights runs/2026-12-09_TerraMind_tiny_head/head_seed0.pt,runs/2026-12-09_TerraMind_tiny_head/head_seed1.pt,runs/2026-12-09_TerraMind_tiny_head/head_seed2.pt --sets paper16,heldout,unseen,trusted --out runs/2026-12-10_TerraMind_tiny_head/

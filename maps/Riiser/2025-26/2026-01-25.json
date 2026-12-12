@@ -1,0 +1,120 @@
+{
+ "shelf": "Riiser",
+ "provisional": true,
+ "date": "2026-01-25",
+ "season": "2025-26",
+ "tiles": [
+  {
+   "item": "S2B_28CEE_20260125_0_L2A",
+   "product_uri": "S2B_MSIL2A_20260125T091959_N0511_R064_T28CEE_20260125T140035.SAFE",
+   "baseline": "05.11",
+   "tile_cloud_cover": 0.141503,
+   "offsets": [
+    0.0
+   ],
+   "offset_reasons": [
+    "baseline 5.11; 100.0% of B11 DN<1000 -> offset already removed (flag=True)"
+   ],
+   "unet_tiles": 123
+  },
+  {
+   "item": "S2B_28CFE_20260125_0_L2A",
+   "product_uri": "S2B_MSIL2A_20260125T091959_N0511_R064_T28CFE_20260125T140035.SAFE",
+   "baseline": "05.11",
+   "tile_cloud_cover": 0.40692,
+   "offsets": [
+    0.0
+   ],
+   "offset_reasons": [
+    "baseline 5.11; 100.0% of B11 DN<1000 -> offset already removed (flag=True)",
+    "baseline 5.11; 84.1% of B11 DN<1000 -> offset already removed (flag=True)",
+    "baseline 5.11; 85.8% of B11 DN<1000 -> offset already removed (flag=True)",
+    "baseline 5.11; 94.4% of B11 DN<1000 -> offset already removed (flag=True)",
+    "baseline 5.11; 94.6% of B11 DN<1000 -> offset already removed (flag=True)"
+   ],
+   "unet_tiles": 354
+  },
+  {
+   "item": "S2B_28DEF_20260125_0_L2A",
+   "product_uri": "S2B_MSIL2A_20260125T091959_N0511_R064_T28DEF_20260125T140035.SAFE",
+   "baseline": "05.11",
+   "tile_cloud_cover": 20.465712,
+   "offsets": [
+    0.0
+   ],
+   "offset_reasons": [
+    "baseline 5.11; 100.0% of B11 DN<1000 -> offset already removed (flag=True)",
+    "baseline 5.11; 99.7% of B11 DN<1000 -> offset already removed (flag=True)"
+   ],
+   "unet_tiles": 25
+  },
+  {
+   "item": "S2B_28DFF_20260125_0_L2A",
+   "product_uri": "S2B_MSIL2A_20260125T091959_N0511_R064_T28DFF_20260125T140035.SAFE",
+   "baseline": "05.11",
+   "tile_cloud_cover": 4.734742,
+   "offsets": [
+    0.0
+   ],
+   "offset_reasons": [
+    "baseline 5.11; 43.2% of B11 DN<1000 -> offset already removed (flag=True)",
+    "baseline 5.11; 50.6% of B11 DN<1000 -> offset already removed (flag=True)",
+    "baseline 5.11; 58.9% of B11 DN<1000 -> offset already removed (flag=True)",
+    "baseline 5.11; 83.4% of B11 DN<1000 -> offset already removed (flag=True)",
+    "baseline 5.11; 84.3% of B11 DN<1000 -> offset already removed (flag=True)"
+   ],
+   "unet_tiles": 203
+  },
+  {
+   "item": "S2B_29CMV_20260125_0_L2A",
+   "product_uri": "S2B_MSIL2A_20260125T091959_N0511_R064_T29CMV_20260125T140035.SAFE",
+   "baseline": "05.11",
+   "tile_cloud_cover": 2.092501,
+   "offsets": [
+    0.0
+   ],
+   "offset_reasons": [
+    "baseline 5.11; 100.0% of B11 DN<1000 -> offset already removed (flag=True)",
+    "baseline 5.11; 88.1% of B11 DN<1000 -> offset already removed (flag=True)",
+    "baseline 5.11; 88.8% of B11 DN<1000 -> offset already removed (flag=True)",
+    "baseline 5.11; 95.2% of B11 DN<1000 -> offset already removed (flag=True)",
+    "baseline 5.11; 95.3% of B11 DN<1000 -> offset already removed (flag=True)"
+   ],
+   "unet_tiles": 314
+  },
+  {
+   "item": "S2B_29DMA_20260125_0_L2A",
+   "product_uri": "S2B_MSIL2A_20260125T091959_N0511_R064_T29DMA_20260125T140035.SAFE",
+   "baseline": "05.11",
+   "tile_cloud_cover": 3.378171,
+   "offsets": [
+    0.0
+   ],
+   "offset_reasons": [
+    "baseline 5.11; 42.2% of B11 DN<1000 -> offset already removed (flag=True)",
+    "baseline 5.11; 55.7% of B11 DN<1000 -> offset already removed (flag=True)",
+    "baseline 5.11; 55.9% of B11 DN<1000 -> offset already removed (flag=True)",
+    "baseline 5.11; 83.0% of B11 DN<1000 -> offset already removed (flag=True)",
+    "baseline 5.11; 85.9% of B11 DN<1000 -> offset already removed (flag=True)"
+   ],
+   "unet_tiles": 198
+  }
+ ],
+ "aoi_km2": 1123.36,
+ "valid_km2": 1123.36,
+ "valid_frac_of_aoi": 1.0,
+ "scl_cloud_frac_of_valid": 0.0028,
+ "lake_km2": 0.063,
+ "lake_km2_in_scl_cloud": 0.0,
+ "threshold": 0.9,
+ "ocean_mask": true,
+ "dem_mask": false,
+ "download_MB": 1249.5,
+ "sec": 275,
+ "sha256": {
+  "2026-01-25_lakes090.tif": "10ce547d79acbd9e10420cc56a83f9f465efce392ac24cdc23e4a3094dccb5d3",
+  "2026-01-25_prob.tif": "69d236131d304fb8298b75f1d7df1bc38b2f2cae6917ac401abf1d7a10e60009",
+  "2026-01-25_scl.tif": "29c7b67c288e9a48ed4b5b69241acb8dfa7df48d8f20b928efcf87e8d767efa4",
+  "2026-01-25_cloudscl.tif": "aff249b45de279ef653df0ee21b3a176baf0ab6e64fdefdc897a82a0df10f883"
+ }
+}

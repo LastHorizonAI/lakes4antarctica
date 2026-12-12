@@ -1,0 +1,46 @@
+2026-11-28 01:46:08 rc=0 peak_rss_gb=0.22 limit=1.5 killed_by_limit=False cmd=envs/venv/bin/python scripts/nivlisen_scenes.py --shelf Riiser --peak --max-tile-cloud 60
+2026-11-28 01:46:32 rc=0 peak_rss_gb=0.19 limit=1.5 killed_by_limit=False cmd=envs/venv/bin/python scripts/nivlisen_scenes.py --shelf Baudouin-W --peak --max-tile-cloud 60
+2026-11-28 01:47:09 rc=0 peak_rss_gb=0.20 limit=1.5 killed_by_limit=False cmd=envs/venv/bin/python scripts/nivlisen_scenes.py --shelf Baudouin-E --peak --max-tile-cloud 60
+2026-11-28 01:49:45 rc=0 peak_rss_gb=0.58 limit=1.5 killed_by_limit=False cmd=envs/venv/bin/python scripts/scl_only.py --shelf Nivlisen
+2026-11-28 01:52:12 rc=0 peak_rss_gb=2.79 limit=4.0 killed_by_limit=False cmd=envs/venv312/bin/python scripts/map_nivlisen.py --shelf Riiser --season 2023-24 --dates 2023-12-30
+2026-11-28 01:52:28 rc=0 peak_rss_gb=0.51 limit=2.5 killed_by_limit=False cmd=envs/venv/bin/python scripts/labelset_sample.py
+2026-11-28 01:57:16 rc=0 peak_rss_gb=2.74 limit=4.0 killed_by_limit=False cmd=envs/venv312/bin/python scripts/map_nivlisen.py --shelf Riiser --season 2023-24 --dates 2024-02-11
+2026-11-28 01:57:18 rc=0 peak_rss_gb=0.00 limit=4.0 killed_by_limit=False cmd=envs/venv312/bin/python scripts/map_nivlisen.py --shelf Riiser --season 2023-24 --dates 2023-12-30,2024-02-11
+2026-11-28 02:01:53 rc=0 peak_rss_gb=2.89 limit=4.0 killed_by_limit=False cmd=envs/venv312/bin/python scripts/map_nivlisen.py --shelf Riiser --season 2024-25 --dates 2025-01-26
+2026-11-28 02:05:29 rc=0 peak_rss_gb=2.85 limit=4.0 killed_by_limit=False cmd=envs/venv312/bin/python scripts/map_nivlisen.py --shelf Riiser --season 2024-25 --dates 2025-02-22
+2026-11-28 02:05:31 rc=0 peak_rss_gb=0.00 limit=4.0 killed_by_limit=False cmd=envs/venv312/bin/python scripts/map_nivlisen.py --shelf Riiser --season 2024-25 --dates 2025-01-26,2025-02-22
+2026-11-28 02:15:23 rc=0 peak_rss_gb=2.89 limit=4.0 killed_by_limit=False cmd=envs/venv312/bin/python scripts/map_nivlisen.py --shelf Riiser --season 2025-26 --dates 2025-12-29
+2026-11-28 02:20:02 rc=0 peak_rss_gb=2.91 limit=4.0 killed_by_limit=False cmd=envs/venv312/bin/python scripts/map_nivlisen.py --shelf Riiser --season 2025-26 --dates 2026-01-25
+2026-11-28 02:20:04 rc=0 peak_rss_gb=0.00 limit=4.0 killed_by_limit=False cmd=envs/venv312/bin/python scripts/map_nivlisen.py --shelf Riiser --season 2025-26 --dates 2025-12-29,2026-01-25
+2026-11-28 02:20:26 rc=0 peak_rss_gb=1.05 limit=2.5 killed_by_limit=False cmd=envs/venv/bin/python scripts/labelset_sample.py
+2026-11-28 02:22:13 rc=0 peak_rss_gb=0.16 limit=1.5 killed_by_limit=False cmd=envs/venv/bin/python scripts/labelset_chips.py labels/points_v1_Riiser.csv labels/chips_v1.npz
+2026-11-28 02:25:49 rc=0 peak_rss_gb=2.92 limit=4.0 killed_by_limit=False cmd=envs/venv312/bin/python scripts/map_nivlisen.py --shelf Baudouin-W --season 2023-24 --dates 2024-01-14
+2026-11-28 02:27:35 rc=0 peak_rss_gb=2.93 limit=4.0 killed_by_limit=False cmd=envs/venv312/bin/python scripts/map_nivlisen.py --shelf Baudouin-W --season 2023-24 --dates 2024-01-28
+2026-11-28 02:27:37 rc=0 peak_rss_gb=0.00 limit=4.0 killed_by_limit=False cmd=envs/venv312/bin/python scripts/map_nivlisen.py --shelf Baudouin-W --season 2023-24 --dates 2024-01-14,2024-01-28
+2026-11-28 02:29:29 rc=0 peak_rss_gb=2.92 limit=4.0 killed_by_limit=False cmd=envs/venv312/bin/python scripts/map_nivlisen.py --shelf Baudouin-W --season 2024-25 --dates 2025-01-08
+2026-11-28 02:31:29 rc=0 peak_rss_gb=2.93 limit=4.0 killed_by_limit=False cmd=envs/venv312/bin/python scripts/map_nivlisen.py --shelf Baudouin-W --season 2024-25 --dates 2025-02-07
+2026-11-28 02:31:31 rc=0 peak_rss_gb=0.00 limit=4.0 killed_by_limit=False cmd=envs/venv312/bin/python scripts/map_nivlisen.py --shelf Baudouin-W --season 2024-25 --dates 2025-01-08,2025-02-07
+2026-11-28 02:33:09 rc=0 peak_rss_gb=2.95 limit=4.0 killed_by_limit=False cmd=envs/venv312/bin/python scripts/map_nivlisen.py --shelf Baudouin-W --season 2025-26 --dates 2025-12-28
+2026-11-28 02:35:03 rc=0 peak_rss_gb=2.89 limit=4.0 killed_by_limit=False cmd=envs/venv312/bin/python scripts/map_nivlisen.py --shelf Baudouin-W --season 2025-26 --dates 2026-01-23
+2026-11-28 02:35:05 rc=0 peak_rss_gb=0.00 limit=4.0 killed_by_limit=False cmd=envs/venv312/bin/python scripts/map_nivlisen.py --shelf Baudouin-W --season 2025-26 --dates 2025-12-28,2026-01-23
+2026-11-28 02:36:16 rc=0 peak_rss_gb=0.01 limit=1.5 killed_by_limit=False cmd=envs/venv312/bin/python scripts/compare_pl_2324.py
+2026-11-28 02:39:36 rc=0 peak_rss_gb=2.93 limit=4.0 killed_by_limit=False cmd=envs/venv312/bin/python scripts/map_nivlisen.py --shelf Baudouin-E --season 2023-24 --dates 2024-01-14
+2026-11-28 02:42:39 rc=0 peak_rss_gb=0.87 limit=2.5 killed_by_limit=False cmd=envs/venv/bin/python scripts/labelset_sample.py
+2026-11-28 02:43:25 rc=0 peak_rss_gb=0.17 limit=2.5 killed_by_limit=False cmd=envs/venv/bin/python scripts/labelset_chips.py labels/points_v1_Baudouin-W.csv labels/chips_v1.npz
+2026-11-28 03:00:52 rc=0 peak_rss_gb=2.92 limit=4.0 killed_by_limit=False cmd=envs/venv312/bin/python scripts/map_nivlisen.py --shelf Baudouin-E --season 2023-24 --dates 2024-01-28
+2026-11-28 03:00:54 rc=0 peak_rss_gb=0.00 limit=4.0 killed_by_limit=False cmd=envs/venv312/bin/python scripts/map_nivlisen.py --shelf Baudouin-E --season 2023-24 --dates 2024-01-14,2024-01-28
+2026-11-28 03:05:50 rc=0 peak_rss_gb=2.94 limit=4.0 killed_by_limit=False cmd=envs/venv312/bin/python scripts/map_nivlisen.py --shelf Baudouin-E --season 2024-25 --dates 2025-01-12
+2026-11-28 03:10:46 rc=0 peak_rss_gb=2.91 limit=4.0 killed_by_limit=False cmd=envs/venv312/bin/python scripts/map_nivlisen.py --shelf Baudouin-E --season 2024-25 --dates 2025-02-07
+2026-11-28 03:10:48 rc=0 peak_rss_gb=0.00 limit=4.0 killed_by_limit=False cmd=envs/venv312/bin/python scripts/map_nivlisen.py --shelf Baudouin-E --season 2024-25 --dates 2025-01-12,2025-02-07
+2026-11-28 03:15:38 rc=0 peak_rss_gb=2.95 limit=4.0 killed_by_limit=False cmd=envs/venv312/bin/python scripts/map_nivlisen.py --shelf Baudouin-E --season 2025-26 --dates 2026-01-03
+2026-11-28 03:21:11 rc=0 peak_rss_gb=2.93 limit=4.0 killed_by_limit=False cmd=envs/venv312/bin/python scripts/map_nivlisen.py --shelf Baudouin-E --season 2025-26 --dates 2026-02-06
+2026-11-28 03:21:13 rc=0 peak_rss_gb=0.00 limit=4.0 killed_by_limit=False cmd=envs/venv312/bin/python scripts/map_nivlisen.py --shelf Baudouin-E --season 2025-26 --dates 2026-01-03,2026-02-06
+2026-11-28 03:23:15 rc=0 peak_rss_gb=0.22 limit=1.5 killed_by_limit=False cmd=envs/venv312/bin/python scripts/compare_pl_2324.py
+2026-11-28 03:23:40 rc=0 peak_rss_gb=1.72 limit=2.5 killed_by_limit=False cmd=envs/venv/bin/python scripts/labelset_sample.py
+2026-11-28 03:25:06 rc=0 peak_rss_gb=0.18 limit=2.5 killed_by_limit=False cmd=envs/venv/bin/python scripts/labelset_chips.py labels/points_v1_Baudouin-E.csv labels/chips_v1.npz
+2026-11-28 03:43:16 rc=0 peak_rss_gb=2.99 limit=4.0 killed_by_limit=False cmd=envs/venv312/bin/python scripts/map_nivlisen.py --season 2025-26 --dates 2026-01-31
+2026-11-28 04:01:16 rc=0 peak_rss_gb=3.10 limit=4.0 killed_by_limit=False cmd=envs/venv312/bin/python scripts/map_nivlisen.py --season 2025-26 --dates 2026-02-20
+2026-11-28 04:01:20 rc=0 peak_rss_gb=0.47 limit=4.0 killed_by_limit=False cmd=envs/venv312/bin/python scripts/map_nivlisen.py --season 2025-26 --dates 2025-12-12,2025-12-28,2026-01-07,2026-01-17,2026-01-31,2026-02-20
+2026-11-28 04:08:36 rc=-15 peak_rss_gb=3.00 limit=3.0 killed_by_limit=True cmd=envs/venv312/bin/python scripts/labelset_sample.py
+2026-11-28 04:09:56 rc=0 peak_rss_gb=3.85 limit=4.0 killed_by_limit=False cmd=envs/venv312/bin/python scripts/labelset_sample.py
+2026-11-28 04:18:01 rc=0 peak_rss_gb=0.19 limit=2.5 killed_by_limit=False cmd=envs/venv312/bin/python scripts/labelset_chips.py labels/points_v1_Nivlisen.csv labels/chips_v1.npz

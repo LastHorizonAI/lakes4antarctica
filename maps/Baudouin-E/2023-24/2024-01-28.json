@@ -1,0 +1,69 @@
+{
+ "shelf": "Baudouin-E",
+ "provisional": true,
+ "date": "2024-01-28",
+ "season": "2023-24",
+ "tiles": [
+  {
+   "item": "S2B_35DPC_20240128_0_L2A",
+   "product_uri": "S2B_MSIL2A_20240128T063819_N0510_R091_T35DPC_20240128T080516.SAFE",
+   "baseline": "05.10",
+   "tile_cloud_cover": 36.73169,
+   "offsets": [
+    0.0
+   ],
+   "offset_reasons": [
+    "baseline 5.10; 100.0% of B11 DN<1000 -> offset already removed (flag=True)",
+    "baseline 5.10; 72.3% of B11 DN<1000 -> offset already removed (flag=True)",
+    "baseline 5.10; 93.0% of B11 DN<1000 -> offset already removed (flag=True)",
+    "baseline 5.10; 97.4% of B11 DN<1000 -> offset already removed (flag=True)",
+    "baseline 5.10; 97.5% of B11 DN<1000 -> offset already removed (flag=True)",
+    "baseline 5.10; 97.6% of B11 DN<1000 -> offset already removed (flag=True)",
+    "baseline 5.10; 97.8% of B11 DN<1000 -> offset already removed (flag=True)",
+    "baseline 5.10; 98.1% of B11 DN<1000 -> offset already removed (flag=True)",
+    "baseline 5.10; 99.1% of B11 DN<1000 -> offset already removed (flag=True)"
+   ],
+   "unet_tiles": 464
+  },
+  {
+   "item": "S2B_36DVH_20240128_0_L2A",
+   "product_uri": "S2B_MSIL2A_20240128T063819_N0510_R091_T36DVH_20240128T080516.SAFE",
+   "baseline": "05.10",
+   "tile_cloud_cover": 30.859146,
+   "offsets": [
+    0.0
+   ],
+   "offset_reasons": [
+    "baseline 5.10; 100.0% of B11 DN<1000 -> offset already removed (flag=True)",
+    "baseline 5.10; 51.4% of B11 DN<1000 -> offset already removed (flag=True)",
+    "baseline 5.10; 52.4% of B11 DN<1000 -> offset already removed (flag=True)",
+    "baseline 5.10; 75.7% of B11 DN<1000 -> offset already removed (flag=True)",
+    "baseline 5.10; 80.3% of B11 DN<1000 -> offset already removed (flag=True)",
+    "baseline 5.10; 90.2% of B11 DN<1000 -> offset already removed (flag=True)",
+    "baseline 5.10; 90.3% of B11 DN<1000 -> offset already removed (flag=True)",
+    "baseline 5.10; 91.9% of B11 DN<1000 -> offset already removed (flag=True)",
+    "baseline 5.10; 97.2% of B11 DN<1000 -> offset already removed (flag=True)",
+    "baseline 5.10; 97.3% of B11 DN<1000 -> offset already removed (flag=True)",
+    "baseline 5.10; 97.5% of B11 DN<1000 -> offset already removed (flag=True)"
+   ],
+   "unet_tiles": 760
+  }
+ ],
+ "aoi_km2": 2058.54,
+ "valid_km2": 2058.54,
+ "valid_frac_of_aoi": 1.0,
+ "scl_cloud_frac_of_valid": 0.0356,
+ "lake_km2": 3.919,
+ "lake_km2_in_scl_cloud": 0.0,
+ "threshold": 0.9,
+ "ocean_mask": true,
+ "dem_mask": false,
+ "download_MB": 1653.0,
+ "sec": 1272,
+ "sha256": {
+  "2024-01-28_lakes090.tif": "f559387860b19caf130608cf46664dac9e89dd7426bd7b0c9221b2670380ff0c",
+  "2024-01-28_prob.tif": "1ed45e10080e5828d39be25df3f118f0f551ed50005d4a88e9f93e320ff7d4eb",
+  "2024-01-28_scl.tif": "95383022137e2194953a0c4eb1985d61b2bc8522f369a5d02aa6c771b60bb803",
+  "2024-01-28_cloudscl.tif": "1d661d8b5871ae34c8c6897e83067b76eddf704def07679c1900f672740df6af"
+ }
+}

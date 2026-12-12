@@ -1,0 +1,98 @@
+2026-11-28 10:24:26.767430: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-11-28 10:24:26.782858: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.
+2026-11-28 10:24:26.892127: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.
+2026-11-28 10:24:26.953806: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1795886667.026820 1295080 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1795886667.045106 1295080 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1795886667.190635 1295080 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1795886667.190689 1295080 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1795886667.190690 1295080 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1795886667.190692 1295080 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2026-11-28 10:24:27.208116: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX512_FP16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-11-28 10:24:30.863270: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+{"args": {"cache": "runs/2026-11-28_ft/cache", "out": "runs/2026-11-28_ft/seed2", "seed": 2, "epochs": 10, "patience": 3, "lr": 1e-05, "teacher_w": 0.1, "max_steps_per_epoch": 0}, "frozen_layers": 54, "trainable_params": 11875233, "total_params": 27776065, "n_train_points": 320, "train_lake": 92, "train_info": {"n_ai": 320, "n_human_override": 0, "n_human_added": 0, "n_no_crop": 0}, "n_val_points": 63, "val_lake": 10, "val_info": {"n_ai": 63, "n_human_override": 0, "n_human_added": 0, "n_no_crop": 0}, "n_replay_crops": 108, "n_train_human": 1}
+{"val_bce": 0.23409, "val_f1_090": 1.0, "tp": 10, "fp": 0, "fn": 0, "epoch": 0}
+E0000 00:00:1795886683.801691 1295080 meta_optimizer.cc:967] remapper failed: INVALID_ARGUMENT: Mutation::Apply error: fanout 'gradient_tape/model/leaky_re_lu_17/LeakyRelu/LeakyReluGrad' exist for missing node 'model/add_5/add'.
+ep 1 step 0/320 loss [0.0026, 0.0, 0.0001, 0.0026] 3s
+ep 1 step 50/320 loss [0.4578, 0.3797, 0.1519, 0.0629] 33s
+ep 1 step 100/320 loss [0.3663, 0.2993, 0.1273, 0.0542] 64s
+ep 1 step 150/320 loss [0.2992, 0.2382, 0.1244, 0.0486] 96s
+ep 1 step 200/320 loss [0.2826, 0.2228, 0.1259, 0.0472] 132s
+ep 1 step 250/320 loss [0.2695, 0.2105, 0.1264, 0.0464] 170s
+ep 1 step 300/320 loss [0.268, 0.2084, 0.1305, 0.0465] 206s
+{"val_bce": 0.16607, "val_f1_090": 1.0, "tp": 10, "fp": 0, "fn": 0, "epoch": 1, "train_loss": [0.26355, 0.2022, 0.13271, 0.04809], "sec": 231}
+ep 2 step 0/320 loss [0.1331, 0.1047, 0.113, 0.0171] 1s
+ep 2 step 50/320 loss [0.1901, 0.1292, 0.1004, 0.0509] 37s
+ep 2 step 100/320 loss [0.1828, 0.1264, 0.1357, 0.0429] 73s
+ep 2 step 150/320 loss [0.1884, 0.132, 0.1415, 0.0422] 109s
+ep 2 step 200/320 loss [0.2014, 0.1457, 0.1435, 0.0414] 148s
+ep 2 step 250/320 loss [0.1851, 0.1299, 0.1497, 0.0402] 186s
+ep 2 step 300/320 loss [0.173, 0.1206, 0.1398, 0.0384] 221s
+{"val_bce": 0.14821, "val_f1_090": 1.0, "tp": 10, "fp": 0, "fn": 0, "epoch": 2, "train_loss": [0.18349, 0.13164, 0.14027, 0.03782], "sec": 244}
+ep 3 step 0/320 loss [0.0105, 0.0001, 0.0107, 0.0093] 1s
+ep 3 step 50/320 loss [0.0896, 0.042, 0.0979, 0.0378] 37s
+ep 3 step 100/320 loss [0.1004, 0.0491, 0.1188, 0.0395] 71s
+ep 3 step 150/320 loss [0.1313, 0.0787, 0.1388, 0.0387] 106s
+ep 3 step 200/320 loss [0.1441, 0.0879, 0.1532, 0.0409] 142s
+ep 3 step 250/320 loss [0.18, 0.1239, 0.1504, 0.041] 178s
+ep 3 step 300/320 loss [0.1684, 0.1138, 0.1475, 0.0398] 216s
+{"val_bce": 0.13228, "val_f1_090": 0.8889, "tp": 8, "fp": 0, "fn": 2, "epoch": 3, "train_loss": [0.16236, 0.10798, 0.14791, 0.03958], "sec": 242}
+ep 4 step 0/320 loss [0.162, 0.0039, 0.2033, 0.1378] 1s
+ep 4 step 50/320 loss [0.0957, 0.0429, 0.1475, 0.038] 39s
+ep 4 step 100/320 loss [0.0918, 0.0376, 0.1269, 0.0416] 77s
+ep 4 step 150/320 loss [0.1243, 0.0679, 0.1423, 0.0421] 114s
+ep 4 step 200/320 loss [0.1488, 0.0914, 0.1565, 0.0418] 149s
+ep 4 step 250/320 loss [0.1577, 0.1, 0.1663, 0.0412] 181s
+ep 4 step 300/320 loss [0.1513, 0.0934, 0.1679, 0.0411] 213s
+{"val_bce": 0.1452, "val_f1_090": 0.9474, "tp": 9, "fp": 0, "fn": 1, "epoch": 4, "train_loss": [0.15439, 0.09601, 0.17166, 0.04121], "sec": 235}
+ep 5 step 0/320 loss [0.0196, 0.0, 0.0003, 0.0196] 1s
+ep 5 step 50/320 loss [0.1135, 0.0636, 0.1873, 0.0312] 34s
+ep 5 step 100/320 loss [0.1166, 0.063, 0.1787, 0.0357] 69s
+ep 5 step 150/320 loss [0.127, 0.0736, 0.1766, 0.0357] 107s
+ep 5 step 200/320 loss [0.129, 0.0751, 0.1837, 0.0356] 144s
+ep 5 step 250/320 loss [0.1282, 0.0763, 0.1757, 0.0343] 178s
+ep 5 step 300/320 loss [0.1237, 0.0716, 0.1763, 0.0345] 215s
+{"val_bce": 0.1261, "val_f1_090": 0.9474, "tp": 9, "fp": 0, "fn": 1, "epoch": 5, "train_loss": [0.13154, 0.08014, 0.17313, 0.03409], "sec": 239}
+ep 6 step 0/320 loss [0.0235, 0.0022, 0.1574, 0.0055] 1s
+ep 6 step 50/320 loss [0.1364, 0.0748, 0.1763, 0.0439] 35s
+ep 6 step 100/320 loss [0.1435, 0.087, 0.193, 0.0373] 67s
+ep 6 step 150/320 loss [0.1155, 0.0645, 0.1705, 0.0339] 101s
+ep 6 step 200/320 loss [0.1319, 0.0813, 0.1587, 0.0347] 136s
+ep 6 step 250/320 loss [0.1368, 0.0862, 0.1592, 0.0347] 176s
+ep 6 step 300/320 loss [0.1292, 0.0772, 0.1705, 0.0349] 213s
+{"val_bce": 0.10583, "val_f1_090": 0.8889, "tp": 8, "fp": 0, "fn": 2, "epoch": 6, "train_loss": [0.13396, 0.08067, 0.17754, 0.03553], "sec": 238}
+ep 7 step 0/320 loss [0.004, 0.0, 0.0002, 0.004] 1s
+ep 7 step 50/320 loss [0.1695, 0.1162, 0.205, 0.0327] 33s
+ep 7 step 100/320 loss [0.1647, 0.1046, 0.2384, 0.0362] 61s
+ep 7 step 150/320 loss [0.1539, 0.1001, 0.211, 0.0327] 90s
+ep 7 step 200/320 loss [0.1428, 0.0888, 0.2018, 0.0338] 128s
+ep 7 step 250/320 loss [0.1317, 0.0795, 0.1862, 0.0335] 162s
+ep 7 step 300/320 loss [0.13, 0.0763, 0.1805, 0.0356] 197s
+{"val_bce": 0.09911, "val_f1_090": 0.8889, "tp": 8, "fp": 0, "fn": 2, "epoch": 7, "train_loss": [0.13043, 0.07708, 0.18188, 0.03516], "sec": 220}
+ep 8 step 0/320 loss [0.0568, 0.0, 0.0002, 0.0568] 1s
+ep 8 step 50/320 loss [0.1261, 0.0811, 0.1667, 0.0283] 33s
+ep 8 step 100/320 loss [0.146, 0.099, 0.1836, 0.0286] 64s
+ep 8 step 150/320 loss [0.1384, 0.0921, 0.1718, 0.0291] 98s
+ep 8 step 200/320 loss [0.1345, 0.0881, 0.1739, 0.029] 132s
+ep 8 step 250/320 loss [0.1314, 0.0829, 0.1698, 0.0315] 166s
+ep 8 step 300/320 loss [0.1358, 0.0854, 0.1702, 0.0334] 202s
+{"val_bce": 0.09772, "val_f1_090": 0.8889, "tp": 8, "fp": 0, "fn": 2, "epoch": 8, "train_loss": [0.13185, 0.08094, 0.17482, 0.03342], "sec": 223}
+ep 9 step 0/320 loss [0.0399, 0.0051, 0.3206, 0.0028] 1s
+ep 9 step 50/320 loss [0.0846, 0.0294, 0.1495, 0.0402] 29s
+ep 9 step 100/320 loss [0.0988, 0.0473, 0.1952, 0.032] 58s
+ep 9 step 150/320 loss [0.1141, 0.0613, 0.1968, 0.0331] 86s
+ep 9 step 200/320 loss [0.1137, 0.0638, 0.1847, 0.0314] 113s
+ep 9 step 250/320 loss [0.1167, 0.0677, 0.1753, 0.0315] 143s
+ep 9 step 300/320 loss [0.1104, 0.0615, 0.1785, 0.031] 175s
+{"val_bce": 0.07105, "val_f1_090": 0.8889, "tp": 8, "fp": 0, "fn": 2, "epoch": 9, "train_loss": [0.11544, 0.06671, 0.18129, 0.0306], "sec": 195}
+ep 10 step 0/320 loss [0.0435, 0.0002, 0.3006, 0.0132] 1s
+ep 10 step 50/320 loss [0.1203, 0.0785, 0.1433, 0.0275] 29s
+ep 10 step 100/320 loss [0.1058, 0.0596, 0.155, 0.0307] 58s
+ep 10 step 150/320 loss [0.1001, 0.0496, 0.1664, 0.0339] 90s
+ep 10 step 200/320 loss [0.0954, 0.043, 0.171, 0.0353] 933s
+ep 10 step 250/320 loss [0.0976, 0.045, 0.169, 0.0358] 973s
+ep 10 step 300/320 loss [0.1078, 0.0567, 0.1796, 0.0331] 1007s
+{"val_bce": 0.08008, "val_f1_090": 0.8889, "tp": 8, "fp": 0, "fn": 2, "epoch": 10, "train_loss": [0.10656, 0.05533, 0.18131, 0.0331], "sec": 1028}
+best epoch 9 0.07105

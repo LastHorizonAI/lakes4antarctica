@@ -1,0 +1,1674 @@
+{
+ "n_heldout_points": 243,
+ "bootstrap": 20000,
+ "candidates": {
+  "ours_round1": {
+   "DLR_released": {
+    "paper": {
+     "n_sites": 16,
+     "cand": 0.8571,
+     "ref": 0.8811,
+     "diff": -0.024,
+     "ci": [
+      -0.0644,
+      -0.0016
+     ],
+     "verdict": "worse"
+    },
+    "heldout": {
+     "cand": 0.9511,
+     "ref": 0.9412,
+     "diff": 0.0099,
+     "ci": [
+      -0.0371,
+      0.0687
+     ],
+     "verdict": "no detectable difference"
+    }
+   },
+   "moussavi2020": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.878,
+     "ref": 0.8501,
+     "diff": 0.028,
+     "ci": [
+      0.0039,
+      0.0905
+     ],
+     "verdict": "better"
+    },
+    "heldout": {
+     "cand": 0.9511,
+     "ref": 0.975,
+     "diff": -0.0239,
+     "ci": [
+      -0.0632,
+      0.0116
+     ],
+     "verdict": "no detectable difference"
+    }
+   },
+   "corr2022": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.878,
+     "ref": 0.8213,
+     "diff": 0.0568,
+     "ci": [
+      0.0082,
+      0.1288
+     ],
+     "verdict": "better"
+    },
+    "heldout": {
+     "cand": 0.9511,
+     "ref": 0.9816,
+     "diff": -0.0305,
+     "ci": [
+      -0.0691,
+      -0.0033
+     ],
+     "verdict": "worse"
+    }
+   },
+   "stokes2019": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.878,
+     "ref": 0.7789,
+     "diff": 0.0991,
+     "ci": [
+      0.0108,
+      0.2841
+     ],
+     "verdict": "better"
+    },
+    "heldout": {
+     "cand": 0.9511,
+     "ref": 0.9639,
+     "diff": -0.0128,
+     "ci": [
+      -0.0519,
+      0.024
+     ],
+     "verdict": "no detectable difference"
+    }
+   },
+   "ndwiice025": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.878,
+     "ref": 0.6996,
+     "diff": 0.1784,
+     "ci": [
+      0.077,
+      0.3891
+     ],
+     "verdict": "better"
+    },
+    "heldout": {
+     "cand": 0.9511,
+     "ref": 0.8844,
+     "diff": 0.0667,
+     "ci": [
+      0.0293,
+      0.1218
+     ],
+     "verdict": "better"
+    }
+   },
+   "chudley2026": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.878,
+     "ref": 0.727,
+     "diff": 0.151,
+     "ci": [
+      0.0649,
+      0.2965
+     ],
+     "verdict": "better"
+    },
+    "heldout": {
+     "cand": 0.9511,
+     "ref": 0.831,
+     "diff": 0.1201,
+     "ci": [
+      0.0588,
+      0.2134
+     ],
+     "verdict": "better"
+    }
+   },
+   "WIN_vs_all": false
+  },
+  "ours_round2": {
+   "DLR_released": {
+    "paper": {
+     "n_sites": 16,
+     "cand": 0.8492,
+     "ref": 0.8811,
+     "diff": -0.0319,
+     "ci": [
+      -0.075,
+      -0.0079
+     ],
+     "verdict": "worse"
+    },
+    "heldout": {
+     "cand": 0.9281,
+     "ref": 0.9412,
+     "diff": -0.0131,
+     "ci": [
+      -0.0856,
+      0.055
+     ],
+     "verdict": "no detectable difference"
+    }
+   },
+   "moussavi2020": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.8717,
+     "ref": 0.8501,
+     "diff": 0.0217,
+     "ci": [
+      -0.0041,
+      0.0867
+     ],
+     "verdict": "no detectable difference"
+    },
+    "heldout": {
+     "cand": 0.9281,
+     "ref": 0.975,
+     "diff": -0.0469,
+     "ci": [
+      -0.094,
+      -0.0167
+     ],
+     "verdict": "worse"
+    }
+   },
+   "corr2022": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.8717,
+     "ref": 0.8213,
+     "diff": 0.0505,
+     "ci": [
+      -0.0001,
+      0.125
+     ],
+     "verdict": "no detectable difference"
+    },
+    "heldout": {
+     "cand": 0.9281,
+     "ref": 0.9816,
+     "diff": -0.0535,
+     "ci": [
+      -0.1164,
+      -0.0127
+     ],
+     "verdict": "worse"
+    }
+   },
+   "stokes2019": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.8717,
+     "ref": 0.7789,
+     "diff": 0.0928,
+     "ci": [
+      0.0031,
+      0.2793
+     ],
+     "verdict": "better"
+    },
+    "heldout": {
+     "cand": 0.9281,
+     "ref": 0.9639,
+     "diff": -0.0358,
+     "ci": [
+      -0.0989,
+      0.0138
+     ],
+     "verdict": "no detectable difference"
+    }
+   },
+   "ndwiice025": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.8717,
+     "ref": 0.6996,
+     "diff": 0.1721,
+     "ci": [
+      0.0709,
+      0.3834
+     ],
+     "verdict": "better"
+    },
+    "heldout": {
+     "cand": 0.9281,
+     "ref": 0.8844,
+     "diff": 0.0438,
+     "ci": [
+      0.0,
+      0.0968
+     ],
+     "verdict": "no detectable difference"
+    }
+   },
+   "chudley2026": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.8717,
+     "ref": 0.727,
+     "diff": 0.1447,
+     "ci": [
+      0.0601,
+      0.2891
+     ],
+     "verdict": "better"
+    },
+    "heldout": {
+     "cand": 0.9281,
+     "ref": 0.831,
+     "diff": 0.0971,
+     "ci": [
+      0.0368,
+      0.1823
+     ],
+     "verdict": "better"
+    }
+   },
+   "WIN_vs_all": false
+  },
+  "ens_r1": {
+   "DLR_released": {
+    "paper": {
+     "n_sites": 16,
+     "cand": 0.8587,
+     "ref": 0.8811,
+     "diff": -0.0224,
+     "ci": [
+      -0.063,
+      0.0012
+     ],
+     "verdict": "no detectable difference"
+    },
+    "heldout": {
+     "cand": 0.9487,
+     "ref": 0.9412,
+     "diff": 0.0075,
+     "ci": [
+      -0.0427,
+      0.0688
+     ],
+     "verdict": "no detectable difference"
+    }
+   },
+   "moussavi2020": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.8797,
+     "ref": 0.8501,
+     "diff": 0.0296,
+     "ci": [
+      0.0046,
+      0.0947
+     ],
+     "verdict": "better"
+    },
+    "heldout": {
+     "cand": 0.9487,
+     "ref": 0.975,
+     "diff": -0.0263,
+     "ci": [
+      -0.0727,
+      0.0162
+     ],
+     "verdict": "no detectable difference"
+    }
+   },
+   "corr2022": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.8797,
+     "ref": 0.8213,
+     "diff": 0.0584,
+     "ci": [
+      0.0087,
+      0.1334
+     ],
+     "verdict": "better"
+    },
+    "heldout": {
+     "cand": 0.9487,
+     "ref": 0.9816,
+     "diff": -0.0329,
+     "ci": [
+      -0.0769,
+      -0.0007
+     ],
+     "verdict": "worse"
+    }
+   },
+   "stokes2019": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.8797,
+     "ref": 0.7789,
+     "diff": 0.1007,
+     "ci": [
+      0.0113,
+      0.2885
+     ],
+     "verdict": "better"
+    },
+    "heldout": {
+     "cand": 0.9487,
+     "ref": 0.9639,
+     "diff": -0.0151,
+     "ci": [
+      -0.0629,
+      0.0266
+     ],
+     "verdict": "no detectable difference"
+    }
+   },
+   "ndwiice025": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.8797,
+     "ref": 0.6996,
+     "diff": 0.1801,
+     "ci": [
+      0.0778,
+      0.3938
+     ],
+     "verdict": "better"
+    },
+    "heldout": {
+     "cand": 0.9487,
+     "ref": 0.8844,
+     "diff": 0.0644,
+     "ci": [
+      0.0224,
+      0.1226
+     ],
+     "verdict": "better"
+    }
+   },
+   "chudley2026": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.8797,
+     "ref": 0.727,
+     "diff": 0.1526,
+     "ci": [
+      0.0663,
+      0.3002
+     ],
+     "verdict": "better"
+    },
+    "heldout": {
+     "cand": 0.9487,
+     "ref": 0.831,
+     "diff": 0.1177,
+     "ci": [
+      0.0566,
+      0.2118
+     ],
+     "verdict": "better"
+    }
+   },
+   "WIN_vs_all": false
+  },
+  "ens_r2": {
+   "DLR_released": {
+    "paper": {
+     "n_sites": 16,
+     "cand": 0.8503,
+     "ref": 0.8811,
+     "diff": -0.0308,
+     "ci": [
+      -0.0745,
+      -0.0061
+     ],
+     "verdict": "worse"
+    },
+    "heldout": {
+     "cand": 0.9281,
+     "ref": 0.9412,
+     "diff": -0.0131,
+     "ci": [
+      -0.0856,
+      0.055
+     ],
+     "verdict": "no detectable difference"
+    }
+   },
+   "moussavi2020": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.873,
+     "ref": 0.8501,
+     "diff": 0.0229,
+     "ci": [
+      -0.0036,
+      0.0888
+     ],
+     "verdict": "no detectable difference"
+    },
+    "heldout": {
+     "cand": 0.9281,
+     "ref": 0.975,
+     "diff": -0.0469,
+     "ci": [
+      -0.094,
+      -0.0167
+     ],
+     "verdict": "worse"
+    }
+   },
+   "corr2022": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.873,
+     "ref": 0.8213,
+     "diff": 0.0517,
+     "ci": [
+      0.0004,
+      0.1278
+     ],
+     "verdict": "better"
+    },
+    "heldout": {
+     "cand": 0.9281,
+     "ref": 0.9816,
+     "diff": -0.0535,
+     "ci": [
+      -0.1164,
+      -0.0127
+     ],
+     "verdict": "worse"
+    }
+   },
+   "stokes2019": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.873,
+     "ref": 0.7789,
+     "diff": 0.094,
+     "ci": [
+      0.0036,
+      0.2815
+     ],
+     "verdict": "better"
+    },
+    "heldout": {
+     "cand": 0.9281,
+     "ref": 0.9639,
+     "diff": -0.0358,
+     "ci": [
+      -0.0989,
+      0.0138
+     ],
+     "verdict": "no detectable difference"
+    }
+   },
+   "ndwiice025": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.873,
+     "ref": 0.6996,
+     "diff": 0.1734,
+     "ci": [
+      0.0717,
+      0.3853
+     ],
+     "verdict": "better"
+    },
+    "heldout": {
+     "cand": 0.9281,
+     "ref": 0.8844,
+     "diff": 0.0438,
+     "ci": [
+      0.0,
+      0.0968
+     ],
+     "verdict": "no detectable difference"
+    }
+   },
+   "chudley2026": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.873,
+     "ref": 0.727,
+     "diff": 0.1459,
+     "ci": [
+      0.0611,
+      0.2911
+     ],
+     "verdict": "better"
+    },
+    "heldout": {
+     "cand": 0.9281,
+     "ref": 0.831,
+     "diff": 0.0971,
+     "ci": [
+      0.0368,
+      0.1823
+     ],
+     "verdict": "better"
+    }
+   },
+   "WIN_vs_all": false
+  },
+  "ens_all6": {
+   "DLR_released": {
+    "paper": {
+     "n_sites": 16,
+     "cand": 0.8548,
+     "ref": 0.8811,
+     "diff": -0.0263,
+     "ci": [
+      -0.0685,
+      -0.0023
+     ],
+     "verdict": "worse"
+    },
+    "heldout": {
+     "cand": 0.9281,
+     "ref": 0.9412,
+     "diff": -0.0131,
+     "ci": [
+      -0.0856,
+      0.055
+     ],
+     "verdict": "no detectable difference"
+    }
+   },
+   "moussavi2020": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.8766,
+     "ref": 0.8501,
+     "diff": 0.0266,
+     "ci": [
+      0.0008,
+      0.0923
+     ],
+     "verdict": "better"
+    },
+    "heldout": {
+     "cand": 0.9281,
+     "ref": 0.975,
+     "diff": -0.0469,
+     "ci": [
+      -0.094,
+      -0.0167
+     ],
+     "verdict": "worse"
+    }
+   },
+   "corr2022": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.8766,
+     "ref": 0.8213,
+     "diff": 0.0554,
+     "ci": [
+      0.0048,
+      0.1312
+     ],
+     "verdict": "better"
+    },
+    "heldout": {
+     "cand": 0.9281,
+     "ref": 0.9816,
+     "diff": -0.0535,
+     "ci": [
+      -0.1164,
+      -0.0127
+     ],
+     "verdict": "worse"
+    }
+   },
+   "stokes2019": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.8766,
+     "ref": 0.7789,
+     "diff": 0.0977,
+     "ci": [
+      0.0077,
+      0.2853
+     ],
+     "verdict": "better"
+    },
+    "heldout": {
+     "cand": 0.9281,
+     "ref": 0.9639,
+     "diff": -0.0358,
+     "ci": [
+      -0.0989,
+      0.0138
+     ],
+     "verdict": "no detectable difference"
+    }
+   },
+   "ndwiice025": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.8766,
+     "ref": 0.6996,
+     "diff": 0.177,
+     "ci": [
+      0.075,
+      0.39
+     ],
+     "verdict": "better"
+    },
+    "heldout": {
+     "cand": 0.9281,
+     "ref": 0.8844,
+     "diff": 0.0438,
+     "ci": [
+      0.0,
+      0.0968
+     ],
+     "verdict": "no detectable difference"
+    }
+   },
+   "chudley2026": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.8766,
+     "ref": 0.727,
+     "diff": 0.1496,
+     "ci": [
+      0.064,
+      0.2963
+     ],
+     "verdict": "better"
+    },
+    "heldout": {
+     "cand": 0.9281,
+     "ref": 0.831,
+     "diff": 0.0971,
+     "ci": [
+      0.0368,
+      0.1823
+     ],
+     "verdict": "better"
+    }
+   },
+   "WIN_vs_all": false
+  },
+  "r1_seed0": {
+   "DLR_released": {
+    "paper": {
+     "n_sites": 16,
+     "cand": 0.8597,
+     "ref": 0.8811,
+     "diff": -0.0213,
+     "ci": [
+      -0.0556,
+      -0.0004
+     ],
+     "verdict": "worse"
+    },
+    "heldout": {
+     "cand": 0.9487,
+     "ref": 0.9412,
+     "diff": 0.0075,
+     "ci": [
+      -0.0484,
+      0.0697
+     ],
+     "verdict": "no detectable difference"
+    }
+   },
+   "moussavi2020": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.8806,
+     "ref": 0.8501,
+     "diff": 0.0305,
+     "ci": [
+      0.0052,
+      0.098
+     ],
+     "verdict": "better"
+    },
+    "heldout": {
+     "cand": 0.9487,
+     "ref": 0.975,
+     "diff": -0.0263,
+     "ci": [
+      -0.0681,
+      0.0
+     ],
+     "verdict": "no detectable difference"
+    }
+   },
+   "corr2022": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.8806,
+     "ref": 0.8213,
+     "diff": 0.0593,
+     "ci": [
+      0.0111,
+      0.1312
+     ],
+     "verdict": "better"
+    },
+    "heldout": {
+     "cand": 0.9487,
+     "ref": 0.9816,
+     "diff": -0.0329,
+     "ci": [
+      -0.0809,
+      -0.0007
+     ],
+     "verdict": "worse"
+    }
+   },
+   "stokes2019": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.8806,
+     "ref": 0.7789,
+     "diff": 0.1017,
+     "ci": [
+      0.014,
+      0.2877
+     ],
+     "verdict": "better"
+    },
+    "heldout": {
+     "cand": 0.9487,
+     "ref": 0.9639,
+     "diff": -0.0151,
+     "ci": [
+      -0.06,
+      0.0236
+     ],
+     "verdict": "no detectable difference"
+    }
+   },
+   "ndwiice025": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.8806,
+     "ref": 0.6996,
+     "diff": 0.181,
+     "ci": [
+      0.08,
+      0.3925
+     ],
+     "verdict": "better"
+    },
+    "heldout": {
+     "cand": 0.9487,
+     "ref": 0.8844,
+     "diff": 0.0644,
+     "ci": [
+      0.0289,
+      0.1162
+     ],
+     "verdict": "better"
+    }
+   },
+   "chudley2026": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.8806,
+     "ref": 0.727,
+     "diff": 0.1536,
+     "ci": [
+      0.0683,
+      0.2994
+     ],
+     "verdict": "better"
+    },
+    "heldout": {
+     "cand": 0.9487,
+     "ref": 0.831,
+     "diff": 0.1177,
+     "ci": [
+      0.0573,
+      0.2084
+     ],
+     "verdict": "better"
+    }
+   },
+   "WIN_vs_all": false
+  },
+  "r2_seed0": {
+   "DLR_released": {
+    "paper": {
+     "n_sites": 16,
+     "cand": 0.8527,
+     "ref": 0.8811,
+     "diff": -0.0284,
+     "ci": [
+      -0.0678,
+      -0.0042
+     ],
+     "verdict": "worse"
+    },
+    "heldout": {
+     "cand": 0.9281,
+     "ref": 0.9412,
+     "diff": -0.0131,
+     "ci": [
+      -0.0856,
+      0.055
+     ],
+     "verdict": "no detectable difference"
+    }
+   },
+   "moussavi2020": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.8745,
+     "ref": 0.8501,
+     "diff": 0.0244,
+     "ci": [
+      -0.0032,
+      0.0908
+     ],
+     "verdict": "no detectable difference"
+    },
+    "heldout": {
+     "cand": 0.9281,
+     "ref": 0.975,
+     "diff": -0.0469,
+     "ci": [
+      -0.094,
+      -0.0167
+     ],
+     "verdict": "worse"
+    }
+   },
+   "corr2022": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.8745,
+     "ref": 0.8213,
+     "diff": 0.0532,
+     "ci": [
+      0.0021,
+      0.1267
+     ],
+     "verdict": "better"
+    },
+    "heldout": {
+     "cand": 0.9281,
+     "ref": 0.9816,
+     "diff": -0.0535,
+     "ci": [
+      -0.1164,
+      -0.0127
+     ],
+     "verdict": "worse"
+    }
+   },
+   "stokes2019": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.8745,
+     "ref": 0.7789,
+     "diff": 0.0955,
+     "ci": [
+      0.006,
+      0.28
+     ],
+     "verdict": "better"
+    },
+    "heldout": {
+     "cand": 0.9281,
+     "ref": 0.9639,
+     "diff": -0.0358,
+     "ci": [
+      -0.0989,
+      0.0138
+     ],
+     "verdict": "no detectable difference"
+    }
+   },
+   "ndwiice025": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.8745,
+     "ref": 0.6996,
+     "diff": 0.1748,
+     "ci": [
+      0.0746,
+      0.3833
+     ],
+     "verdict": "better"
+    },
+    "heldout": {
+     "cand": 0.9281,
+     "ref": 0.8844,
+     "diff": 0.0438,
+     "ci": [
+      0.0,
+      0.0968
+     ],
+     "verdict": "no detectable difference"
+    }
+   },
+   "chudley2026": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.8745,
+     "ref": 0.727,
+     "diff": 0.1474,
+     "ci": [
+      0.0642,
+      0.2894
+     ],
+     "verdict": "better"
+    },
+    "heldout": {
+     "cand": 0.9281,
+     "ref": 0.831,
+     "diff": 0.0971,
+     "ci": [
+      0.0368,
+      0.1823
+     ],
+     "verdict": "better"
+    }
+   },
+   "WIN_vs_all": false
+  },
+  "r1_seed1": {
+   "DLR_released": {
+    "paper": {
+     "n_sites": 16,
+     "cand": 0.865,
+     "ref": 0.8811,
+     "diff": -0.0161,
+     "ci": [
+      -0.0454,
+      0.0018
+     ],
+     "verdict": "no detectable difference"
+    },
+    "heldout": {
+     "cand": 0.9686,
+     "ref": 0.9412,
+     "diff": 0.0274,
+     "ci": [
+      -0.0151,
+      0.0871
+     ],
+     "verdict": "no detectable difference"
+    }
+   },
+   "moussavi2020": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.8844,
+     "ref": 0.8501,
+     "diff": 0.0343,
+     "ci": [
+      0.0116,
+      0.1058
+     ],
+     "verdict": "better"
+    },
+    "heldout": {
+     "cand": 0.9686,
+     "ref": 0.975,
+     "diff": -0.0064,
+     "ci": [
+      -0.0417,
+      0.0314
+     ],
+     "verdict": "no detectable difference"
+    }
+   },
+   "corr2022": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.8844,
+     "ref": 0.8213,
+     "diff": 0.0631,
+     "ci": [
+      0.0181,
+      0.135
+     ],
+     "verdict": "better"
+    },
+    "heldout": {
+     "cand": 0.9686,
+     "ref": 0.9816,
+     "diff": -0.013,
+     "ci": [
+      -0.0454,
+      0.0093
+     ],
+     "verdict": "no detectable difference"
+    }
+   },
+   "stokes2019": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.8844,
+     "ref": 0.7789,
+     "diff": 0.1055,
+     "ci": [
+      0.0185,
+      0.295
+     ],
+     "verdict": "better"
+    },
+    "heldout": {
+     "cand": 0.9686,
+     "ref": 0.9639,
+     "diff": 0.0047,
+     "ci": [
+      -0.0273,
+      0.0385
+     ],
+     "verdict": "no detectable difference"
+    }
+   },
+   "ndwiice025": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.8844,
+     "ref": 0.6996,
+     "diff": 0.1848,
+     "ci": [
+      0.0813,
+      0.4034
+     ],
+     "verdict": "better"
+    },
+    "heldout": {
+     "cand": 0.9686,
+     "ref": 0.8844,
+     "diff": 0.0842,
+     "ci": [
+      0.0438,
+      0.1477
+     ],
+     "verdict": "better"
+    }
+   },
+   "chudley2026": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.8844,
+     "ref": 0.727,
+     "diff": 0.1574,
+     "ci": [
+      0.0677,
+      0.311
+     ],
+     "verdict": "better"
+    },
+    "heldout": {
+     "cand": 0.9686,
+     "ref": 0.831,
+     "diff": 0.1376,
+     "ci": [
+      0.0721,
+      0.2406
+     ],
+     "verdict": "better"
+    }
+   },
+   "WIN_vs_all": false
+  },
+  "r2_seed1": {
+   "DLR_released": {
+    "paper": {
+     "n_sites": 16,
+     "cand": 0.8531,
+     "ref": 0.8811,
+     "diff": -0.028,
+     "ci": [
+      -0.0652,
+      -0.0095
+     ],
+     "verdict": "worse"
+    },
+    "heldout": {
+     "cand": 0.9281,
+     "ref": 0.9412,
+     "diff": -0.0131,
+     "ci": [
+      -0.0856,
+      0.055
+     ],
+     "verdict": "no detectable difference"
+    }
+   },
+   "moussavi2020": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.875,
+     "ref": 0.8501,
+     "diff": 0.0249,
+     "ci": [
+      0.0028,
+      0.0926
+     ],
+     "verdict": "better"
+    },
+    "heldout": {
+     "cand": 0.9281,
+     "ref": 0.975,
+     "diff": -0.0469,
+     "ci": [
+      -0.094,
+      -0.0167
+     ],
+     "verdict": "worse"
+    }
+   },
+   "corr2022": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.875,
+     "ref": 0.8213,
+     "diff": 0.0537,
+     "ci": [
+      0.0081,
+      0.1264
+     ],
+     "verdict": "better"
+    },
+    "heldout": {
+     "cand": 0.9281,
+     "ref": 0.9816,
+     "diff": -0.0535,
+     "ci": [
+      -0.1164,
+      -0.0127
+     ],
+     "verdict": "worse"
+    }
+   },
+   "stokes2019": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.875,
+     "ref": 0.7789,
+     "diff": 0.0961,
+     "ci": [
+      0.0074,
+      0.2871
+     ],
+     "verdict": "better"
+    },
+    "heldout": {
+     "cand": 0.9281,
+     "ref": 0.9639,
+     "diff": -0.0358,
+     "ci": [
+      -0.0989,
+      0.0138
+     ],
+     "verdict": "no detectable difference"
+    }
+   },
+   "ndwiice025": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.875,
+     "ref": 0.6996,
+     "diff": 0.1754,
+     "ci": [
+      0.0713,
+      0.3932
+     ],
+     "verdict": "better"
+    },
+    "heldout": {
+     "cand": 0.9281,
+     "ref": 0.8844,
+     "diff": 0.0438,
+     "ci": [
+      0.0,
+      0.0968
+     ],
+     "verdict": "no detectable difference"
+    }
+   },
+   "chudley2026": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.875,
+     "ref": 0.727,
+     "diff": 0.148,
+     "ci": [
+      0.0584,
+      0.301
+     ],
+     "verdict": "better"
+    },
+    "heldout": {
+     "cand": 0.9281,
+     "ref": 0.831,
+     "diff": 0.0971,
+     "ci": [
+      0.0368,
+      0.1823
+     ],
+     "verdict": "better"
+    }
+   },
+   "WIN_vs_all": false
+  },
+  "r1_seed2": {
+   "DLR_released": {
+    "paper": {
+     "n_sites": 16,
+     "cand": 0.8465,
+     "ref": 0.8811,
+     "diff": -0.0346,
+     "ci": [
+      -0.094,
+      -0.0051
+     ],
+     "verdict": "worse"
+    },
+    "heldout": {
+     "cand": 0.9359,
+     "ref": 0.9412,
+     "diff": -0.0053,
+     "ci": [
+      -0.0565,
+      0.0544
+     ],
+     "verdict": "no detectable difference"
+    }
+   },
+   "moussavi2020": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.8691,
+     "ref": 0.8501,
+     "diff": 0.019,
+     "ci": [
+      -0.0068,
+      0.0738
+     ],
+     "verdict": "no detectable difference"
+    },
+    "heldout": {
+     "cand": 0.9359,
+     "ref": 0.975,
+     "diff": -0.0391,
+     "ci": [
+      -0.0893,
+      0.007
+     ],
+     "verdict": "no detectable difference"
+    }
+   },
+   "corr2022": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.8691,
+     "ref": 0.8213,
+     "diff": 0.0478,
+     "ci": [
+      -0.0064,
+      0.1216
+     ],
+     "verdict": "no detectable difference"
+    },
+    "heldout": {
+     "cand": 0.9359,
+     "ref": 0.9816,
+     "diff": -0.0457,
+     "ci": [
+      -0.0942,
+      -0.0113
+     ],
+     "verdict": "worse"
+    }
+   },
+   "stokes2019": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.8691,
+     "ref": 0.7789,
+     "diff": 0.0901,
+     "ci": [
+      -0.0012,
+      0.2711
+     ],
+     "verdict": "no detectable difference"
+    },
+    "heldout": {
+     "cand": 0.9359,
+     "ref": 0.9639,
+     "diff": -0.028,
+     "ci": [
+      -0.0782,
+      0.0162
+     ],
+     "verdict": "no detectable difference"
+    }
+   },
+   "ndwiice025": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.8691,
+     "ref": 0.6996,
+     "diff": 0.1695,
+     "ci": [
+      0.0698,
+      0.373
+     ],
+     "verdict": "better"
+    },
+    "heldout": {
+     "cand": 0.9359,
+     "ref": 0.8844,
+     "diff": 0.0515,
+     "ci": [
+      0.0082,
+      0.1097
+     ],
+     "verdict": "better"
+    }
+   },
+   "chudley2026": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.8691,
+     "ref": 0.727,
+     "diff": 0.1421,
+     "ci": [
+      0.0575,
+      0.2796
+     ],
+     "verdict": "better"
+    },
+    "heldout": {
+     "cand": 0.9359,
+     "ref": 0.831,
+     "diff": 0.1049,
+     "ci": [
+      0.0433,
+      0.1947
+     ],
+     "verdict": "better"
+    }
+   },
+   "WIN_vs_all": false
+  },
+  "r2_seed2": {
+   "DLR_released": {
+    "paper": {
+     "n_sites": 16,
+     "cand": 0.8418,
+     "ref": 0.8811,
+     "diff": -0.0393,
+     "ci": [
+      -0.0929,
+      -0.009
+     ],
+     "verdict": "worse"
+    },
+    "heldout": {
+     "cand": 0.9281,
+     "ref": 0.9412,
+     "diff": -0.0131,
+     "ci": [
+      -0.0856,
+      0.055
+     ],
+     "verdict": "no detectable difference"
+    }
+   },
+   "moussavi2020": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.8658,
+     "ref": 0.8501,
+     "diff": 0.0157,
+     "ci": [
+      -0.0133,
+      0.0785
+     ],
+     "verdict": "no detectable difference"
+    },
+    "heldout": {
+     "cand": 0.9281,
+     "ref": 0.975,
+     "diff": -0.0469,
+     "ci": [
+      -0.094,
+      -0.0167
+     ],
+     "verdict": "worse"
+    }
+   },
+   "corr2022": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.8658,
+     "ref": 0.8213,
+     "diff": 0.0445,
+     "ci": [
+      -0.0111,
+      0.1224
+     ],
+     "verdict": "no detectable difference"
+    },
+    "heldout": {
+     "cand": 0.9281,
+     "ref": 0.9816,
+     "diff": -0.0535,
+     "ci": [
+      -0.1164,
+      -0.0127
+     ],
+     "verdict": "worse"
+    }
+   },
+   "stokes2019": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.8658,
+     "ref": 0.7789,
+     "diff": 0.0868,
+     "ci": [
+      -0.0059,
+      0.2728
+     ],
+     "verdict": "no detectable difference"
+    },
+    "heldout": {
+     "cand": 0.9281,
+     "ref": 0.9639,
+     "diff": -0.0358,
+     "ci": [
+      -0.0989,
+      0.0138
+     ],
+     "verdict": "no detectable difference"
+    }
+   },
+   "ndwiice025": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.8658,
+     "ref": 0.6996,
+     "diff": 0.1662,
+     "ci": [
+      0.0661,
+      0.3735
+     ],
+     "verdict": "better"
+    },
+    "heldout": {
+     "cand": 0.9281,
+     "ref": 0.8844,
+     "diff": 0.0438,
+     "ci": [
+      0.0,
+      0.0968
+     ],
+     "verdict": "no detectable difference"
+    }
+   },
+   "chudley2026": {
+    "paper": {
+     "n_sites": 13,
+     "cand": 0.8658,
+     "ref": 0.727,
+     "diff": 0.1387,
+     "ci": [
+      0.0565,
+      0.2783
+     ],
+     "verdict": "better"
+    },
+    "heldout": {
+     "cand": 0.9281,
+     "ref": 0.831,
+     "diff": 0.0971,
+     "ci": [
+      0.0368,
+      0.1823
+     ],
+     "verdict": "better"
+    }
+   },
+   "WIN_vs_all": false
+  }
+ },
+ "dlr_vs_public": {
+  "moussavi2020": {
+   "paper": {
+    "n_sites": 13,
+    "cand": 0.9018,
+    "ref": 0.8501,
+    "diff": 0.0518,
+    "ci": [
+     0.0265,
+     0.1579
+    ],
+    "verdict": "better"
+   },
+   "heldout": {
+    "cand": 0.9412,
+    "ref": 0.975,
+    "diff": -0.0338,
+    "ci": [
+     -0.1061,
+     0.0277
+    ],
+    "verdict": "no detectable difference"
+   }
+  },
+  "corr2022": {
+   "paper": {
+    "n_sites": 13,
+    "cand": 0.9018,
+    "ref": 0.8213,
+    "diff": 0.0806,
+    "ci": [
+     0.0427,
+     0.1589
+    ],
+    "verdict": "better"
+   },
+   "heldout": {
+    "cand": 0.9412,
+    "ref": 0.9816,
+    "diff": -0.0404,
+    "ci": [
+     -0.1081,
+     0.0039
+    ],
+    "verdict": "no detectable difference"
+   }
+  },
+  "stokes2019": {
+   "paper": {
+    "n_sites": 13,
+    "cand": 0.9018,
+    "ref": 0.7789,
+    "diff": 0.1229,
+    "ci": [
+     0.0392,
+     0.3236
+    ],
+    "verdict": "better"
+   },
+   "heldout": {
+    "cand": 0.9412,
+    "ref": 0.9639,
+    "diff": -0.0227,
+    "ci": [
+     -0.0808,
+     0.021
+    ],
+    "verdict": "no detectable difference"
+   }
+  },
+  "ndwiice025": {
+   "paper": {
+    "n_sites": 13,
+    "cand": 0.9018,
+    "ref": 0.6996,
+    "diff": 0.2022,
+    "ci": [
+     0.0917,
+     0.4382
+    ],
+    "verdict": "better"
+   },
+   "heldout": {
+    "cand": 0.9412,
+    "ref": 0.8844,
+    "diff": 0.0568,
+    "ci": [
+     -0.0101,
+     0.132
+    ],
+    "verdict": "no detectable difference"
+   }
+  },
+  "chudley2026": {
+   "paper": {
+    "n_sites": 13,
+    "cand": 0.9018,
+    "ref": 0.727,
+    "diff": 0.1748,
+    "ci": [
+     0.0759,
+     0.3493
+    ],
+    "verdict": "better"
+   },
+   "heldout": {
+    "cand": 0.9412,
+    "ref": 0.831,
+    "diff": 0.1102,
+    "ci": [
+     0.026,
+     0.2157
+    ],
+    "verdict": "better"
+   }
+  }
+ }
+}

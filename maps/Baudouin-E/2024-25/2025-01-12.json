@@ -1,0 +1,51 @@
+{
+ "shelf": "Baudouin-E",
+ "provisional": true,
+ "date": "2025-01-12",
+ "season": "2024-25",
+ "tiles": [
+  {
+   "item": "S2B_35DPC_20250112_0_L2A",
+   "product_uri": "S2B_MSIL2A_20250112T063829_N0511_R091_T35DPC_20250112T075844.SAFE",
+   "baseline": "05.11",
+   "tile_cloud_cover": 24.802656,
+   "offsets": [
+    0.0
+   ],
+   "offset_reasons": [
+    "baseline 5.11; 100.0% of B11 DN<1000 -> offset already removed (flag=True)"
+   ],
+   "unet_tiles": 464
+  },
+  {
+   "item": "S2B_36DVH_20250112_0_L2A",
+   "product_uri": "S2B_MSIL2A_20250112T063829_N0511_R091_T36DVH_20250112T075844.SAFE",
+   "baseline": "05.11",
+   "tile_cloud_cover": 10.04281,
+   "offsets": [
+    0.0
+   ],
+   "offset_reasons": [
+    "baseline 5.11; 100.0% of B11 DN<1000 -> offset already removed (flag=True)"
+   ],
+   "unet_tiles": 760
+  }
+ ],
+ "aoi_km2": 2058.54,
+ "valid_km2": 2058.54,
+ "valid_frac_of_aoi": 1.0,
+ "scl_cloud_frac_of_valid": 0.0334,
+ "lake_km2": 285.832,
+ "lake_km2_in_scl_cloud": 9.189,
+ "threshold": 0.9,
+ "ocean_mask": true,
+ "dem_mask": false,
+ "download_MB": 1411.5,
+ "sec": 294,
+ "sha256": {
+  "2025-01-12_lakes090.tif": "4d139f7efd94aad701b69d1cea3a40effdef25992eab15dbcc6f7c0887c3a770",
+  "2025-01-12_prob.tif": "edaf0bd5b87e7e24c4821345d2b9c2d8d946d004399dd8425ea4deb56f320331",
+  "2025-01-12_scl.tif": "c4a2c6bb148996059906ef03250dfbe486b50e150e0ede46bcbadd7ae3bb37f4",
+  "2025-01-12_cloudscl.tif": "da891a915bafb79a31117c3988d3158a0402833fbc38b02749c19356b82db961"
+ }
+}

@@ -1,0 +1,168 @@
+{
+ "val_model": {
+  "n": 46,
+  "n_lake": 4,
+  "sweep": [
+   {
+    "t": 0.3,
+    "tp": 4,
+    "fp": 12,
+    "fn": 0,
+    "f1": 0.4
+   },
+   {
+    "t": 0.5,
+    "tp": 4,
+    "fp": 7,
+    "fn": 0,
+    "f1": 0.533
+   },
+   {
+    "t": 0.7,
+    "tp": 4,
+    "fp": 2,
+    "fn": 0,
+    "f1": 0.8
+   },
+   {
+    "t": 0.8,
+    "tp": 4,
+    "fp": 0,
+    "fn": 0,
+    "f1": 1.0
+   },
+   {
+    "t": 0.9,
+    "tp": 4,
+    "fp": 0,
+    "fn": 0,
+    "f1": 1.0
+   },
+   {
+    "t": 0.95,
+    "tp": 4,
+    "fp": 0,
+    "fn": 0,
+    "f1": 1.0
+   },
+   {
+    "t": 0.99,
+    "tp": 2,
+    "fp": 0,
+    "fn": 2,
+    "f1": 0.667
+   }
+  ]
+ },
+ "train+val_model": {
+  "n": 305,
+  "n_lake": 65,
+  "sweep": [
+   {
+    "t": 0.3,
+    "tp": 63,
+    "fp": 64,
+    "fn": 2,
+    "f1": 0.656
+   },
+   {
+    "t": 0.5,
+    "tp": 59,
+    "fp": 42,
+    "fn": 6,
+    "f1": 0.711
+   },
+   {
+    "t": 0.7,
+    "tp": 56,
+    "fp": 25,
+    "fn": 9,
+    "f1": 0.767
+   },
+   {
+    "t": 0.8,
+    "tp": 52,
+    "fp": 21,
+    "fn": 13,
+    "f1": 0.754
+   },
+   {
+    "t": 0.9,
+    "tp": 46,
+    "fp": 13,
+    "fn": 19,
+    "f1": 0.742
+   },
+   {
+    "t": 0.95,
+    "tp": 41,
+    "fp": 1,
+    "fn": 24,
+    "f1": 0.766
+   },
+   {
+    "t": 0.99,
+    "tp": 26,
+    "fp": 0,
+    "fn": 39,
+    "f1": 0.571
+   }
+  ]
+ },
+ "train+val_model+reviewer_a": {
+  "n": 365,
+  "n_lake": 96,
+  "sweep": [
+   {
+    "t": 0.3,
+    "tp": 94,
+    "fp": 73,
+    "fn": 2,
+    "f1": 0.715
+   },
+   {
+    "t": 0.5,
+    "tp": 90,
+    "fp": 49,
+    "fn": 6,
+    "f1": 0.766
+   },
+   {
+    "t": 0.7,
+    "tp": 87,
+    "fp": 30,
+    "fn": 9,
+    "f1": 0.817
+   },
+   {
+    "t": 0.8,
+    "tp": 83,
+    "fp": 24,
+    "fn": 13,
+    "f1": 0.818
+   },
+   {
+    "t": 0.9,
+    "tp": 77,
+    "fp": 14,
+    "fn": 19,
+    "f1": 0.824
+   },
+   {
+    "t": 0.95,
+    "tp": 71,
+    "fp": 1,
+    "fn": 25,
+    "f1": 0.845
+   },
+   {
+    "t": 0.99,
+    "tp": 43,
+    "fp": 0,
+    "fn": 53,
+    "f1": 0.619
+   }
+  ]
+ },
+ "note": "Cheap threshold check using ONLY training-side blocks (split in train/val; held-out and excluded_testsite blocks are\nnever touched), AI-only labels (L vs N; unsure dropped), our corrected-input probability at the point.\nTwo sets: 'val' (validation blocks only; tiny, 4 lakes) and 'train+val' (all non-held-out blocks; model v1 sample + reviewer A's\npoints where we mapped that date). Indicative only: labels are AI-made, sample is stratified (not area-weighted)."
+}

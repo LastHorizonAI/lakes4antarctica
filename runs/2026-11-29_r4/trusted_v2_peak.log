@@ -1,0 +1,1 @@
+2026-11-28 22:00:53 rc=0 peak_rss_gb=0.37 limit=2.5 killed_by_limit=False cmd=envs/venv312/bin/python scripts/trusted_v2_gen.py --out runs/2026-11-29_r4/trusted_v2 --n 320 --threads 2

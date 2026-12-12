@@ -1,0 +1,22 @@
+{
+ "version": "labelset_v2",
+ "base": "labelset_v1.csv",
+ "base_sha256": "475fee927365b73b60c04eae77b5e3da4581e3272770a2e03fb1af64c3e6d486",
+ "answers": "spotcheck/2026-11-28/spotcheck_answers.csv",
+ "answers_sha256": "960f4cd834b482f8ee299b3ef4dc0aeaabcc86049bb5fdc4acd4cd549fbe3777",
+ "answers_original_free_text": "spotcheck/2026-11-28/spotcheck_answers.orig.csv",
+ "n_points": 902,
+ "n_human": 50,
+ "human_lenient": {
+  "L": 15,
+  "N": 18,
+  "U": 17
+ },
+ "human_strict": {
+  "L": 6,
+  "N": 11,
+  "U": 33
+ },
+ "rule": "human_label = lenient (hedged single guesses kept); human_label_strict = hedged -> U. Training uses only confident (strict L/N) human labels in TRAIN blocks; human labels in heldout blocks are evaluation only.",
+ "sha256": "580581c89dd038ccacd4fdd1ae5c4c83e0710f7ab00b291f5f494ab5693ba0c3"
+}

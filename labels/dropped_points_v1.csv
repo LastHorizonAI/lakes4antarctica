@@ -1,0 +1,18 @@
+pid,shelf,aoi,date,season,stratum,x3031,y3031,row,col,block,split,our_prob,our_pred,scl,reviewer_a_pred,reason
+NV026,Nivlisen,Nivlisen,2023-12-29,2023-24,L,426235.3,2070639.7,5383,4440,Nivlisen-core:31,val,0.94,1,11,,no chip / unlabelled
+NV029,Nivlisen,Nivlisen,2026-01-07,2025-26,H_sclwater,424765.3,2067489.7,5698,4293,Nivlisen-core:31,val,0.01,0,6,,no chip / unlabelled
+NV038,Nivlisen,Nivlisen,2025-12-28,2025-26,H_shadow,423595.3,2066409.7,5806,4176,Nivlisen-core:31,val,0.03,0,3,,no chip / unlabelled
+NV065,Nivlisen,Nivlisen,2026-01-17,2025-26,H_frozen,456885.3,2112789.7,1168,7505,Nivlisen:8:-4,train,0.0,0,8,,no chip / unlabelled
+NV131,Nivlisen,Nivlisen,2026-01-17,2025-26,H_shadow,423785.3,2066259.7,5821,4195,Nivlisen-core:31,val,0.48,0,3,,no chip / unlabelled
+NV147,Nivlisen,Nivlisen,2025-12-28,2025-26,H_shadow,423735.3,2066299.7,5817,4190,Nivlisen-core:31,val,0.02,0,3,,no chip / unlabelled
+NV151,Nivlisen,Nivlisen,2024-01-12,2023-24,B,454175.3,2115999.7,847,7234,Nivlisen:7:-4,excluded_testsite,0.0,0,11,,excluded_testsite block
+NV159,Nivlisen,Nivlisen,2024-02-27,2023-24,U,436395.3,2082829.7,4164,5456,Nivlisen-core:15,train,0.6,0,11,,no chip / unlabelled
+NV175,Nivlisen,Nivlisen,2023-12-29,2023-24,H_sclwater,442815.3,2093059.7,3141,6098,Nivlisen-core:5,heldout,0.0,0,6,,no chip / unlabelled
+BW030,Baudouin,Baudouin-W,2024-01-28,2023-24,H_cloudedge,998219.1,1885813.5,420,1823,Baudouin-W:3:0,train,0.01,0,11,,no chip / unlabelled
+BE002,Baudouin,Baudouin-E,2024-01-14,2023-24,H_sclwater,1184649.1,1845753.5,3926,3466,Baudouin-E:6:7,heldout,0.01,0,6,,no chip / unlabelled
+BE036,Baudouin,Baudouin-E,2024-01-14,2023-24,H_sclwater,1198209.1,1855053.5,2996,4822,Baudouin-E:9:5,train,0.0,0,6,,no chip / unlabelled
+BE052,Baudouin,Baudouin-E,2026-01-03,2025-26,H_sclwater,1198189.1,1854743.5,3027,4820,Baudouin-E:9:6,heldout,0.01,0,6,,no chip / unlabelled
+BE057,Baudouin,Baudouin-E,2026-01-03,2025-26,H_sclwater,1189159.1,1848543.5,3647,3917,Baudouin-E:7:7,train,0.75,0,6,,no chip / unlabelled
+BE062,Baudouin,Baudouin-E,2024-01-14,2023-24,H_frozen,1187019.1,1848053.5,3696,3703,Baudouin-E:7:7,train,0.0,0,11,,no chip / unlabelled
+BE105,Baudouin,Baudouin-E,2025-02-07,2024-25,H_sclwater,1190419.1,1849143.5,3587,4043,Baudouin-E:8:7,train,0.14,0,6,,no chip / unlabelled
+BE142,Baudouin,Baudouin-E,2025-02-07,2024-25,H_sclwater,1188329.1,1847723.5,3729,3834,Baudouin-E:7:7,train,0.08,0,6,,no chip / unlabelled
