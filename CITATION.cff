@@ -9,7 +9,7 @@ authors:
 version: "0.1.0"
 # date-released: set when a tagged release is made
 # doi: (none yet; to be added after a Zenodo deposit is approved by the owner)
-# repository-code: https://github.com/<org>/<repo>   (placeholder: the GitHub owner is not decided yet)
+repository-code: "https://github.com/LastHorizonAI/lakes4antarctica"
 license: MIT  # code; our data and figures are CC BY 4.0 (LICENSE-DATA). See LICENSING.md
 keywords:
   - Antarctica
